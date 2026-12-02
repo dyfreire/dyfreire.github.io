@@ -1,6 +1,39 @@
 {
   "semanas": [
     {
+      "inicio": "2026-11-30",
+      "fim": "2026-12-06",
+      "leitura": "Ezequiel 1-2",
+      "meio": [
+        {
+          "tipo": "discurso",
+          "titulo": "Acompanhe o passo do carro celestial de Jeová",
+          "detalhe": "Tesouros · 10 min · com o vídeo Introdução a Ezequiel",
+          "href": "semanas/2026-11-30/meio-de-semana/discurso/"
+        },
+        {
+          "tipo": "joias",
+          "titulo": "Joias de Ezequiel 1 e 2",
+          "detalhe": "Pergunta da apostila + 8 joias simples",
+          "href": "semanas/2026-11-30/meio-de-semana/joias/"
+        },
+        {
+          "tipo": "livro",
+          "titulo": "Jefté e sua filha: Eles cumpriram um voto que exigiu um grande sacrifício",
+          "detalhe": "Estudo de livro · wcg cap. 19",
+          "href": "semanas/2026-11-30/meio-de-semana/estudo-livro/"
+        }
+      ],
+      "fim_semana": [
+        {
+          "tipo": "sentinela",
+          "titulo": "Proteja-se contra “o espírito do mundo”",
+          "detalhe": "A Sentinela de setembro de 2026",
+          "href": "semanas/2026-11-30/fim-de-semana/sentinela/"
+        }
+      ]
+    },
+    {
       "inicio": "2026-11-16",
       "fim": "2026-11-22",
       "leitura": "Lamentações 1-2",

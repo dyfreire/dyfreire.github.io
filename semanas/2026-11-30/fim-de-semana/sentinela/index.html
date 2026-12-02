@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O espírito do mundo</title>
+<meta name="description" content="Preparação do estudo de A Sentinela de setembro de 2026, semana de 30 de novembro a 6 de dezembro, com comentário base de até 30 segundos em cada pergunta, ilustrações, complementos do Guia de Pesquisa e o caminho de cada fonte.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
+<style>
+  /* Pontes "Ontem e hoje" */
+  details.ponte{margin-top:.6rem;border:1px solid var(--c-hoje);border-left:4px solid var(--c-hoje);border-radius:2px;background:var(--card)}
+  details.ponte>summary{cursor:pointer;list-style:none;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--c-hoje);padding:.5rem .7rem}
+  details.ponte>summary::-webkit-details-marker{display:none}
+  details.ponte>summary::before{content:"+";display:inline-block;width:1rem}
+  details.ponte[open]>summary::before{content:"\2212"}
+  .pitem{padding:.2rem .9rem .8rem;border-top:1px dashed var(--rule)}
+  .pitem:first-of-type{border-top:0}
+  .pitem p{font-family:var(--f-read);font-size:.98rem;line-height:1.5;margin:.35rem 0}
+  .ptit{font-family:var(--f-ui)!important;font-weight:700;color:var(--ink);margin-top:.6rem!important}
+  .ptag{display:inline-block;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;padding:.08rem .45rem;border-radius:999px;margin-right:.25rem;vertical-align:.1em}
+  .ptag.ontem{background:var(--card-alt);color:var(--c-pesquisa);border:1px solid var(--c-pesquisa)}
+  .ptag.hoje{background:var(--card-alt);color:var(--c-hoje);border:1px solid var(--c-hoje)}
+  .pigual{color:var(--ink-soft)}
+  .pvs{font-family:var(--f-ui);font-size:.85rem}
+  .pontes{margin-top:3rem;scroll-margin-top:5rem}
+  .prow{display:grid;grid-template-columns:3.6rem 1fr;gap:0 .9rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
+  .prow p{margin:.2rem 0;font-size:.95rem}
+  .pnum2{font-family:var(--f-mono);font-size:.85rem;color:var(--c-hoje);text-decoration:none;padding-top:.6rem}
+  /* Rastro da fonte: "de onde veio" em cada adicional e em cada anotação de pesquisa */
+  details.rastro{margin:.45rem 0 .1rem;border:1px dashed var(--rule-strong);border-radius:10px;padding:.3rem .75rem;font-family:var(--f-ui);font-size:.82rem;background:var(--card)}
+  details.rastro summary{cursor:pointer;color:var(--c-pesquisa);font-weight:500}
+  details.rastro ol{margin:.45rem 0 .25rem 1.15rem;padding:0;color:var(--ink-soft)}
+  details.rastro ol li{margin:.1rem 0;list-style:decimal}
+  details.rastro ol li::marker{color:var(--ink-faint)}
+  details.rastro p{margin:.25rem 0}
+  details.rastro .citar{color:var(--ink)}
+  details.rastro a{color:var(--c-scr)}
+  .pessoal{display:inline-block;margin:.4rem 0 .1rem;padding:.12rem .55rem;border-radius:999px;font-family:var(--f-ui);font-size:.74rem;color:var(--ink-faint);background:var(--card-alt);border:1px solid var(--rule)}
+  .followup li details.rastro + .pessoal{margin-left:.4rem}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">A Sentinela, set. 2026 &middot; 30/11 a 6/12<b>O espírito do mundo</b></div>
+    <span class="progress" id="progress"></span>
+    <button class="btn" type="button" id="guideBtn" aria-pressed="true">Cores</button>
+    <button class="btn" type="button" id="routeBtn">Anotações</button>
+    <button class="btn" type="button" id="ansBtn" aria-pressed="false">Adicionais</button>
+    <a class="btn" href="#pontes">Pontes</a>
+    <a class="btn" href="#roteiro">60 min</a>
+    <a class="btn" href="#resumo">Resumo</a>
+    <button class="btn" type="button" id="themeBtn">Tema</button>
+    <button class="btn" type="button" id="resetBtn" title="Limpar marcas de visto">Zerar</button>
+  </div>
+</header>
+
+<section class="guide" id="guide">
+  <div class="guide-in">
+    <h2>Guia de cores, clique para ligar ou desligar cada tipo</h2>
+    <div class="guide-grid" id="guideGrid"></div>
+    <p class="guide-note">
+      Cada trecho colorido abre uma anotação. Os <b>textos bíblicos</b> vêm do seu JW Library (Tradução do Novo
+      Mundo, edição de estudo), e as referências <span class="scr" data-ref="62:4:4">sublinhadas assim</span> abrem o
+      texto completo. Em cada pergunta, o campo já vem com um <b>comentário base de até 30 segundos</b>, em linguagem
+      simples. O bloco <b>Adicional</b> traz ilustrações, outro ângulo e o Guia de Pesquisa. Cada complemento tem o
+      botão <b>📍 de onde veio</b>, com o caminho da fonte, a frase pronta para citar e o link do wol.jw.org. O que foi
+      criado na preparação leva a etiqueta <span class="pessoal">Preparação pessoal: não citar como publicação</span>.
+    </p>
+  </div>
+</section>
+
+<main>
+
+  <a class="backlink" href="../../../../">&larr; Calendário das reuniões</a>
+  <p class="chapter-eyebrow">Artigo de estudo &middot; Semana de 30 de novembro a 6 de dezembro de 2026</p>
+  <h1>Proteja-se contra “o espírito do mundo”</h1>
+
+  <figure class="hero">
+    <img src="assets/img/capa.jpg" alt="O mesmo casal da imagem anterior está feliz assistindo ao episódio 3 do vídeo “A História e o Ministério de Jesus” e acompanhando o relato em suas Bíblias.">
+  </figure>
+
+  <div class="factbox">
+    <p><b>Texto base:</b> “Tudo o que há no mundo . . . não se origina do Pai.”
+    (<span class="scr" data-ref="62:2:16">1 João 2:16</span>)</p>
+    <p><b>Cânticos:</b> 22, “Que venha o Reino de Deus!” (abertura) e 124, “Sempre leais” (encerramento)</p>
+    <p><b>Objetivo do artigo:</b> ver como podemos nos proteger contra três perigos sutis do mundo.</p>
+    <p><b>Ponto principal:</b> o espírito do mundo é como ar poluído: está em todo lugar e a gente respira sem
+    perceber. Ele aparece no modo de falar, no jeito de ver a moral e no uso da internet. Mas Jeová é mais forte do que
+    Satanás e dá o espírito santo a quem pede.</p>
+    <p><b>Três perigos</b> sustentam o artigo: linguagem imprópria (§§6 a 8), estilo de vida imoral (§§9 a 11) e os
+    perigos da internet (§§12 a 14). Antes, o artigo explica o que é o espírito do mundo (§§1 a 5); no fim, mostra que dá
+    para vencer, com as experiências de Gloria e de Robert (§§15 a 17). A <b>nota a</b> avisa que os nomes foram
+    mudados.</p>
+    <p class="src">Cada parágrafo traz o <b>conteúdo resumido</b>, com as frases citadas do artigo, os <b>textos
+    bíblicos escritos</b> e um comentário pronto. O texto oficial completo está no
+    <a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/">jw.org</a>
+    e no JW Library: cada parágrafo tem um link direto.</p>
+  </div>
+
+  <section class="trio" aria-label="As três perguntas do estudo">
+    <p class="trio-h">Como responderia? As três perguntas do estudo</p>
+    <a class="trio-card" href="#par-6" style="--tc: var(--s2)">
+      <span class="trio-n">1 &middot; A linguagem</span>
+      <b>Como nos proteger contra “o espírito do mundo” em relação à nossa linguagem?</b>
+      <span class="trio-d">Cuidando do coração, pedindo ajuda a Jeová e vestindo a nova personalidade.</span>
+      <span class="trio-p">§§ 6 a 8</span>
+    </a>
+    <a class="trio-card" href="#par-9" style="--tc: var(--s3)">
+      <span class="trio-n">2 &middot; A moral</span>
+      <b>Como nos proteger em relação ao nosso ponto de vista sobre um estilo de vida imoral?</b>
+      <span class="trio-d">Odiando o que Jeová odeia e afastando na hora os olhos e a mente do que é mau.</span>
+      <span class="trio-p">§§ 9 a 11</span>
+    </a>
+    <a class="trio-card" href="#par-12" style="--tc: var(--s4)">
+      <span class="trio-n">3 &middot; A internet</span>
+      <b>Como nos proteger em relação ao uso da internet?</b>
+      <span class="trio-d">Limitando o tempo, evitando o que é impróprio e conferindo antes de acreditar.</span>
+      <span class="trio-p">§§ 12 a 14</span>
+    </a>
+  </section>
+
+  <aside class="direction" id="direcao" aria-label="Direção do estudo">
+    <h2>Para onde este estudo quer levar</h2>
+    <p class="dsub">O artigo explica o que é o espírito do mundo, mostra três lugares onde ele entra na nossa vida e
+    termina dizendo que dá para vencer. O número da etapa aparece ao lado de cada parágrafo.</p>
+    <ol class="steps" id="stepsList"></ol>
+    <p class="dnote"><b>Em uma frase:</b> o espírito do mundo está no ar, na fala, na moral e na internet; mas Jeová é
+    mais forte do que Satanás, e com o espírito santo dele nós conseguimos resistir.</p>
+  </aside>
+
+  <!-- ============================ §1 ============================ -->
+  <div class="para" id="par-1">
+    <div class="pnum">§1</div>
+    <div class="ptxt">
+      <p class="qofficial">1. De acordo com 1 João 2:15, 16, como Satanás usa o espírito do mundo?</p>
+      <p class="resumo"><span data-n="a1">VIVEMOS num mundo governado por Satanás</span>. Ele está numa guerra intensa contra os seguidores
+  de Jesus. Mas <span data-n="a2">isso não quer dizer que Satanás está em todos os lugares ao mesmo tempo</span>. Ele tem
+  muitos demônios que trabalham para ele. E existe algo que ele pode usar a qualquer hora e em qualquer lugar:
+  <span data-n="a3">o espírito do mundo</span>. Até quem não acredita que Satanás existe acaba fazendo o que ele quer. A
+  Bíblia diz que essas pessoas são <span data-n="a4">‘apanhadas por ele para fazer a sua vontade’</span>.</p>
+      <div class="vtext leia" data-ref="62:2:15-16"></div>
+      <div class="vtext" data-ref="43:14:30"></div>
+      <div class="vtext" data-ref="62:5:19"></div>
+      <div class="vtext" data-ref="55:2:26"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p7">ler o §1 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p1">Satanás não está em todo lugar ao mesmo tempo. Mas ele usa o espírito do mundo, que está em todo lugar. Primeira João 2:16 fala do desejo da carne, do desejo dos olhos e da ostentação de posses. É por aí que ele pega as pessoas. E o pior é que muitos fazem a vontade dele sem nem perceber. Por isso eu preciso ficar atento todo dia.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p1">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> O livro <i>Continue a Amar a Deus</i>, capítulo 5, explica que o espírito do mundo “é o jeito de pensar e de agir do mundo de Satanás”. E que Satanás “quer que elas acreditem que satisfazer seus desejos é a coisa mais importante”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Coríntios 2:12</li><li>“Não faça parte do mundo” (lvs cap. 5)</li><li>wol.jw.org: subtítulo “Lutar contra o ‘espírito do mundo’”, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> Continue a Amar a Deus, capítulo 5, página 63, parágrafo 7</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017564#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Coríntios 2:12</li><li>“Não faça parte do mundo” (lvs cap. 5)</li><li>wol.jw.org: subtítulo “Lutar contra o ‘espírito do mundo’”, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> Continue a Amar a Deus, capítulo 5, página 63, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017564#h=13" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de rodapé.</b> Em 2 Timóteo 2:26, “apanhados por ele” também pode ser “apanhados vivos”. A Sentinela de 15/8/2012 explica que o objetivo do Diabo “é capturar viva a presa e usar a pessoa como lhe convém”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>2 Timóteo 2:26</li><li>nota de rodapé em “apanhados”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de 2 Timóteo 2:26</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/55/2#study=discover&v=55:2:26" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>2 Timóteo 2:26</li><li>“Cuidado com os laços do Diabo!” (w12 15/8 pág. 20 pars. 1-2)</li><li>wol.jw.org: parágrafo 1</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de agosto de 2012, página 20, parágrafo 1</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2012603#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de julho de 2020 conta que uma versão da Bíblia traduz “ostentação de posses” como “querer parecer importante”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 João 2:16</li><li>“Não pense de si mesmo mais do que é necessário” (w20.07 pág. 6 par. 15)</li><li>wol.jw.org: parágrafo 15</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de julho de 2020, página 6, parágrafo 15</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2020480#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> O pescador não joga o anzol pelado na água. Ele põe a isca que o peixe gosta. O espírito do mundo faz igual: oferece aquilo que a carne já deseja.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem tem muitos anos de verdade já viu muita moda passar. O jeito muda, mas os três desejos de 1 João 2:16 são sempre os mesmos.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">O caçador que pega a presa viva</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de 15/8/2012 explica 2 Timóteo 2:26. O caçador que quer a presa viva usa um laço, ou “uma armadilha com mecanismo para pegar o animal de surpresa”. A nota de rodapé diz que “apanhados” também pode ser “apanhados vivos”. <span class="pvs"><span class="scr" data-ref="55:2:26">2 Timóteo 2:26</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> No sítio, o menino arma a arapuca com quirera de milho. O passarinho entra para comer, a varinha cai e ele fica preso. Não morreu, mas agora não voa mais para onde quer.</p>
+          <p class="pigual"><b>O que é igual:</b> Satanás não quer só destruir. Ele quer a pessoa viva, presa, fazendo a vontade dele. E a isca é sempre algo que a carne deseja.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>2 Timóteo 2:26</li><li>“Cuidado com os laços do Diabo!” (w12 15/8 pág. 20 pars. 1-2)</li><li>wol.jw.org: parágrafo 2</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de agosto de 2012, página 20, parágrafo 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2012603#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Bíblia de estudo</li><li>2 Timóteo 2:26</li><li>nota de rodapé em “apanhados”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de 2 Timóteo 2:26</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/55/2#study=discover&v=55:2:26" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §2-3 ============================ -->
+  <div class="para" id="par-2">
+    <div class="pnum">§2-3</div>
+    <div class="ptxt">
+      <p class="qofficial">2-3. (a) Qual é a diferença entre o povo de Jeová e os que se deixam levar pelo “espírito do mundo”? (b) Precisamos ficar atentos a qual perigo?</p>
+      <p class="resumo"><span data-n="a5">No passado, muitos de nós agíamos de acordo com o espírito do mundo</span>. Mas aprendemos o que é
+  esse espírito e passamos a seguir o conselho de <span data-n="a6">‘rejeitar a impiedade e os desejos mundanos’</span>.
+  Isso <span data-n="a7">indica que Jeová está nos ajudando</span>, e o povo de Jeová merece elogios. Mesmo assim, há um
+  perigo: <span data-n="a8">o mundo, muitas vezes de formas sutis, se aproveita da tendência que temos de pecar</span>.
+  Alguns que já tinham feito grandes mudanças na vida acabaram se infectando com esse espírito.</p>
+      <div class="vtext" data-ref="56:2:11-12"></div>
+      <div class="vtext" data-ref="59:4:7-8"></div>
+      <div class="vtext" data-ref="49:6:11"></div>
+      <div class="vtext" data-ref="46:2:12"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p8">ler o §2 no jw.org</a> &middot; <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p9">ler o §3 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p2-3">A diferença é que nós aprendemos quem está por trás do espírito do mundo e resolvemos rejeitar isso. E conseguimos porque Jeová nos ajuda, como diz Tiago 4:8. Mas o perigo é que o mundo trabalha de mansinho. Ele se aproveita da nossa tendência de pecar. Até quem já mudou muito pode voltar a se contaminar. Por isso ninguém pode baixar a guarda.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p2-3">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de 15/1/2006: “Nós nos ‘opomos ao Diabo’ por seguir os padrões e as verdades bíblicas”. E nós “rejeitamos as características do mundo, tais como orgulho, egoísmo, imoralidade, violência e materialismo”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Tiago 4:7</li><li>“Oponha-se a Satanás, e ele fugirá!” (w06 15/1 pág. 30)</li><li>wol.jw.org: parágrafo 20</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de janeiro de 2006, página 30, parágrafo 20</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2006047#h=28" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Sem medo.</b> A mesma revista diz: “Não há motivo para tremer de medo de Satanás”, porque Tiago 4:7 promete que, se nos opusermos a ele, ele fugirá.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Tiago 4:7</li><li>“Oponha-se a Satanás, e ele fugirá!” (w06 15/1 pág. 30)</li><li>wol.jw.org: parágrafo 19</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de janeiro de 2006, página 30, parágrafo 19</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2006047#h=27" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em 1 Coríntios 2:12, o espírito do mundo é “caracterizado por egoísmo, imoralidade e desrespeito por Jeová e por seus padrões de moral”. E ele “age em oposição direta ao espírito que vem de Deus”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>1 Coríntios 2:12</li><li>nota de estudo: “o espírito do mundo”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de 1 Coríntios 2:12</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/46/2#study=discover&v=46:2:12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> O cupim não derruba a casa num dia. Ele come a madeira por dentro, sem barulho. Quando a gente vê, o estrago já está feito. O espírito do mundo trabalha de forma sutil, como diz o artigo.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem se batizou há muitos anos também precisa vigiar. O artigo fala de alguns “que já tinham feito grandes mudanças na vida para servir a Jeová”. Tempo de verdade não é vacina.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de setembro de 2026</li><li>“Proteja-se contra ‘o espírito do mundo’”</li><li>§ 3</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de setembro de 2026, “Proteja-se contra ‘o espírito do mundo’”, parágrafo 3</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p9" target="_blank" rel="noopener">abrir no jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §4 ============================ -->
+  <div class="para" id="par-4">
+    <div class="pnum">§4</div>
+    <div class="ptxt">
+      <p class="qofficial">4. O que é “o espírito do mundo”, e como vemos evidências desse espírito hoje?</p>
+      <p class="resumo">Na Bíblia, “o espírito do mundo” se refere à <span data-n="a9">maneira de pensar e de agir de quem não é amigo de
+  Deus</span>. Quem é infectado por esse espírito tem a tendência de ser egoísta. E essas
+  pessoas <span data-n="a10">costumam desprezar os padrões de moral de Jeová</span>. Muitos hoje <span data-n="a11">não veem problema nenhum em
+  levar uma vida imoral</span> ou em usar linguagem suja. Eles fazem <span data-n="a12">“a vontade das nações”, não a do
+  Criador</span>.</p>
+      <div class="vtext" data-ref="60:4:3"></div>
+      <div class="vtext" data-ref="46:2:12"></div>
+      <div class="vtext" data-ref="62:5:19"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p11">ler o §4 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p4">O espírito do mundo é o jeito de pensar e de agir de quem não é amigo de Deus. A pessoa pensa primeiro em si mesma e não liga para o que Jeová diz que é certo. A gente vê isso todo dia: vida imoral vista como normal, palavrão em todo lugar. Primeira Pedro 4:3 chama isso de fazer a vontade das nações, e não a do Criador.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p4">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> O livro <i>Raciocínios à Base das Escrituras</i> diz que livrar-se do espírito do mundo requer “que se chegue à raiz do problema por se cultivarem atitudes que reflitam o espírito de Deus”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Coríntios 2:12</li><li>“Espírito do mundo” (rs pág. 147 par. 3)</li><li>wol.jw.org: página 147, parágrafo 3</li></ol><p class="citar"><b>Para citar:</b> Raciocínios à Base das Escrituras, página 147, parágrafo 3</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1101989273#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Estudo Perspicaz.</b> O mundo “mostra o espírito de satisfazer os desejos da carne decaída, de egoísmo, resultando em inimizade com Deus”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Coríntios 2:12</li><li>“Espírito” (it-1 “Espírito” par. 64)</li><li>wol.jw.org: parágrafo 64 do verbete</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 1, verbete “Espírito”, parágrafo 64</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200004211#h=65" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> <i>Continue a Amar a Deus</i>: o espírito do mundo “faz as pessoas serem egoístas, orgulhosas e rebeldes. Faz com que elas pensem que não precisam obedecer a Deus”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Coríntios 2:12</li><li>“Não faça parte do mundo” (lvs cap. 5)</li><li>wol.jw.org: subtítulo “Lutar contra o ‘espírito do mundo’”, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> Continue a Amar a Deus, capítulo 5, página 63, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017564#h=13" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Na novela, quem trai o marido vira heroína e quem é fiel vira bobo. Ninguém fala nada, mas a mensagem entra na sala todo dia.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Muitos de nós lembram de um tempo em que certas coisas davam vergonha. Hoje são mostradas como normais. O que mudou foi o mundo. Os padrões de Jeová continuam os mesmos.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §5 ============================ -->
+  <div class="para" id="par-5">
+    <div class="pnum">§5</div>
+    <div class="ptxt">
+      <p class="qofficial">5. De acordo com Efésios 2:1, 2, por que podemos dizer que o espírito do mundo é como o “ar”? (Veja também a imagem.)</p>
+      <p class="resumo">O espírito do mundo é uma das <span data-n="a13">estratégias mais eficientes que Satanás usa</span> para ‘enganar toda
+  a terra habitada’. Paulo disse que esse espírito é como o “ar”. <span data-n="a14">Assim como um ar que está poluído com
+  substâncias tóxicas</span>, o espírito do mundo também é tóxico e perigoso. E como ele <span data-n="a15">está por toda
+  parte, podemos respirá-lo com facilidade</span>.</p>
+      <div class="vtext leia" data-ref="49:2:1-3"></div>
+      <div class="vtext" data-ref="66:12:9"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p12">ler o §5 no jw.org</a></p>
+      <figure>
+        <img src="assets/img/fig1.jpg" loading="lazy" alt="Um irmão assiste a um filme violento enquanto sua esposa está sentada ao lado dele fazendo alguma coisa no celular. A Bíblia está na mesinha de centro da sala coberta por revistas de todo tipo.">
+        <figcaption>Podemos facilmente respirar o espírito do mundo (Veja o parágrafo 5.)</figcaption>
+      </figure>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p5">Porque o ar está em todo lugar. A gente respira sem pensar. Se o ar está poluído, a gente se contamina sem perceber. O espírito do mundo é assim. Na imagem, o irmão está vendo um filme violento, a esposa está no celular, e a Bíblia está coberta de revistas. Ninguém decidiu fazer nada errado. Eles só foram respirando o que estava em volta.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p5">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Nota de estudo.</b> Em Efésios 2:2, Paulo “usa o ar literal, ou a atmosfera, para ilustrar como o espírito (ou atitude dominante) de egoísmo e desobediência está em todo lugar no mundo hoje”. Esse espírito “atrai a carne imperfeita, é sutil, nunca dá trégua e, como o ar, está sempre presente”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Efésios 2:2</li><li>nota de estudo: “o sistema deste mundo” e “o governante da autoridade do ar”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Efésios 2:2</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/2#study=discover&v=49:2:2" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> <i>Continue a Amar a Deus</i>: “Igual ao ar que respiramos, o espírito do mundo está em todo lugar.” E “isso pode começar com coisas que parecem não ter problema nenhum”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Coríntios 2:12</li><li>“Não faça parte do mundo” (lvs cap. 5)</li><li>wol.jw.org: subtítulo “Lutar contra o ‘espírito do mundo’”, parágrafo 9</li></ol><p class="citar"><b>Para citar:</b> Continue a Amar a Deus, capítulo 5, página 64, parágrafo 9</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017564#h=14" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Estudo Perspicaz.</b> Os cristãos não podem ‘inalar’ o “espírito do mundo”, isto é, “a força ativa egoísta e pecaminosa dele”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 João 4:4</li><li>“Mundo” (it-2 “Mundo” pars. 29-30)</li><li>wol.jw.org: parágrafo 30 do verbete</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 2, verbete “Mundo”, parágrafo 30</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200004627#h=31" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>A imagem.</b> Repare na mesinha: a Bíblia está lá, mas “coberta por revistas de todo tipo”. Ela não sumiu. Só ficou embaixo de outras coisas.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de setembro de 2026</li><li>“Proteja-se contra ‘o espírito do mundo’”</li><li>imagem e legenda do § 5</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de setembro de 2026, “Proteja-se contra ‘o espírito do mundo’”, imagem e legenda do § 5</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p73" target="_blank" rel="noopener">abrir no jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> A televisão ligada o dia todo, só para fazer companhia, também é ar que a gente respira. Vale escolher o que fica tocando na sala.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">O ar que todo mundo respira</p>
+          <p><span class="ptag ontem">Ontem</span> Para explicar o espírito do mundo, Paulo falou do ar. A nota de estudo de Efésios 2:2 diz que ele usou “o ar literal, ou a atmosfera”, porque o ar está em todos os lugares, “pronto para ser respirado”. <span class="pvs"><span class="scr" data-ref="49:2:1-2">Efésios 2:1-2</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Na época das queimadas, a fumaça entra pela janela fechada. Ninguém escolheu respirar aquilo, mas no fim do dia a garganta arde e o olho lacrimeja.</p>
+          <p class="pigual"><b>O que é igual:</b> Não dá para parar de respirar. Mas dá para fechar a janela e sair de perto da fumaça. Com o espírito do mundo é igual: a gente escolhe o que deixa entrar.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Efésios 2:2</li><li>nota de estudo: “o sistema deste mundo” e “o governante da autoridade do ar”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Efésios 2:2</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/2#study=discover&v=49:2:2" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §6 ============================ -->
+  <div class="para" id="par-6">
+    <div class="pnum">§6</div>
+    <div class="ptxt">
+      <p class="qofficial">6. Como o espírito do mundo fica evidente no modo de falar das pessoas hoje?</p>
+      <p class="resumo">A Bíblia já dizia que nos últimos dias as pessoas seriam <span data-n="a16">‘presunçosas, arrogantes’</span> e ‘não
+  estariam dispostas a acordos’. Hoje, os noticiários mostram <span data-n="a17">muitas discussões que acabam se
+  transformando em violência</span>. Em muitos lares, <span data-n="a18">a linguagem ofensiva é comum entre os membros da
+  família</span>. E adultos e crianças usam linguagem suja o tempo todo.</p>
+      <div class="vtext" data-ref="55:3:1-3"></div>
+      <div class="vtext" data-ref="49:5:3-4"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p14">ler o §6 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p6">A Bíblia já dizia que nos últimos dias as pessoas seriam arrogantes e não iam querer acordo. A gente vê isso no jornal: uma discussão vira briga e às vezes até morte. Dentro de casa, muita família se trata com grito e palavra feia. E palavrão virou coisa normal, até na boca de criança. Esse jeito de falar mostra o espírito do mundo.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p6">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> <i>Seja Feliz para Sempre!</i>, lição 51: não devemos “usar palavras sujas nem fazer comentários cruéis ou ofensivos para magoar alguém”. E “temos que evitar a fofoca e a calúnia”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Efésios 4:29</li><li>“Como agradar a Jeová pelo modo como falamos?” (lff lição 51)</li><li>wol.jw.org: ponto 2: “Que tipo de linguagem temos que evitar?”</li></ol><p class="citar"><b>Para citar:</b> Seja Feliz para Sempre!, lição 51, ponto 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021251#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>O texto.</b> 2 Timóteo 3:3 completa a lista: as pessoas seriam “caluniadores, sem autodomínio, ferozes, sem amor ao que é bom”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>2 Timóteo 3:3</li></ol><p class="citar"><b>Para citar:</b> 2 Timóteo 3:3</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/55/3#v=55:3:3" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> No grupo da família no celular, uma piada sobre política vira briga. Em meia hora, primos que se gostavam param de se falar.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> A gente costuma dizer ‘no meu tempo não era assim’. Mas a Bíblia já tinha avisado. Esse jeito de falar é sinal dos últimos dias.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §7 ============================ -->
+  <div class="para" id="par-7">
+    <div class="pnum">§7</div>
+    <div class="ptxt">
+      <p class="qofficial">7. Como podemos examinar nosso modo de falar?</p>
+      <p class="resumo">Como cristãos, devemos <span data-n="a19">dar um bom exemplo com nosso modo de falar</span>, pessoalmente ou por meios
+  eletrônicos. Podemos perguntar: <span data-n="a20">‘Quando alguém me deixa com raiva, será que respondo de forma
+  ofensiva</span>, principalmente quando a pessoa não sabe que sou Testemunha de Jeová? Será que falo de forma
+  <span data-n="a21">negativa, debochada ou até sarcástica</span>? <span data-n="a22">O que minha família acha do meu modo
+  de falar?’</span></p>
+      <div class="vtext" data-ref="59:1:26-27"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p15">ler o §7 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p7">Eu posso me fazer as perguntas do parágrafo. Como eu respondo quando alguém me deixa com raiva, principalmente quem não sabe que sou Testemunha? No trânsito, na fila do banco, na mensagem do celular. E em casa? A pergunta que mais me fez pensar foi esta: o que minha família acha do meu modo de falar? Eles sabem melhor do que ninguém.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p7">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de 15/9/2006: “Assim como o cavaleiro usa rédeas para controlar os movimentos do animal, devemos fazer o máximo para controlar a nossa língua.” E isso “afeta a sua relação com Jeová Deus”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Tiago 1:26</li><li>“Mostre amor e respeito por controlar a língua” (w06 15/9 pág. 21)</li><li>wol.jw.org: subtítulo “‘Refreie a língua’”, parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de setembro de 2006, página 21, parágrafo 10</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2006686#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>O texto.</b> Tiago 1:26: quem “não domina a língua” está “enganando seu próprio coração, e a sua adoração é fútil”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Tiago 1:26</li></ol><p class="citar"><b>Para citar:</b> Tiago 1:26</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/59/1#v=59:1:26" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> O motorista que xinga no trânsito, com o adesivo do jw.org no vidro de trás. Quem está atrás vê as duas coisas.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Com dor no corpo e paciência curta, é fácil falar ríspido com quem cuida da gente. Um obrigado e um por favor também são bom exemplo no modo de falar.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Rédeas na boca do cavalo</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de 15/9/2006, ao explicar Tiago 1:26, compara: “Assim como o cavaleiro usa rédeas para controlar os movimentos do animal, devemos fazer o máximo para controlar a nossa língua.” <span class="pvs"><span class="scr" data-ref="59:1:26">Tiago 1:26</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> O carroceiro da cidade pequena segura firme a rédea quando passa um caminhão buzinando. Se ele solta, o cavalo dispara e alguém se machuca.</p>
+          <p class="pigual"><b>O que é igual:</b> A raiva é como a buzina que assusta. A língua sem rédea dispara e machuca quem está perto.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Tiago 1:26</li><li>“Mostre amor e respeito por controlar a língua” (w06 15/9 pág. 21)</li><li>wol.jw.org: subtítulo “‘Refreie a língua’”, parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de setembro de 2006, página 21, parágrafo 10</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2006686#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §8 ============================ -->
+  <div class="para" id="par-8">
+    <div class="pnum">§8</div>
+    <div class="ptxt">
+      <p class="qofficial">8. De acordo com Colossenses 3:8-10, como podemos rejeitar linguagem imprópria?</p>
+      <p class="resumo"><span data-n="a23">Precisamos mudar mais do que só nossas palavras</span>. Jesus disse: <span data-n="a24">“Tudo o que
+  sai da boca vem do coração”</span>. Por isso a Bíblia menciona “palavras ofensivas” junto com a raiva, a ira e o
+  ressentimento. Se precisar se livrar desses sentimentos, <span data-n="a25">peça a Jeová em oração</span> que ajude você
+  a desenvolver ainda mais a “nova personalidade”. Você também pode <span data-n="a26">pesquisar sobre esse assunto em
+  nossas publicações</span>.</p>
+      <div class="vtext leia" data-ref="51:3:8-10"></div>
+      <div class="vtext" data-ref="40:15:18"></div>
+      <div class="vtext" data-ref="49:4:29-31"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p16">ler o §8 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p8">Colossenses 3:8 manda abandonar a raiva, a ira e as palavras ofensivas. O artigo mostra que não adianta só trocar a palavra. Jesus disse que o que sai da boca vem do coração. Então eu preciso cuidar do que sinto. Peço a Jeová ajuda para desenvolver a nova personalidade. E pesquiso nas publicações. Quando o coração muda, a fala muda junto.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p8">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>Nota de estudo.</b> Em Colossenses 3:8, o verbo traduzido “abandonar” significa “livrar-se de algo” ou “deixar algo de lado”, como roupas velhas. Paulo queria que os cristãos vissem essas coisas “como se fossem roupas imundas, que a pessoa iria querer tirar o mais rápido possível”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Colossenses 3:8</li><li>nota de estudo: “abandonar tudo isso” e “a raiva, a ira”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Colossenses 3:8</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/51/3#study=discover&v=51:3:8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em Colossenses 3:10, “está sendo renovada” passa a ideia “de um processo contínuo”. E avisa: “Se um cristão parar de se esforçar para cultivar a nova personalidade, é bem provável que a velha personalidade reapareça.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Colossenses 3:10</li><li>nota de estudo: “da nova personalidade” e “está sendo renovada”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Colossenses 3:10</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/51/3#study=discover&v=51:3:10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em Efésios 4:29, “palavra pervertida” é, ao pé da letra, “palavra podre”. A palavra grega “pode ser usada para descrever frutas, peixes ou carnes que estão podres”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Efésios 4:29</li><li>nota de estudo: “palavra pervertida”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Efésios 4:29</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/4#study=discover&v=49:4:29" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de março de 2022 compara com tirar uma camisa sem antes desabotoar. Do mesmo jeito, “é muito mais difícil nos livrar da velha personalidade se continuarmos mentindo, tendo conversas imorais e falando de maneira agressiva”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Colossenses 3:9</li><li>“Você pode se livrar da velha personalidade!” (w22.03 págs. 2-7)</li><li>wol.jw.org: parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de março de 2022, página 5, parágrafo 14</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022320#h=21" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> <i>Seja Feliz para Sempre!</i>, lição 51: “Palavras impensadas são como os golpes de uma espada, mas a língua dos sábios é uma cura.” E a lição lembra que é importante “escolher bem nossa diversão e nossos amigos”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Efésios 4:29</li><li>“Como agradar a Jeová pelo modo como falamos?” (lff lição 51)</li><li>wol.jw.org: ponto 3: “O que vai nos ajudar a usar bem a fala?”</li></ol><p class="citar"><b>Para citar:</b> Seja Feliz para Sempre!, lição 51, ponto 3</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021251#h=9" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Hábito antigo de falar palavrão ou de reclamar de tudo dá trabalho para largar. Mas a nota de estudo diz que a nova personalidade está “sendo renovada”. Nunca é tarde para trocar de roupa.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Colossenses 3:10</li><li>nota de estudo: “da nova personalidade” e “está sendo renovada”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Colossenses 3:10</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/51/3#study=discover&v=51:3:10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Roupa suja não se veste de novo</p>
+          <p><span class="ptag ontem">Ontem</span> A nota de estudo de Colossenses 3:8 explica que Paulo usou a figura de “tirar uma roupa em mau estado e colocar uma roupa apropriada”. Ele queria que vissem a raiva e as palavras ofensivas “como se fossem roupas imundas”. <span class="pvs"><span class="scr" data-ref="51:3:8-10">Colossenses 3:8-10</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Seu Zé chega da roça com a roupa cheia de barro. Antes da reunião, toma banho e veste a camisa passada. Ninguém vai para o Salão com a roupa do curral.</p>
+          <p class="pigual"><b>O que é igual:</b> A velha personalidade é a roupa suja. Jeová ajuda a tirar e a vestir a nova, todos os dias.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Colossenses 3:8</li><li>nota de estudo: “abandonar tudo isso” e “a raiva, a ira”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Colossenses 3:8</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/51/3#study=discover&v=51:3:8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+        <div class="pitem">
+          <p class="ptit">A fruta podre na caixa</p>
+          <p><span class="ptag ontem">Ontem</span> A nota de estudo de Efésios 4:29 explica que a palavra traduzida “pervertida” “pode ser usada para descrever frutas, peixes ou carnes que estão podres”. <span class="pvs"><span class="scr" data-ref="49:4:29">Efésios 4:29</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Na feira, a dona de casa vira a caixa de tomate e acha um podre no fundo. Ela tira na hora, porque sabe que, se deixar, estraga os outros.</p>
+          <p class="pigual"><b>O que é igual:</b> Palavra podre faz o mesmo numa conversa e numa família. Melhor tirar antes que estrague o resto.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Efésios 4:29</li><li>nota de estudo: “palavra pervertida”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Efésios 4:29</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/4#study=discover&v=49:4:29" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §9 ============================ -->
+  <div class="para" id="par-9">
+    <div class="pnum">§9</div>
+    <div class="ptxt">
+      <p class="qofficial">9. O que muitas pessoas acham sobre o que Jeová diz ser certo ou errado?</p>
+      <p class="resumo">Muitas pessoas têm <span data-n="a27">total desrespeito</span> pelos padrões de moral de Jeová. Muitos acham normal ou
+  até incentivam o aborto, a homossexualidade e o sexo antes do casamento. Se não tomarmos cuidado, o espírito do mundo
+  pode <span data-n="a28">aos poucos enfraquecer nosso ódio pelo que é mau</span>. Podemos até achar que
+  <span data-n="a29">os padrões da Bíblia já estão ultrapassados</span>. Mas <span data-n="a30">o que Jeová nos pede é
+  sempre para o nosso bem</span>.</p>
+      <div class="vtext" data-ref="23:5:20"></div>
+      <div class="vtext" data-ref="47:11:3"></div>
+      <div class="vtext" data-ref="23:48:17-18"></div>
+      <div class="vtext" data-ref="23:55:9"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p18">ler o §9 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p9">Muita gente acha normal o que Jeová diz que é errado, e até incentiva. Isaías 5:20 fala dos que dizem que o mau é bom. O perigo é a gente ir se acostumando, e o ódio pelo que é mau ir enfraquecendo aos poucos. Mas Jeová é mais sábio do que qualquer pessoa. O que ele pede é sempre para o nosso bem, em qualquer época.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p9">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="3">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 3</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> <i>Seja Feliz para Sempre!</i>, lição 34: “Obedecer a Jeová é sempre a melhor coisa a fazer.” A lição pede para ler Isaías 48:17, 18 e pergunta se podemos confiar que Jeová sempre sabe o que é melhor para nós.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Isaías 48:17</li><li>“Como podemos mostrar nosso amor por Jeová?” (lff lição 34)</li><li>wol.jw.org: ponto 6: “Obedecer a Jeová é sempre o melhor”</li></ol><p class="citar"><b>Para citar:</b> Seja Feliz para Sempre!, lição 34, ponto 6</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021234#h=28" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> O livro <i>A Profecia de Isaías II</i>: Jeová “não nos forneceu diretrizes para nos privar da alegria, mas para nos beneficiar”. E elas “nos resguardam da corrompedora influência de Satanás”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Isaías 48:17</li><li>“Jeová nos ensina para o nosso bem” (ip-2 cap. 9 pars. 18-21)</li><li>wol.jw.org: parágrafo 21</li></ol><p class="citar"><b>Para citar:</b> A Profecia de Isaías II (ip-2), capítulo 9, página 132, parágrafo 21</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102001029#h=28" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>O texto.</b> 2 Coríntios 11:3: Paulo tinha medo de que, “assim como a serpente seduziu Eva pela sua astúcia”, a mente dos irmãos fosse “de algum modo corrompida”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>2 Coríntios 11:3</li></ol><p class="citar"><b>Para citar:</b> 2 Coríntios 11:3</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/47/11#v=47:11:3" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Quem mora perto do lixão para de sentir o cheiro depois de uns meses. O cheiro continua lá. É o nariz que se acostumou.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Os netos podem achar os padrões da Bíblia antigos. A nossa vida pode mostrar o contrário: quem seguiu os conselhos de Jeová por cinquenta anos colheu paz, como diz Isaías 48:18.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §10 ============================ -->
+  <div class="para" id="par-10">
+    <div class="pnum">§10</div>
+    <div class="ptxt">
+      <p class="qofficial">10. Como podemos saber qual é o nosso ponto de vista sobre aquilo que Jeová odeia?</p>
+      <p class="resumo"><span data-n="a31">Quem quer agradar a Jeová precisa odiar o que ele odeia</span>. Pergunte-se: ‘Será que eu sinto
+  que os padrões de moral de Jeová <span data-n="a32">me impedem de viver da maneira que eu gostaria</span>? Será que
+  <span data-n="a33">minhas escolhas de entretenimento</span> mostram que me sinto atraído pelo que Jeová odeia? Será que
+  eu gostaria que <span data-n="a34">Jeová mudasse os padrões dele</span> para que eu pudesse levar a vida do meu
+  jeito?’</p>
+      <div class="vtext" data-ref="19:97:10"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p19">ler o §10 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p10">O Salmo 97:10 diz: “Vocês que amam a Jeová, odeiem o que é mau.” Então eu posso me perguntar: será que sinto que os padrões de Jeová me prendem? O que eu escolho assistir mostra que gosto do que ele odeia? Uma pergunta que pega fundo é esta: eu gostaria que Jeová mudasse as regras para eu viver do meu jeito?</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p10">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="3">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 3</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> <i>Seja Feliz para Sempre!</i>, lição 34: “É mais fácil ser leal a Jeová quando amamos o que ele ama e odiamos o que ele odeia.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 97:10</li><li>“Como podemos mostrar nosso amor por Jeová?” (lff lição 34)</li><li>wol.jw.org: ponto 5: “Você pode ser leal a Jeová”</li></ol><p class="citar"><b>Para citar:</b> Seja Feliz para Sempre!, lição 34, ponto 5</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021234#h=24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de março de 2022 explica que abominar o mau significa “odiar muito e ter nojo de alguma coisa”. É como o sentimento de quem recebe “um prato de comida podre”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Colossenses 3:9</li><li>“Você pode se livrar da velha personalidade!” (w22.03 págs. 2-7)</li><li>wol.jw.org: parágrafo 12</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de março de 2022, página 5, parágrafo 12</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022320#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de rodapé.</b> No Salmo 97:10, “vida” também pode ser “alma”, e “da mão dos maus” pode ser “do poder” dos maus. Quem odeia o mau fica debaixo da proteção de Jeová.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Salmo 97:10</li><li>nota de rodapé em “vida” e em “mão”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Salmo 97:10</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/19/97#study=discover&v=19:97:10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Quem tem alergia a camarão não fica com pena de recusar o prato. Sabe o que aquilo faz com ele. Odiar o que é mau é saber o estrago que ele faz.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> O controle remoto também responde às perguntas do parágrafo. O que fica passando na televisão da sala à noite mostra do que a gente gosta.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §11 ============================ -->
+  <div class="para" id="par-11">
+    <div class="pnum">§11</div>
+    <div class="ptxt">
+      <p class="qofficial">11. Como podemos aprender a odiar as coisas que Jeová odeia?</p>
+      <p class="resumo">E se você gosta de algo que Jeová odeia? <span data-n="a35">Não vá logo pensando que é impossível</span> fazer o que
+  ele diz que é certo. Todos somos imperfeitos. Mesmo assim, você pode escolher não ‘satisfazer a vontade do corpo’. Se
+  perceber que um desejo errado está crescendo, <span data-n="a36">afaste imediatamente seus olhos e sua mente</span> de
+  qualquer coisa que Jeová odeia. Pense em <span data-n="a37">como essas coisas podem prejudicar sua amizade com
+  Jeová</span>. <span data-n="a38">Com a ajuda de Jeová, você pode aprender a odiar o que é mau</span>.</p>
+      <div class="vtext" data-ref="19:51:5"></div>
+      <div class="vtext" data-ref="19:103:14"></div>
+      <div class="vtext" data-ref="49:2:3"></div>
+      <div class="vtext" data-ref="1:39:9,12"></div>
+      <div class="vtext" data-ref="49:5:5"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p20">ler o §11 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p11">Primeiro, não pensar que é impossível. Jeová sabe que somos pó, como diz o Salmo 103:14. Segundo, agir rápido. José não ficou conversando com a esposa de Potifar: ele deixou a roupa e fugiu. Quando o desejo errado começa, eu tiro os olhos e a mente dali na hora. E penso no que aquilo faria com a minha amizade com Jeová.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p11">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="3">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 3</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de agosto de 2022 explica como José sabia o que era certo antes da Lei: “José conhecia a Jeová o suficiente para saber o que ele pensa sobre a imoralidade sexual.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Gênesis 39:9</li><li>“O povo de Jeová ama o que é justo e certo” (w22.08 pág. 26 pars. 1-2)</li><li>wol.jw.org: parágrafo 2</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de agosto de 2022, página 26, parágrafo 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022526#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Pensar antes.</b> A Sentinela de novembro de 2018: José “deve ter pensado com antecedência no ponto de vista de Jeová”. E: “Se nós já tivermos aprendido com antecedência a pensar como Jeová, vai ser mais fácil saber qual é a coisa certa a fazer.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Gênesis 39:9</li><li>“Você pensa como Jeová?” (w18.11 pág. 25 par. 14)</li><li>wol.jw.org: parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de novembro de 2018, página 25, parágrafo 14</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018643#h=24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de setembro de 2026: “O espírito de Jeová não elimina desejos errados, mas nos ajuda a fortalecer nossa determinação de fazer o que é certo e de não ceder aos nossos desejos.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Gálatas 5:16</li><li>“Confie em Jeová e seja protegido” (w26.09 pág. 5 par. 14)</li><li>wol.jw.org: parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de setembro de 2026, página 5, parágrafo 14</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2026560#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em Efésios 2:3, a nota explica que, por causa da imperfeição herdada de Adão, todos eram “merecedores da ira”. Mas os cristãos “lutam contra a inclinação de pecar e aceitam a provisão misericordiosa que Deus fez”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Efésios 2:3</li><li>nota de estudo: “éramos por natureza merecedores da ira”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Efésios 2:3</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/2#study=discover&v=49:2:3" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Desejo errado não tem idade. Pode ser a vontade de beber mais um copo, de guardar mágoa ou de olhar o que não deve na televisão de madrugada. O conselho é o mesmo: afastar os olhos e a mente na hora.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">José sabia antes da Lei</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de agosto de 2022 lembra que a ordem “Não cometa adultério” só veio uns 200 anos depois. Mesmo assim, “José conhecia a Jeová o suficiente para saber o que ele pensa sobre a imoralidade sexual”. E Gênesis 39:12 conta que ele “fugiu para fora”. <span class="pvs"><span class="scr" data-ref="1:39:7-12">Gênesis 39:7-12</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> O irmão que trabalha de vigia recebe no celular, de madrugada, uma foto imprópria de uma colega. Ele apaga na hora e bloqueia o número. Já tinha decidido antes o que ia fazer.</p>
+          <p class="pigual"><b>O que é igual:</b> José pensou antes. Quando a tentação chegou, a resposta já estava pronta.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Gênesis 39:9</li><li>“O povo de Jeová ama o que é justo e certo” (w22.08 pág. 26 pars. 1-2)</li><li>wol.jw.org: parágrafo 2</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de agosto de 2022, página 26, parágrafo 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022526#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Gênesis 39:12</li></ol><p class="citar"><b>Para citar:</b> Gênesis 39:12</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/1/39#v=1:39:12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §12 ============================ -->
+  <div class="para" id="par-12">
+    <div class="pnum">§12</div>
+    <div class="ptxt">
+      <p class="qofficial">12. Como o espírito do mundo está presente na internet?</p>
+      <p class="resumo">Muitos de nós usamos a internet para quase tudo, até na adoração a Jeová. Só que <span data-n="a39">muito do que nós
+  encontramos na internet promove o espírito do mundo</span>. Há muita pornografia, e a troca de mensagens e fotos
+  sexualmente explícitas está cada vez mais comum entre os jovens. <span data-n="a40">A internet também está cheia de
+  informações falsas</span>. E nas redes sociais <span data-n="a41">as pessoas só postam os melhores momentos da sua
+  vida</span>. Isso pode nos fazer sentir que precisamos de mais diversão e viagens, <span data-n="a42">mesmo que isso
+  atrapalhe nossas atividades espirituais</span>.</p>
+      <div class="vtext" data-ref="58:10:24-25"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p22">ler o §12 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p12">A internet ajuda muito, até na adoração. Mas muito do que tem lá promove o espírito do mundo: pornografia, mensagem imoral, notícia falsa. E tem um perigo mais escondido. Nas redes sociais, cada um mostra só a viagem e a festa. Quem fica olhando começa a achar que a vida dele é sem graça, e a reunião e a pregação vão ficando para depois.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p12">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="4">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 4</span></summary>
+        <ul>
+          <li><b>Nota de rodapé.</b> Em Hebreus 10:24, “pensemos uns nos outros” também pode ser “estejamos atentos uns aos” outros, e “estimular” pode ser “motivar; atiçar”. A reunião atiça o amor; a rede social pode apagar.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Hebreus 10:24</li><li>nota de rodapé em “pensemos uns nos outros” e em “estimular”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Hebreus 10:24</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/58/10#study=discover&v=58:10:24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de julho de 2020 sugere perguntar: ‘Será que as fotos, vídeos e comentários que posto podem dar a impressão de que estou me exibindo?’ E lembra que “os cristãos não precisam ficar se mostrando para outros”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 João 2:16</li><li>“Não pense de si mesmo mais do que é necessário” (w20.07 pág. 6 par. 15)</li><li>wol.jw.org: parágrafo 15</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de julho de 2020, página 6, parágrafo 15</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2020480#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de março de 2026 sugere estas perguntas: “Depois que uso as redes sociais, me sinto melhor?” E: “Será que elas estão tirando o meu foco do que é realmente importante?”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Efésios 5:16</li><li>“Tome cuidado com as distrações” (w26.03 págs. 16-19 pars. 13-19)</li><li>wol.jw.org: parágrafo 17</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de março de 2026, página 18, parágrafo 17</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2026322#h=26" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> A vitrine da loja mostra a roupa no manequim perfeito, com a luz certa. Em casa, no espelho, é outra coisa. Rede social é vitrine: ninguém posta a fila do posto de saúde.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Muitos irmãos de idade aprenderam a usar o celular para assistir às reuniões e ler a Bíblia. Que bom! Mas golpe e notícia falsa chegam pelo mesmo aparelho. Na dúvida, pergunte a um irmão de confiança antes de repassar.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §13 ============================ -->
+  <div class="para" id="par-13">
+    <div class="pnum">§13</div>
+    <div class="ptxt">
+      <p class="qofficial">13. Como podemos analisar o uso que fazemos da internet?</p>
+      <p class="resumo">Precisamos tomar cuidado com qualquer coisa na internet <span data-n="a43">que nos faça gastar muito tempo ou que
+  influencie nosso modo de pensar</span>. Pergunte-se: <span data-n="a44">‘Quanto tempo eu gasto rolando a tela do celular
+  sem objetivo?’</span> ‘Se aparece algo inapropriado, <span data-n="a45">quanto tempo eu demoro pra parar de
+  olhar</span>?’ ‘Será que eu <span data-n="a46">saio logo acreditando em tudo que leio</span> ou tenho o cuidado de
+  conferir se é realmente verdade?’</p>
+      <div class="vtext" data-ref="49:5:15-16"></div>
+      <div class="vtext" data-ref="19:119:37"></div>
+      <div class="vtext" data-ref="20:14:15"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p23">ler o §13 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p13">O artigo dá três perguntas. Quanto tempo eu passo rolando a tela sem objetivo? Quando aparece algo impróprio, quanto tempo demoro para parar de olhar? E eu acredito em tudo que leio, ou confiro antes? O Salmo 119:37 vira uma oração: “Desvia os meus olhos do que é sem valor.” Eu posso fazer essa oração antes de pegar o celular.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p13">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="4">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 4</span></summary>
+        <ul>
+          <li><b>Nota de estudo.</b> Em Efésios 5:16, “usando o seu tempo do melhor modo possível” é, ao pé da letra, “comprando o tempo determinado”. Isso “exige sacrifício, já que a pessoa precisa comprar o tempo que seria gasto em outras coisas”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Efésios 5:16</li><li>nota de estudo: “usando o seu tempo do melhor modo possível”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Efésios 5:16</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/5#study=discover&v=49:5:16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de 15/4/2010 tira lições de como Jesus rejeitou a oferta de Satanás. Uma delas: “as coisas em que focamos os olhos podem reforçar os desejos de nosso coração, para o bem ou para o mal”. E nós “podemos nos opor a Satanás, em especial se agirmos sem demora”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 119:37</li><li>“Desvie seus olhos do que é imprestável” (w10 15/4 págs. 20-24)</li><li>wol.jw.org: parágrafo 16</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de abril de 2010, página 23, parágrafo 16</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2010283#h=22" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Provérbios 14:15.</b> <i>Seja Feliz para Sempre!</i>, lição 35: “Isso significa que, antes de tomar uma decisão, precisamos parar e pensar em tudo o que está envolvido.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 14:15</li><li>“Como podemos tomar boas decisões” (lff lição 35)</li><li>wol.jw.org: ponto 2: “O que você deveria levar em conta antes de tomar uma decisão?”</li></ol><p class="citar"><b>Para citar:</b> Seja Feliz para Sempre!, lição 35, ponto 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021235#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de rodapé.</b> Em Provérbios 14:15, “ingênua” também pode ser “inexperiente”. A pessoa inexperiente “acredita em qualquer palavra”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Provérbios 14:15</li><li>nota de rodapé em “ingênua”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Provérbios 14:15</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/20/14#study=discover&v=20:14:15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Mensagem dizendo que ganhou prêmio, que o banco bloqueou a conta ou que um chá cura tudo. Provérbios 14:15 protege também o bolso: quem é prudente pensa antes de clicar.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Eva olhou, Acã olhou</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de 15/4/2010 lembra que o interesse de Eva aumentou quando ela viu que a árvore era “algo para os olhos anelarem”. Séculos depois, Acã confessou: “Quando cheguei a ver” os objetos, “os desejei e os tomei”. <span class="pvs"><span class="scr" data-ref="19:119:37">Salmo 119:37</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Seu Paulo pega o celular só para ver a previsão do tempo. Uma hora depois ainda está vendo vídeos, um atrás do outro, cada um pior que o anterior.</p>
+          <p class="pigual"><b>O que é igual:</b> O desejo entra pelos olhos. Por isso o salmista pedia a Jeová que desviasse os olhos dele do que é sem valor.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 119:37</li><li>“Desvie seus olhos do que é imprestável” (w10 15/4 págs. 20-24)</li><li>wol.jw.org: parágrafo 3</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de abril de 2010, página 20, parágrafo 3</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2010283#h=6" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 119:37</li><li>“Desvie seus olhos do que é imprestável” (w10 15/4 págs. 20-24)</li><li>wol.jw.org: parágrafo 5</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de abril de 2010, página 20, parágrafo 5</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2010283#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §14 ============================ -->
+  <div class="para" id="par-14">
+    <div class="pnum">§14</div>
+    <div class="ptxt">
+      <p class="qofficial">14. Como podemos evitar os perigos da internet?</p>
+      <p class="resumo">Precisamos <span data-n="a47">limitar o tempo que gastamos na internet</span> e evitar qualquer coisa imprópria.
+  <span data-n="a48">Os pais também precisam monitorar de perto o que seus filhos fazem</span> e o tempo que gastam em
+  redes sociais. Pesquisadores descobriram que jovens que gastam muito tempo em redes sociais <span data-n="a49">têm mais
+  chances de se sentir sozinhos, ansiosos e deprimidos</span>.</p>
+      <div class="vtext" data-ref="49:6:4"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p24">ler o §14 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p14">Limitar o tempo e fugir do que é impróprio. E os pais precisam acompanhar de perto o que os filhos fazem no celular. O artigo diz que jovem que passa muito tempo em rede social tem mais chance de se sentir sozinho, ansioso e deprimido. Efésios 6:4 manda criar os filhos na instrução de Jeová. Isso inclui saber o que eles assistem.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p14">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="4">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 4</span></summary>
+        <ul>
+          <li><b>Experiência.</b> A Sentinela de março de 2026 conta de um irmão na Ásia que começou vendo trechos de filmes sugeridos pela plataforma. Apareceram cenas imorais, e “com o tempo, ele passou a ver pornografia”. Com a ajuda dos anciãos e de amigos, “ele conseguiu deletar alguns aplicativos e limitar o tempo que gastava no celular”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Efésios 5:16</li><li>“Tome cuidado com as distrações” (w26.03 págs. 16-19 pars. 13-19)</li><li>wol.jw.org: parágrafo 18</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de março de 2026, página 18, parágrafo 18</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2026322#h=27" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de 15/4/2010, sobre a pornografia na internet: “Não precisamos procurar esses sites”, pois “eles nos procuram!” E: “Uma simples olhada na pornografia pode ter tristes consequências.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 119:37</li><li>“Desvie seus olhos do que é imprestável” (w10 15/4 págs. 20-24)</li><li>wol.jw.org: parágrafo 9</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de abril de 2010, página 21, parágrafo 9</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2010283#h=14" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> <i>Seja Feliz para Sempre!</i>, lição 40: “Nem sempre é fácil vencer esses hábitos, mas Jeová pode nos ajudar a fazer isso.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 119:37</li><li>“Como podemos ser limpos aos olhos de Deus?” (lff lição 40 ponto 2)</li><li>wol.jw.org: ponto 2: “Que hábitos poderiam nos tornar impuros?”</li></ol><p class="citar"><b>Para citar:</b> Seja Feliz para Sempre!, lição 40, ponto 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021240#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Ninguém deixa a criança sozinha na beira da piscina. O celular na mão de um filho, sem ninguém olhando, pode ser mais fundo do que a piscina.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Avós que cuidam dos netos também ajudam: perguntam o que estão assistindo e assistem junto um vídeo do jw.org.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §15 ============================ -->
+  <div class="para" id="par-15">
+    <div class="pnum">§15</div>
+    <div class="ptxt">
+      <p class="qofficial">15. O que você aprendeu com a história de Gloria? (Veja também a imagem.)</p>
+      <p class="resumo">Se perceber que está sendo afetado pelo espírito do mundo, <span data-n="a50">dê os passos necessários para corrigir
+  sua situação</span>. Gloria aprendeu a verdade jovem, mas depois foi influenciada <span data-n="a51">a ir atrás de fama e
+  dinheiro</span>. Ela conta: “Comecei a faltar as reuniões e logo já nem queria mais ser Testemunha de Jeová.” O que ela
+  fez? <span data-n="a52">“Eu comecei a gastar mais tempo fazendo estudo pessoal e oração.</span> Também parei de ter
+  amizade com pessoas que não serviam a Jeová. <span data-n="a53">Agora sou rica porque tenho muitas bênçãos
+  espirituais.”</span></p>
+      <div class="vtext" data-ref="62:2:17"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p26">ler o §15 no jw.org</a> &middot; <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p38">ler a nota a no jw.org</a></p>
+      <figure>
+        <img src="assets/img/fig2.jpg" loading="lazy" alt="O mesmo casal da imagem anterior está feliz assistindo ao episódio 3 do vídeo “A História e o Ministério de Jesus” e acompanhando o relato em suas Bíblias.">
+        <figcaption>O que você pode fazer para resistir ao espírito do mundo? (Veja o parágrafo 15.)</figcaption>
+      </figure>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p15">Gloria se deixou levar pela vontade de ficar rica e quase largou a verdade. Mas ela percebeu e agiu: mais estudo pessoal, mais oração e amizade só com quem serve a Jeová. Hoje ela diz que é rica de bênçãos espirituais. Na segunda imagem, o mesmo casal agora assiste a um vídeo sobre Jesus com a Bíblia aberta. Dá para mudar.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p15">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="5">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 5</span></summary>
+        <ul>
+          <li><b>Nota do artigo.</b> A nota a diz: “Os nomes foram mudados.” As experiências são reais; só os nomes foram trocados.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de setembro de 2026</li><li>“Proteja-se contra ‘o espírito do mundo’”</li><li>nota a (no § 15)</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de setembro de 2026, “Proteja-se contra ‘o espírito do mundo’”, nota a (no § 15)</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p38" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>A imagem.</b> O mesmo casal da primeira imagem agora está “feliz assistindo ao episódio 3” de um vídeo sobre Jesus, e “acompanhando o relato em suas Bíblias”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de setembro de 2026</li><li>“Proteja-se contra ‘o espírito do mundo’”</li><li>imagem e legenda do § 15</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de setembro de 2026, “Proteja-se contra ‘o espírito do mundo’”, imagem e legenda do § 15</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p75" target="_blank" rel="noopener">abrir no jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Mais fundo.</b> <i>Continue a Amar a Deus</i>: “Precisamos orar pedindo espírito santo e sempre estar bem envolvidos com as coisas de Jeová.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Coríntios 2:12</li><li>“Não faça parte do mundo” (lvs cap. 5)</li><li>wol.jw.org: subtítulo “Lutar contra o ‘espírito do mundo’”, parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> Continue a Amar a Deus, capítulo 5, página 64, parágrafo 10</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017564#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>O texto.</b> 1 João 2:17: “o mundo está passando, e também o seu desejo, mas quem faz a vontade de Deus permanece para sempre.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>1 João 2:17</li></ol><p class="citar"><b>Para citar:</b> 1 João 2:17</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/62/2#v=62:2:17" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Quem percebe que pegou a estrada errada não continua só porque já andou muito. Faz o retorno no primeiro posto. Foi o que Gloria fez.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Às vezes quem esfriou foi um filho ou um neto. A história de Gloria mostra que dá para voltar. Uma visita, um convite para a reunião, uma oração por ele.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §16 ============================ -->
+  <div class="para" id="par-16">
+    <div class="pnum">§16</div>
+    <div class="ptxt">
+      <p class="qofficial">16. Que lição você pode tirar da experiência de Robert?</p>
+      <p class="resumo">Por causa de colegas de escola e do entretenimento que escolhia, Robert começou a fumar, beber e a ter um estilo de
+  vida homossexual. Ele diz: <span data-n="a54">“Eu achava que era livre porque podia fazer o que eu quisesse.”</span> Mas
+  percebeu que <span data-n="a55">ele era só um escravo do mundo</span>. O que fez? <span data-n="a56">“Eu comecei a ter
+  amizade apenas com aqueles que amam a Jeová.</span> Eu mudei meu comportamento, minhas roupas e até meu jeito de falar.”
+  Hoje ele diz: <span data-n="a57">“Não existe vida melhor e isso me faz muito feliz.”</span></p>
+      <div class="vtext" data-ref="61:2:19"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p27">ler o §16 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p16">Robert achava que era livre porque fazia o que queria. Mas era escravo do mundo, como diz 2 Pedro 2:19. O que mudou a vida dele foi trocar as amizades e mudar o comportamento, a roupa e até o jeito de falar. Hoje ele acorda sabendo que tem uma vida limpa que agrada a Jeová. Aprendo que liberdade de verdade é servir a Jeová.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p16">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="5">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 5</span></summary>
+        <ul>
+          <li><b>Nota de rodapé.</b> Em 2 Pedro 2:19, “é vencido por alguém se torna seu escravo” também pode ser “é vencido por algo se torna escravo disso”. O vício também é um dono.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>2 Pedro 2:19</li><li>nota de rodapé em “vencido por alguém”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de 2 Pedro 2:19</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/61/2#study=discover&v=61:2:19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de 1.º/9/1997, sobre esse versículo: os falsos instrutores seduzem os inexperientes por ‘lhes prometer liberdade’, ao passo que “eles mesmos existem como escravos da corrupção”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>2 Pedro 2:19</li><li>“Cuidado com os falsos instrutores!” (w97 1/9 págs. 17-18)</li><li>wol.jw.org: parágrafo 19</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 1.º de setembro de 1997, página 17, parágrafo 19</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1997645#h=28" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de março de 2022: “desobedecer a Jeová não torna uma pessoa independente. Pelo contrário, ela acaba sendo controlada pelo mundo de Satanás.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Colossenses 3:9</li><li>“Você pode se livrar da velha personalidade!” (w22.03 págs. 2-7)</li><li>wol.jw.org: parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de março de 2022, página 3, parágrafo 7</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022320#h=13" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> O passarinho na gaiola pode cantar e pular de um poleiro para o outro. Ele acha que está livre, mas a porta está fechada.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem largou o cigarro há trinta anos sabe o que é ser escravo de um vício e o alívio de ficar livre. Contar isso aos jovens tem muito peso.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Prometem liberdade, mas são escravos</p>
+          <p><span class="ptag ontem">Ontem</span> Pedro escreveu sobre falsos instrutores que prometiam liberdade, mas eram “escravos da corrupção”. A Sentinela de 1.º/9/1997 lembra que Pedro os comparou a “fontes [ou: poços] sem água”. <span class="pvs"><span class="scr" data-ref="61:2:19">2 Pedro 2:19</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> O rapaz dizia que bebia porque era livre. Hoje não consegue passar um dia sem a garrafa. Quem manda na vida dele é o copo.</p>
+          <p class="pigual"><b>O que é igual:</b> O mundo promete liberdade e entrega uma corrente. Robert descobriu isso e escolheu servir a Jeová.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>2 Pedro 2:19</li><li>“Cuidado com os falsos instrutores!” (w97 1/9 págs. 17-18)</li><li>wol.jw.org: parágrafo 19</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 1.º de setembro de 1997, página 17, parágrafo 19</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1997645#h=28" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>2 Pedro 2:19</li></ol><p class="citar"><b>Para citar:</b> 2 Pedro 2:19</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/61/2#v=61:2:19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §17 ============================ -->
+  <div class="para" id="par-17">
+    <div class="pnum">§17</div>
+    <div class="ptxt">
+      <p class="qofficial">17. Por que você pode ter certeza de que consegue resistir ao espírito do mundo? (1 João 4:4)</p>
+      <p class="resumo">Devemos rejeitar <span data-n="a58">linguagem imprópria, um estilo de vida imoral e os perigos da internet</span>. É
+  verdade que o espírito deste mundo é poderoso, <span data-n="a59">mas não desanime</span>. <span data-n="a60">Jeová é
+  muito mais poderoso do que Satanás e seu mundo mau</span>. E ele vai dar a você seu espírito santo, <span data-n="a61">a força mais poderosa no Universo</span>. Queremos continuar ‘andando pelo espírito’ de Deus e nos proteger
+  contra o espírito do mundo.</p>
+      <div class="vtext leia" data-ref="62:4:4"></div>
+      <div class="vtext" data-ref="42:11:13"></div>
+      <div class="vtext" data-ref="48:5:16"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-setembro-2026/Proteja-se-contra-o-esp%C3%ADrito-do-mundo/#p28">ler o §17 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="p17">Porque 1 João 4:4 diz que aquele que está em união com a gente é maior do que aquele que está em união com o mundo. Jeová é muito mais forte do que Satanás. E Lucas 11:13 promete que ele dá espírito santo a quem pedir. Então eu não luto sozinho. Peço o espírito todo dia e continuo andando por espírito, como diz Gálatas 5:16.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p17">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="5">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 5</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de 15/12/2006: “Se pedirmos espírito santo ao nosso Pai celestial, podemos confiar que ele estará mais do que disposto a nos atender.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Lucas 11:13</li><li>“Jeová dá ‘espírito santo aos que lhe pedem’” (w06 15/12 págs. 22-23)</li><li>wol.jw.org: parágrafo 13</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de dezembro de 2006, página 23, parágrafo 13</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2006925#h=18" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em Gálatas 5:16, “andar por espírito” passa a ideia de que a pessoa “busca a orientação do espírito de Deus e permite que ele influencie seus pensamentos e ações”. Os desejos errados podem aparecer, “mas, quando eles surgem, ela os rejeita imediatamente”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Gálatas 5:16</li><li>nota de estudo: “Continuem andando por espírito”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Gálatas 5:16</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/48/5#study=discover&v=48:5:16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Estudo Perspicaz.</b> “Por meio da sua fé, eles ‘vencem o mundo’ da sociedade humana injusta, assim como o Filho de Deus fez.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 João 4:4</li><li>“Mundo” (it-2 “Mundo” pars. 29-30)</li><li>wol.jw.org: parágrafo 30 do verbete</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 2, verbete “Mundo”, parágrafo 30</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200004627#h=31" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> <i>Continue a Amar a Deus</i>: Jeová “é a Pessoa mais poderosa do Universo. Com certeza Jeová pode nos ajudar a lutar contra o espírito do mundo”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Coríntios 2:12</li><li>“Não faça parte do mundo” (lvs cap. 5)</li><li>wol.jw.org: subtítulo “Lutar contra o ‘espírito do mundo’”, parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> Continue a Amar a Deus, capítulo 5, página 64, parágrafo 10</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017564#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> O corpo enfraquece, mas o espírito santo não envelhece. A irmã de noventa anos que pede espírito toda manhã tem a mesma ajuda que o jovem pioneiro.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">O pai que não dá serpente</p>
+          <p><span class="ptag ontem">Ontem</span> Jesus perguntou: “qual é o pai entre vocês que, se o filho lhe pedir um peixe, lhe entregará uma serpente em vez de um peixe?” A Sentinela de 15/12/2006 explica que Jeová “é como um pai dedicado, ansioso para atender os pedidos de seu filho”. <span class="pvs"><span class="scr" data-ref="42:11:11-13">Lucas 11:11-13</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> O neto pede ao avô ajuda com a lição de casa. O avô, mesmo cansado, põe os óculos e senta do lado dele. Ele nunca daria uma coisa ruim ao neto.</p>
+          <p class="pigual"><b>O que é igual:</b> Se um avô imperfeito faz isso, quanto mais Jeová vai dar espírito santo a quem pedir.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Lucas 11:11</li></ol><p class="citar"><b>Para citar:</b> Lucas 11:11</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/42/11#v=42:11:11" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Lucas 11:13</li><li>“Jeová dá ‘espírito santo aos que lhe pedem’” (w06 15/12 págs. 22-23)</li><li>wol.jw.org: parágrafo 12</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de dezembro de 2006, página 22, parágrafo 12</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2006925#h=17" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+
+  <section class="pontes" id="pontes">
+    <h2 class="sect">Ontem e hoje</h2>
+    <p class="rsub">O que o artigo e a Bíblia contam, ao lado de uma cena dos nossos dias. Toque no § para ir ao parágrafo, onde estão a ponte completa e a fonte de cada lado.</p>
+    <p class="rsub"><b>Lembrete:</b> o lado “ontem” vem das publicações e pode ser citado. O lado “hoje” é ilustração desta preparação: use como exemplo seu, não como publicação.</p>
+    <div class="prow"><a class="pnum2" href="#par-1">§1</a><div><p class="ptit">O caçador que pega a presa viva</p><p><span class="ptag ontem">Ontem</span> O caçador usava laço para pegar a presa viva.</p><p><span class="ptag hoje">Hoje</span> A arapuca com quirera de milho no sítio.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-5">§5</a><div><p class="ptit">O ar que todo mundo respira</p><p><span class="ptag ontem">Ontem</span> Paulo comparou o espírito do mundo ao ar.</p><p><span class="ptag hoje">Hoje</span> A fumaça das queimadas entrando pela janela.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-7">§7</a><div><p class="ptit">Rédeas na boca do cavalo</p><p><span class="ptag ontem">Ontem</span> O cavaleiro controla o animal com rédeas.</p><p><span class="ptag hoje">Hoje</span> O carroceiro segurando a rédea quando o caminhão buzina.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-8">§8</a><div><p class="ptit">Roupa suja não se veste de novo</p><p><span class="ptag ontem">Ontem</span> Tirar a roupa imunda e vestir a apropriada.</p><p><span class="ptag hoje">Hoje</span> Tomar banho e trocar a roupa da roça antes da reunião.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-8">§8</a><div><p class="ptit">A fruta podre na caixa</p><p><span class="ptag ontem">Ontem</span> A palavra podre, como fruta ou peixe estragado.</p><p><span class="ptag hoje">Hoje</span> O tomate podre no fundo da caixa da feira.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-11">§11</a><div><p class="ptit">José sabia antes da Lei</p><p><span class="ptag ontem">Ontem</span> José sabia o que Jeová pensava antes da Lei, e fugiu.</p><p><span class="ptag hoje">Hoje</span> O vigia que apaga a foto imprópria e bloqueia o número.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-13">§13</a><div><p class="ptit">Eva olhou, Acã olhou</p><p><span class="ptag ontem">Ontem</span> Eva e Acã: o desejo entrou pelos olhos.</p><p><span class="ptag hoje">Hoje</span> O celular aberto para ver o tempo e uma hora de vídeos.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-16">§16</a><div><p class="ptit">Prometem liberdade, mas são escravos</p><p><span class="ptag ontem">Ontem</span> Prometiam liberdade, mas eram escravos.</p><p><span class="ptag hoje">Hoje</span> O rapaz que se dizia livre e hoje depende da garrafa.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-17">§17</a><div><p class="ptit">O pai que não dá serpente</p><p><span class="ptag ontem">Ontem</span> O pai que não dá serpente no lugar do peixe.</p><p><span class="ptag hoje">Hoje</span> O avô cansado que senta para ajudar o neto.</p></div></div>
+  </section>
+
+  <h2 class="sect">Como responderia?</h2>
+
+  <div class="qblock">
+    <p class="qtext">Como nos proteger contra “o espírito do mundo” em relação à nossa linguagem?</p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="r1">Lembrando que o que sai da boca vem do coração. Peço a Jeová ajuda para tirar a raiva, a ira e o ressentimento e vestir a nova personalidade. Examino como falo com quem me irrita, com os irmãos e com a minha família. E pesquiso nas publicações para melhorar.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="r1">voltar ao comentário base</button></p>
+      </div>
+  </div>
+
+  <div class="qblock">
+    <p class="qtext">Como nos proteger contra “o espírito do mundo” em relação ao nosso ponto de vista sobre um estilo de vida imoral?</p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="r2">Odiando o que Jeová odeia e lembrando que os conselhos dele são sempre para o nosso bem. Não fico pensando em desejos errados. Quando um desejo começa a crescer, afasto os olhos e a mente na hora, como José fez. E penso no estrago que aquilo faria na minha amizade com Jeová.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="r2">voltar ao comentário base</button></p>
+      </div>
+  </div>
+
+  <div class="qblock">
+    <p class="qtext">Como nos proteger contra “o espírito do mundo” em relação ao uso da internet?</p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · até 30 s</span></p>
+        <textarea class="answer" data-a="r3">Limitando o tempo e evitando tudo o que é impróprio. Pergunto quanto tempo passo rolando a tela, quanto demoro para parar de olhar algo errado e se confiro antes de acreditar. Os pais acompanham de perto o que os filhos fazem. E não deixo a rede social roubar o tempo da reunião e da pregação.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="r3">voltar ao comentário base</button></p>
+      </div>
+  </div>
+
+
+  <section class="runsheet" id="roteiro">
+    <h2 class="sect">Roteiro de 60 minutos</h2>
+    <p class="rsub">Estudo de A Sentinela, 17 parágrafos e 16 perguntas, mais 3 de revisão. Os tempos são referência.</p>
+    <div class="rs">
+      <div class="rsrow"><div class="t">0:00<span>3 min</span></div><div>
+        <h4>Cântico 22 e oração</h4><p>“Que venha o Reino de Deus!”.</p></div></div>
+      <div class="rsrow"><div class="t">3:00<span>2 min</span></div><div>
+        <h4>Texto base e objetivo</h4>
+        <p>Leia <span class="scr" data-ref="62:2:16">1 João 2:16</span>. Destaque: três perigos sutis, e a promessa
+        de que dá para vencer.</p></div></div>
+      <div class="rsrow"><div class="t">5:00<span>8 min</span></div><div>
+        <h4>§§1 a 4, o que é o espírito do mundo</h4><p>Leia
+        <span class="scr" data-ref="62:2:15-16">1 João 2:15, 16</span>. Satanás não está em todo lugar, mas o espírito do
+        mundo está (§1). Jeová nos ajuda, mas o perigo é sutil (§§2 e 3). O jeito de pensar de quem não é amigo de Deus
+        (§4).</p></div></div>
+      <div class="rsrow"><div class="t">13:00<span>5 min</span></div><div>
+        <h4>§5, como o ar</h4>
+        <p>Leia <span class="scr" data-ref="49:2:1-2">Efésios 2:1, 2</span> e peça um comentário sobre a primeira
+        imagem: a Bíblia coberta de revistas.</p></div></div>
+      <div class="rsrow"><div class="t">18:00<span>9 min</span></div><div>
+        <h4>§§6 a 8, rejeite linguagem imprópria</h4>
+        <p>O modo de falar do mundo (§6). As perguntas para se examinar (§7). Leia
+        <span class="scr" data-ref="51:3:8-10">Colossenses 3:8-10</span>: o que sai da boca vem do coração (§8).</p></div></div>
+      <div class="rsrow"><div class="t">27:00<span>9 min</span></div><div>
+        <h4>§§9 a 11, rejeite um estilo de vida imoral</h4>
+        <p>O que o mundo acha normal (§9). Odiar o que Jeová odeia (§10). Não é impossível; agir rápido como José
+        (§11).</p></div></div>
+      <div class="rsrow"><div class="t">36:00<span>9 min</span></div><div>
+        <h4>§§12 a 14, evite os perigos da internet</h4>
+        <p>Pornografia, notícia falsa e a vida perfeita das redes (§12). As três perguntas (§13). Limitar o tempo e os
+        pais acompanharem (§14).</p></div></div>
+      <div class="rsrow"><div class="t">45:00<span>8 min</span></div><div>
+        <h4>§§15 a 17, você consegue</h4>
+        <p>Gloria e a segunda imagem (§15). Robert (§16). Leia <span class="scr" data-ref="62:4:4">1 João 4:4</span>:
+        Jeová é maior (§17).</p></div></div>
+      <div class="rsrow"><div class="t">53:00<span>4 min</span></div><div>
+        <h4>Como responderia?</h4><p>Uma resposta curta para cada pergunta de revisão.</p></div></div>
+      <div class="rsrow"><div class="t">57:00<span>3 min</span></div><div>
+        <h4>Encerramento e cântico 124</h4><p>“Sempre leais”.</p></div></div>
+    </div>
+    <div class="rstips">
+      <h4>Se o tempo apertar</h4>
+      <p><b>Pode encurtar:</b> §4, §6 e §12.</p>
+      <p><b>Não pode faltar:</b> Efésios 2:1, 2 e a primeira imagem (§5), Colossenses 3:8-10 (§8), odiar o que Jeová
+      odeia (§§10 e 11), as perguntas sobre a internet (§13) e 1 João 4:4 (§17).</p>
+    </div>
+  </section>
+
+  <section class="wrapup" id="resumo">
+    <h2 class="sect">Resumo: os pontos altos deste estudo</h2>
+    <h3 class="sub">O caminho que percorremos</h3>
+    <ol class="recap">
+      <li data-step="1"><b>Um ar que está em todo lugar.</b> Satanás usa o espírito do mundo, que a gente respira sem perceber. <em>§1 a §5</em></li>
+      <li data-step="2"><b>Cuidar da língua.</b> O que sai da boca vem do coração. <em>§6 a §8</em></li>
+      <li data-step="3"><b>Odiar o que Jeová odeia.</b> Os conselhos dele são sempre para o nosso bem. <em>§9 a §11</em></li>
+      <li data-step="4"><b>Cuidado com a internet.</b> Tempo, olhos e cuidado com o que é falso. <em>§12 a §14</em></li>
+      <li data-step="5"><b>Você consegue.</b> Gloria e Robert mudaram, e Jeová é mais forte. <em>§15 a §17</em></li>
+    </ol>
+    <h3 class="sub">Os sete pontos altos</h3>
+    <ol class="highs">
+      <li>Satanás não está em todo lugar, mas o espírito do mundo está, e muitos fazem a vontade dele sem perceber.</li>
+      <li>O espírito do mundo é como ar poluído: tóxico, sutil e sempre presente.</li>
+      <li>Para mudar o jeito de falar, é preciso mudar o coração e vestir a nova personalidade.</li>
+      <li>Os padrões de Jeová não estão ultrapassados: o que ele pede é sempre para o nosso bem.</li>
+      <li>Quando um desejo errado começa, afastar na hora os olhos e a mente, como José.</li>
+      <li>Na internet: limitar o tempo, desviar os olhos e conferir antes de acreditar. Os pais acompanham os filhos.</li>
+      <li>Jeová é maior do que Satanás e dá o espírito santo a quem pede. Dá para vencer.</li>
+    </ol>
+    <h3 class="sub">Três frases para o encerramento</h3>
+    <ul class="closing">
+      <li>“Não dá para parar de respirar, mas dá para fechar a janela.”</li>
+      <li>“Quando o coração muda, a fala muda junto.”</li>
+      <li>“Aquele que está com a gente é maior do que aquele que está com o mundo.”</li>
+    </ul>
+  </section>
+
+<section class="backup" id="backup">
+    <h2 class="sect">Suas respostas</h2>
+    <p class="bkp-txt">Cada campo já vem com um comentário pronto. O que você ajustar fica salvo automaticamente
+    <b>neste navegador, neste aparelho</b>. Para levar para outro aparelho, baixe o arquivo aqui e carregue no outro
+    lado.</p>
+    <p class="bkp-status" id="backupStatus"></p>
+    <div class="bkp-acoes">
+      <button class="btn" type="button" id="backupSave">Baixar minhas respostas</button>
+      <button class="btn" type="button" id="backupLoad">Carregar de um arquivo</button>
+      <input type="file" id="backupFile" accept="application/json,.json" hidden>
+    </div>
+    <p class="bkp-nota">O arquivo é um .json com os seus comentários e as anotações marcadas como vistas.</p>
+  </section>
+
+  <div class="colophon">
+    <p>Preparação baseada no artigo de estudo “Proteja-se contra ‘o espírito do mundo’”, A Sentinela, edição de estudo
+    de setembro de 2026, para a semana de 30 de novembro a 6 de dezembro de 2026. Complementos tirados do Guia de
+    Pesquisa, das notas de estudo e das notas de rodapé da Tradução do Novo Mundo; cada um mostra o caminho da fonte no
+    botão “de onde veio”. Bíblia: Tradução do Novo Mundo (edição de estudo), extraída do JW Library.</p>
+    <p>Os resumos, os comentários base, as ilustrações, as anotações e o roteiro são notas de preparação pessoal, não
+    material publicado pelas Testemunhas de Jeová. O artigo, as imagens e o texto da Bíblia são propriedade da Watch
+    Tower Bible and Tract Society.</p>
+  </div>
+
+</main>
+
+<dialog class="sheet" id="sheet" aria-label="Anotação">
+  <div class="sheet-box" id="sheetBox"></div>
+</dialog>
+
+<dialog class="drawer" id="drawer" aria-label="Roteiro de anotações">
+  <div class="drawer-box">
+    <div style="display:flex;align-items:flex-start;gap:.6rem">
+      <div>
+        <h3>Roteiro</h3>
+        <p class="hint">Todas as anotações, agrupadas por tipo. Clique para abrir e rolar até o trecho.</p>
+      </div>
+      <button class="sheet-close" type="button" id="drawerClose" aria-label="Fechar" style="margin-left:auto">&#10005;</button>
+    </div>
+    <div id="drawerList"></div>
+  </div>
+</dialog>
+
+<script src="assets/js/verses.js?v=4"></script>
+<script src="assets/js/notes.js?v=4"></script>
+<script src="assets/js/app.js?v=4"></script>
+</body>
+</html>
