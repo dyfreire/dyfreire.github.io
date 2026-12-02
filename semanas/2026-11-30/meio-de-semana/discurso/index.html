@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discurso: o carro celestial</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%9E%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Discurso de 10 minutos de Ezequiel 1 e 2, com vídeo, falas prontas e fontes.">
+<style>
+  :root{
+    --bg:#0f1622; --panel:#172131; --panel2:#1c2940; --line:#243044;
+    --text:#e7eef7; --muted:#a8b3c4; --accent:#7fb6ff; --accent2:#aeeea0;
+    --warn:#ffb86b; --danger:#ff7575; --gold:#ffd700;
+    --jewel:#b48ee8; --jewel-bg:#2a1f3d; --jewel-line:#7c5fbf;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1020px;margin:0 auto;padding:24px 20px 80px}
+  header.hero{padding:20px 22px;background:linear-gradient(180deg,#2a1f3d,#101a2a);border:1px solid var(--jewel-line);border-radius:14px;margin-bottom:18px}
+  header.hero h1{margin:0 0 6px;font-size:1.5rem;color:var(--text)}
+  header.hero h2{margin:8px 0 4px;font-size:1.05rem;color:var(--jewel);font-weight:600}
+  header.hero p{margin:4px 0;color:var(--muted);font-size:.95rem}
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  .meta-row .pill{background:var(--panel2);border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:.78rem;color:var(--muted)}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:18px;position:sticky;top:8px;z-index:5}
+  .toolbar input[type=search]{flex:1;min-width:220px;background:#0c1422;border:1px solid var(--line);color:var(--text);padding:10px 12px;border-radius:8px;outline:none}
+  .toolbar input[type=search]:focus{border-color:var(--jewel)}
+  .toolbar button{background:var(--panel2);color:var(--text);border:1px solid var(--line);padding:9px 12px;border-radius:8px;cursor:pointer;font-weight:600;font-size:.85rem}
+  .toolbar button:hover{border-color:var(--jewel)}
+  .pill{background:var(--panel2);border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:.8rem;color:var(--muted)}
+  .pill.on{background:var(--jewel);color:#1a0f3a;border-color:transparent;font-weight:600}
+  .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:18px}
+  .toc a{padding:10px 12px;background:var(--panel2);border-radius:8px;border:1px solid var(--line);text-decoration:none;color:#cfe7ff;font-size:.9rem}
+  .toc a:hover{border-color:var(--jewel)}
+  .toc a .num{color:var(--jewel);font-weight:700;margin-right:6px}
+  details.j{background:var(--panel);border:1px solid var(--jewel-line);border-radius:12px;margin-bottom:14px;overflow:hidden}
+  details.j[open]{box-shadow:0 0 0 1px var(--jewel-line) inset,0 0 24px rgba(180,142,232,0.15)}
+  details.j>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;gap:12px;align-items:center}
+  details.j>summary::-webkit-details-marker{display:none}
+  .j-num{min-width:48px;height:48px;background:linear-gradient(135deg,#7c5fbf,#b48ee8);border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.05rem;color:#1a0f3a;flex-shrink:0}
+  .j-title{flex:1;font-weight:600;font-size:1.02rem;color:var(--text)}
+  .j-status{font-size:.8rem;color:var(--muted)}
+  .j-status.answered{color:var(--accent2)}
+  .j-body{padding:6px 18px 18px}
+  .block{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:14px}
+  .block h4{margin:0 0 8px;font-size:1rem;color:var(--jewel);letter-spacing:.2px}
+  .block h5{margin:14px 0 6px;color:#cfe7ff;font-size:.95rem}
+  .block ol,.block ul{padding-left:22px;margin:6px 0}
+  .block p{margin:.55rem 0}
+  .block em{color:#ffd0a8}
+  .verse-chip{display:inline-block;background:#143256;border:1px solid #21477e;color:#bcd9ff;padding:2px 8px;border-radius:999px;font-size:.78rem;margin:0 4px;text-decoration:none;font-weight:600}
+  .verse-chip.base{background:var(--gold);color:#3a2c00;border-color:var(--gold);font-weight:700}
+  .verse-chip.base::before{content:"★ ";font-size:.85em}
+  .quote{border-left:3px solid var(--jewel);background:#0e1a2e;padding:10px 14px;border-radius:6px;margin:10px 0;color:#e6f1ff;font-size:.93rem}
+  .quote .src{display:block;color:var(--muted);font-size:.78rem;margin-top:6px;font-style:italic}
+  .learn{border-left:4px solid var(--gold);background:linear-gradient(180deg,#2a1f3d,#1a1f3d);padding:14px 16px;border-radius:8px;margin:12px 0}
+  .learn h4{margin:0 0 8px;color:var(--gold);font-size:1rem}
+  .learn ul{margin:0;padding-left:22px}
+  .learn li{margin:6px 0}
+  .connection{background:#1a2336;border:1px dashed #4a6080;color:#cfd8e8;padding:12px;border-radius:10px;margin:10px 0;font-size:.9rem}
+  .status-toggle{cursor:pointer;font-size:.85rem;color:var(--muted);user-select:none}
+  .status-toggle:hover{color:var(--jewel)}
+  .status-toggle:hover{color:var(--jewel)}
+  .section-divider{text-align:center;color:var(--jewel);font-size:1.1rem;font-weight:700;margin:30px 0 14px;letter-spacing:.5px}
+  .apply-card{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}
+  .apply-cell{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .apply-cell strong{display:block;color:var(--jewel);font-size:.85rem;margin-bottom:4px;letter-spacing:.5px;text-transform:uppercase}
+  .apply-cell p{margin:0;font-size:.9rem}
+  footer{color:var(--muted);font-size:.85rem;margin-top:24px;text-align:center}
+  @media print{
+    body{background:#fff;color:#000}
+    .toolbar{display:none}
+    .block,.learn,.apply-cell{border:1px solid #888;background:#fff;color:#000}
+    .quote{background:#f4f4f4;color:#000;border-color:#888}
+    details.j{break-inside:avoid}
+  }
+
+  .coment{border-color:#3d6b4a;background:#14261c}
+  .coment h4{color:var(--accent2)}
+  .fonte{color:var(--muted);font-size:.8rem;margin:8px 0 0}
+  .oficial{border:1px solid var(--gold);border-radius:12px;padding:16px 18px;background:var(--panel);margin-bottom:18px}
+  .oficial h3{margin:0 0 6px;color:var(--gold);font-size:1rem}
+  .oficial .q{font-weight:600;font-size:1.02rem;margin:4px 0 10px}
+  details.rastro{margin:10px 0 0;border:1px dashed var(--line);border-radius:10px;padding:6px 12px;background:var(--panel2)}
+  details.rastro summary{cursor:pointer;color:var(--muted);font-size:.85rem}
+  details.rastro ol{margin:8px 0 6px 18px;padding:0;font-size:.85rem}
+  details.rastro p{margin:6px 0;font-size:.88rem}
+  details.rastro .citar{color:var(--text)}
+  details.rastro .obs{color:var(--muted);font-style:italic}
+  details.rastro a{color:var(--accent)}
+  details.rastro hr{border:0;border-top:1px dashed var(--line);margin:8px 0}
+  .pessoal{color:var(--muted);font-size:.8rem;font-style:italic;margin:8px 0 0}
+  .src-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:12px 0}
+  .src-card h3{margin:0 0 4px;font-size:1rem;color:var(--accent)}
+  .src-card .tag{font-size:.78rem;color:var(--muted);margin:0 0 8px}
+  .src-card p{margin:.5rem 0}
+  .src-card mark{background:#3a3110;color:#ffe9a8;padding:0 2px;border-radius:3px}
+  .roteiro{display:grid;gap:10px}
+  .rot{display:grid;grid-template-columns:92px 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .rot .t{font-family:ui-monospace,Menlo,monospace;color:var(--gold);font-weight:700}
+  .rot .t span{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
+  .rot h4{margin:0 0 4px;color:var(--text)}
+  .rot p{margin:.35rem 0}
+  .rot.video{border-color:var(--gold)}
+  .fala{border-left:3px solid var(--accent2);padding:6px 12px;background:#12221a;border-radius:6px;font-style:italic}
+  .fala.leia{border-left-color:var(--gold);background:var(--panel2);font-style:normal}
+  .insight{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+  .ins{background:var(--panel2);border:1px solid var(--jewel-line);border-radius:10px;padding:12px 14px}
+  .ins b{color:var(--jewel)}
+  .fig{margin:12px 0}
+  .fig img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+  .fig figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
+  .vtl{list-style:none;margin:8px 0;padding:0}
+  .vtl li{margin:4px 0}
+  .vtl b{font-family:ui-monospace,Menlo,monospace;color:var(--gold);margin-right:6px}
+  h2.sec{margin:28px 0 10px;color:var(--jewel);font-size:1.15rem}
+  .back{display:inline-block;margin:0 0 12px;color:var(--muted);font-size:.85rem;text-decoration:none}
+  .back:hover{color:var(--accent)}
+  @media (max-width:600px){.wrap{padding:16px 16px 60px}.toolbar{position:static}.rot{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../../../../">&larr; Calendário das reuniões</a>
+
+<header class="hero">
+  <h1>🛞 Acompanhe o passo do carro celestial de Jeová</h1>
+  <h2>Tesouros da Palavra de Deus · discurso de 10 min · Ezequiel 1 e 2 · 30 de novembro a 6 de dezembro de 2026</h2>
+  <p>O esboço da apostila, um roteiro cronometrado com falas prontas (já contando os 4 min 11 s do vídeo), o
+  resumo do vídeo com os minutos, os insights e as fontes separadas com o trecho que interessa marcado. Cada bloco tem
+  o botão “de onde veio”.</p>
+  <div class="meta-row">
+    <span class="pill">⏱ 10 min (vídeo 4:11 + fala)</span><span class="pill">📚 rr cap. 3 · od cap. 1</span>
+    <span class="pill">🔎 Guia de Pesquisa incluído</span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Seções">
+  <a href="#esboco"><span class="num">1</span>Esboço da apostila</a>
+  <a href="#roteiro"><span class="num">2</span>Roteiro de 10 minutos</a>
+  <a href="#video"><span class="num">3</span>O vídeo, minuto a minuto</a>
+  <a href="#insights"><span class="num">4</span>Insights para usar</a>
+  <a href="#fontes"><span class="num">5</span>Fontes separadas</a>
+</nav>
+
+<h2 class="sec" id="esboco">1. O esboço da apostila</h2>
+<div class="oficial">
+  <h3>Como está na apostila</h3>
+  <ul>
+    <li><b>[Mostre o VÍDEO <i>Introdução a Ezequiel</i>.]</b></li>
+    <li><b>A parte celestial da organização de Jeová é representada por um carro imenso que é extremamente rápido e
+    consegue mudar de direção com muita facilidade.</b> (Eze. 1:16-18; <i>rr</i> 37-38 §§ 18-19)</li>
+    <li><b>Jeová controla os movimentos desse carro.</b> (Eze. 1:20, 26-28; <i>rr</i> 38-39 §§ 21-24)</li>
+    <li><b>PARA MEDITAR:</b> O que eu preciso fazer para acompanhar o carro celestial?</li>
+  </ul>
+  <figure class="fig"><img src="img/carro-celestial.jpg" alt="O enorme carro celestial de Jeová flutua em frente a Ezequiel.">
+    <figcaption><b>Imagem da apostila:</b> O enorme carro celestial de Jeová flutua em frente a Ezequiel.</figcaption></figure>
+  <div class="learn"><h4>💡 O fio do discurso, em uma frase</h4>
+  <p><b>O carro de Jeová é enorme, rápido e vê tudo, e quem o dirige é Jeová pelo seu espírito.</b> A nossa parte é
+  acompanhar o passo, crescendo espiritualmente e usando bem o que temos na obra dele.</p></div>
+  <p class="pessoal">A frase do fio é preparação pessoal, montada a partir dos três pontos da apostila.</p>
+</div>
+
+<h2 class="sec" id="roteiro">2. Roteiro de 10 minutos, com falas prontas</h2>
+<p class="fonte">Tempo estimado: 756 palavras faladas (com as leituras) a 140 palavras por minuto, mais o
+vídeo. Total: 9:35. O vídeo é longo (4:11), por isso a fala é enxuta. As falas sem fonte estão marcadas
+como preparação pessoal.</p>
+<div class="roteiro">
+  <div class="rot"><div class="t">0:00<span>16 s</span></div><div>
+    <h4>Abertura</h4>
+    <p class="fala">“Imagine um carro com rodas tão altas que você precisa inclinar a cabeça para trás para ver o topo. Foi o que Ezequiel viu numa visão. Vamos assistir a um vídeo que apresenta o livro de Ezequiel.”</p>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:18</li><li>“Comecei a ter visões de Deus” (rr cap. 3 pars. 15-17)</li><li>página 37, parágrafo 15</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 37, parágrafo 15</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=22" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div></div>
+  <div class="rot video"><div class="t">0:16<span>4 min 11 s</span></div><div>
+    <h4>▶️ Mostre o VÍDEO <i>Introdução a Ezequiel</i></h4>
+    <p>Resumo e minutos estão na seção 3. Ao terminar, emende direto com o ponto 1.</p>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, parte 1</li><li>VÍDEO <i>Introdução a Ezequiel</i> (4:11)</li><li>jw.org, API de mídia (mediator): pub-nwtsv_260_VIDEO</li><li>legenda oficial (VTT)</li></ol><p class="citar"><b>Para citar:</b> Vídeo <i>Introdução a Ezequiel</i>, no jw.org</p><p><a href="https://www.jw.org/open?lank=pub-nwtsv_260_VIDEO&amp;wtlocale=T" target="_blank" rel="noopener">abrir no jw.org</a></p></details></div></div>
+  <div class="rot"><div class="t">4:27<span>2 min 09 s</span></div><div>
+    <h4>1. Um carro imenso, rápido e que muda de direção com facilidade (Eze. 1:16-18)</h4>
+    <p class="fala">“O vídeo mostrou que Ezequiel estava exilado em Babilônia e viu a parte celestial da organização de Jeová. Vamos ler Ezequiel 1:16-18.”</p><p class="fala leia">📖 <b>Leia Ezequiel 1:16-18.</b></p><div class="quote"><span class="verse-chip">Ezequiel 1:16-18</span> <sup>16</sup> As rodas e sua estrutura pareciam brilhar como o crisólito, e as quatro pareciam iguais. Sua aparência e estrutura eram como se uma roda estivesse dentro de outra. <sup>17</sup> Quando se moviam, elas podiam ir em qualquer uma das quatro direções, sem se virar enquanto iam. <sup>18</sup> Seus aros tinham uma altura impressionante, e os aros das quatro estavam cheios de olhos em toda a volta.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div><p class="fala">“Esse carro representa a parte celestial da organização de Jeová: os anjos fiéis, todos servindo unidos. E Jeová está no trono, acima de tudo.”</p><p class="fala">“Cada roda parecia ter outra roda dentro, cruzada. Por isso o carro vai para qualquer lado sem virar. As rodas são tão grandes que cobrem uma distância enorme numa volta só.”</p><p class="fala">“E os aros estão cheios de olhos. O livro A Adoração Pura diz que a organização celestial vê tudo o que está acontecendo. Os anjos podem ir a qualquer parte do Universo. Provérbios 15:3 diz: Os olhos de Jeová estão em todo lugar, vigiando tanto os maus como os bons.”</p><p class="fala">“O parágrafo 19 diz que governos humanos às vezes não sabem para onde ir e acabam em tragédia. Mas Jeová está no controle do carro e pode se adaptar a qualquer situação. O próprio nome dele dá essa ideia: ele se torna o que for necessário. Num momento, ele é um Guerreiro que luta pelo seu povo. No outro, consola o pecador arrependido.”</p><p class="fala">“Pense no irmão idoso que recebe a notícia de uma doença séria. Ele pode achar que ninguém percebeu. Mas o carro de Jeová vê tudo, e Jeová pode se tornar o que esse irmão precisa: a força para aguentar o tratamento e a paz para dormir à noite.” <span class="pessoal">(preparação pessoal)</span></p>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, parte 1</li><li>VÍDEO <i>Introdução a Ezequiel</i> (4:11)</li><li>jw.org, API de mídia (mediator): pub-nwtsv_260_VIDEO</li><li>legenda oficial (VTT)</li></ol><p class="citar"><b>Para citar:</b> Vídeo <i>Introdução a Ezequiel</i>, no jw.org</p><p><a href="https://www.jw.org/open?lank=pub-nwtsv_260_VIDEO&amp;wtlocale=T" target="_blank" rel="noopener">abrir no jw.org</a></p><hr><ol><li>Livro <i>A Adoração Pura</i>, capítulo 3 (o mesmo da apostila)</li><li>páginas 32-33, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, páginas 32 e 33, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=14" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:16</li><li>“Comecei a ter visões de Deus” (rr cap. 3 pars. 13-17)</li><li>página 37, parágrafo 16</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 37, parágrafo 16</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:17</li><li>“Comecei a ter visões de Deus” (rr cap. 3 pars. 16-17)</li><li>página 37, parágrafo 17</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 37, parágrafo 17</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>páginas 37-38, parágrafo 18</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, páginas 37 e 38, parágrafo 18</p><p class="obs">É a referência que a apostila dá para o ponto 1 (rr 37-38 §§ 18-19).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=25" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 38, parágrafo 19</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 38, parágrafo 19</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=26" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details></div></div>
+  <div class="rot"><div class="t">6:36<span>1 min 33 s</span></div><div>
+    <h4>2. Jeová controla os movimentos do carro (Eze. 1:20, 26-28)</h4>
+    <p class="fala">“Mas quem faz esse carro andar? Vamos ler Ezequiel 1:20.” <span class="pessoal">(preparação pessoal)</span></p><p class="fala leia">📖 <b>Leia Ezequiel 1:20.</b></p><div class="quote"><span class="verse-chip">Ezequiel 1:20</span> <sup>20</sup> Elas iam aonde o espírito as impelia, aonde quer que o espírito fosse. As rodas se elevavam junto com elas, pois o espírito que agia nas criaturas viventes também estava nas rodas.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div><p class="fala">“Que espírito é esse? O livro responde: é o espírito santo, a força mais poderosa do Universo. Ele faz o carro andar, une as partes e controla cada movimento.”</p><p class="fala">“Depois Ezequiel olhou para cima. Nos versículos 26 a 28, ele mal encontra palavras. Viu um trono que parecia de safira, e alguém sentado nele, com uma luz em volta como a de um arco-íris.”</p><p class="fala">“O arco-íris lembra o pacto de paz que Jeová fez depois do Dilúvio. O livro diz: Jeová é todo-poderoso, mas também é um Deus de paz. E os seus servos fiéis podem sentir essa mesma paz.”</p><p class="fala">“Ezequiel caiu com o rosto por terra. A Sentinela de novembro de 2022 diz que, toda vez que lembrava dessa visão, ele provavelmente se sentia fortalecido para fazer o seu ministério com a ajuda do espírito.”</p><p class="fala">“E repare num detalhe do versículo 19: as rodas tocavam o chão. O livro diz que isso mostra que o carro não estava longe dos humanos. Jeová estava interessado no seu povo exilado e cuidaria deles ali mesmo.”</p>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 39, parágrafo 22</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 39, parágrafo 22</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=30" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 39, parágrafo 23</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 39, parágrafo 23</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=31" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 40, parágrafo 24</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 40, parágrafo 24</p><p class="obs">A apostila indica as páginas 38-39; o parágrafo 24 começa no alto da página 40.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=32" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:28</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 4, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 4, parágrafo 7</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:19</li><li>“Comecei a ter visões de Deus” (rr cap. 3 par. 26)</li><li>página 40</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 40, parágrafo 26</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=34" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details></div></div>
+  <div class="rot"><div class="t">8:09<span>1 min 09 s</span></div><div>
+    <h4>PARA MEDITAR: o que eu preciso fazer para acompanhar o carro celestial?</h4>
+    <p class="fala">“A apostila deixa uma pergunta para meditar: o que eu preciso fazer para acompanhar o carro celestial?”</p><p class="fala">“O livro Organizados para Fazer a Vontade de Jeová diz que acompanhar o passo da organização envolve mais do que assistir às reuniões e pregar. Em primeiro lugar, tem a ver com progresso espiritual: ficar em dia com o alimento espiritual. E também usar bem o nosso tempo, energia e recursos na obra de Jeová.”</p><p class="fala">“O livro diz que, quando acompanhamos esse carro, mostramos que confiamos em Jeová. E o Salmo 29:11 promete: Jeová dará força ao seu povo.”</p><p class="fala">“O livro A Adoração Pura avisa que Satanás gostaria de nos fazer pensar que estamos sozinhos, longe de Jeová e da sua organização. Não deixe essa mentira criar raiz no coração.”</p><p class="fala">“Para quem não sai mais de casa, acompanhar o carro pode ser ouvir a reunião pelo telefone e ler A Sentinela antes do estudo, para dar um comentário curto. Jeová vê esse esforço.” <span class="pessoal">(preparação pessoal)</span></p>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>jw.org</li><li>Apostila Vida e Ministério, novembro-dezembro de 2026</li><li>30 de novembro a 6 de dezembro</li><li>parte 1, PARA MEDITAR</li></ol><p class="citar"><b>Para citar:</b> Apostila <i>Vida e Ministério</i> de novembro-dezembro de 2026</p><p><a href="https://www.jw.org/pt/biblioteca/jw-apostila-do-mes/novembro-dezembro-2026-mwb/Programa%C3%A7%C3%A3o-da-Reuni%C3%A3o-Vida-e-Minist%C3%A9rio-para-30-de-novembro-6-de-dezembro-de-2026/" target="_blank" rel="noopener">abrir no jw.org</a></p><hr><ol><li>wol.jw.org</li><li>busca: “acompanhar carro celestial”</li><li>Livro <i>Organizados para Fazer a Vontade de Jeová</i></li><li>capítulo 1, “Organizados para fazer a vontade de Jeová”</li><li>páginas 10-11, parágrafo 16</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Organizados para Fazer a Vontade de Jeová</i>, capítulo 1, parágrafo 16</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102014931#h=20" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>wol.jw.org</li><li>busca: “acompanhar carro celestial”</li><li>Livro <i>Organizados para Fazer a Vontade de Jeová</i></li><li>capítulo 1, “Organizados para fazer a vontade de Jeová”</li><li>página 11, parágrafo 17</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Organizados para Fazer a Vontade de Jeová</i>, capítulo 1, página 11, parágrafo 17</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102014931#h=21" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Livro <i>A Adoração Pura</i>, capítulo 3</li><li>subtítulo “O carro e você”</li><li>páginas 40-41, parágrafo 27</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, páginas 40 e 41, parágrafo 27</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=36" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div></div>
+  <div class="rot"><div class="t">9:17<span>18 s</span></div><div>
+    <h4>Conclusão</h4>
+    <p class="fala">“O carro de Jeová é enorme, rápido e vê tudo. Quem está no controle é Jeová, um Deus de poder e de paz. Como Ezequiel, podemos ficar admirados e fortalecidos. Vamos fazer a nossa parte para acompanhar o passo desse carro.” <span class="pessoal">(preparação pessoal)</span></p>
+    </div></div>
+  <div class="rot"><div class="t">9:35<span>fim</span></div><div><h4>Fim da parte</h4></div></div>
+</div>
+
+<div class="block"><h4>✂️ Se o tempo apertar</h4>
+  <p>Corte a fala das rodas cruzadas, a do versículo 19 (as rodas tocavam o chão) e a cena do irmão doente. <b>Não pode faltar:</b> a leitura de 1:16-18 com o que
+  o carro representa; os olhos (a organização vê tudo) e Jeová que se adapta (§ 19); a leitura de 1:20 com o espírito
+  santo movendo o carro; o arco-íris (Deus de poder e de paz); e a resposta do PARA MEDITAR: acompanhar o passo é
+  crescer espiritualmente, ficar em dia com o alimento espiritual e usar bem o que temos.</p>
+</div>
+<div class="block"><h4>📖 O versículo 19, para ter à mão</h4>
+  <div class="quote"><span class="verse-chip">Ezequiel 1:19</span> Sempre que as criaturas viventes se moviam, as rodas se moviam junto com elas; quando as criaturas viventes se elevavam do chão, as rodas também se elevavam.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:19</li><li>“Comecei a ter visões de Deus” (rr cap. 3 par. 26)</li><li>página 40</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 40, parágrafo 26</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=34" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Livro <i>A Adoração Pura</i>, capítulo 3</li><li>subtítulo “O carro e você”</li><li>páginas 40-41, parágrafo 27</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, páginas 40 e 41, parágrafo 27</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=36" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+</div>
+
+<h2 class="sec" id="video">3. O vídeo <i>Introdução a Ezequiel</i>, minuto a minuto</h2>
+<figure class="fig"><img src="img/video-ezequiel.jpg" alt="Imagem de capa do vídeo Introdução a Ezequiel.">
+  <figcaption>Vídeo de 4:11. <a href="https://www.jw.org/open?lank=pub-nwtsv_260_VIDEO&wtlocale=T" target="_blank" rel="noopener">Abrir no jw.org</a>.
+  Texto tirado da legenda oficial.</figcaption></figure>
+<ul class="vtl"><li><b>0:07</b>Ezequiel era filho de um sacerdote e serviu como profeta.</li><li><b>0:14</b>Ele morou em Judá até 617 antes de Cristo quando o rei Joaquim foi obrigado a se render à Babilônia. Ezequiel estava entre os judeus que foram levados para a Babilônia pelo rei Nabucodonosor.</li><li><b>0:30</b>Em 613 antes de Cristo, Jeová disse para Ezequiel servir como profeta para os judeus que estavam presos em Babilônia. Por 22 anos, Ezequiel cumpriu fielmente essa designação.</li><li><b>0:45</b>Por volta de 591 antes de Cristo, ele terminou seu livro. Ezequiel serviu como profeta na mesma época em que Obadias e Jeremias eram profetas em Judá e Daniel em Babilônia.</li><li><b>1:01</b>Todo o livro de Ezequiel destaca a santificação do nome de Jeová. A expressão “Soberano Senhor Jeová” aparece 217 vezes.</li><li><b>1:19</b>Nos capítulos 1 a 3, lemos sobre as incríveis visões que Ezequiel teve enquanto estava no rio Quebar. No meio de uma grande tempestade, Ezequiel vê quatro querubins, cada um com quatro faces: uma de homem, uma de leão, uma de touro e uma de águia. Essas faces representam algumas qualidades de Jeová.</li><li><b>1:48</b>Ezequiel ficou impressionado quando viu a parte celestial da organização de Jeová. Na visão, a organização celestial é representada por um carro celestial dirigido pelo espírito de Deus.</li><li><b>2:00</b>Os capítulos 4 a 24 falam do julgamento de Jeová contra Jerusalém e seu povo desobediente e idólatra. Para mostrar o que Deus faria com o seu povo, Ezequiel fez algumas coisas diferentes. Por exemplo, Jeová pediu para Ezequiel desenhar a cidade de Jerusalém em um tijolo para ensinar que ela seria cercada. Para mostrar que isso ia mesmo acontecer, Ezequiel se deitou de lado por 430 dias.</li><li><b>2:30</b>Nos capítulos 25 a 32, lemos sobre as nações vizinhas de Israel. Jeová condena essas nações por serem inimigas do seu povo e lutarem contra ele. Por meio de Ezequiel, Jeová profetizou que ia destruir a cidade de Tiro e seu rei.</li><li><b>3:14</b>Os capítulos 33 a 48, trazem uma mensagem de esperança e falam que a adoração pura seria restaurada. Os capítulos 40 a 48 mostram a visão que Ezequiel teve sobre o templo. Essa visão mostra que os adoradores de Jeová devem seguir elevados padrões.</li><li><b>3:37</b>Enquanto estuda o livro de Ezequiel, veja como Jeová tem qualidades maravilhosas, como Ezequiel foi sempre obediente a Deus, e a promessa de Jeová de unir todas as pessoas na adoração pura por meio do seu Reino.</li></ul>
+<details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, parte 1</li><li>VÍDEO <i>Introdução a Ezequiel</i> (4:11)</li><li>jw.org, API de mídia (mediator): pub-nwtsv_260_VIDEO</li><li>legenda oficial (VTT)</li></ol><p class="citar"><b>Para citar:</b> Vídeo <i>Introdução a Ezequiel</i>, no jw.org</p><p><a href="https://www.jw.org/open?lank=pub-nwtsv_260_VIDEO&amp;wtlocale=T" target="_blank" rel="noopener">abrir no jw.org</a></p></details>
+
+<h2 class="sec" id="insights">4. Insights para usar no discurso</h2>
+<div class="insight">
+  <div class="ins"><b>O que o carro representa.</b> “A parte celestial da gloriosa organização universal de Jeová”:
+  os anjos, todos servindo de maneira unida, com Jeová no trono. <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Livro <i>A Adoração Pura</i>, capítulo 3 (o mesmo da apostila)</li><li>páginas 32-33, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, páginas 32 e 33, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=14" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Rodas cruzadas.</b> Duas rodas, “uma no meio da outra em ângulo reto”. Por isso o carro vai em
+  qualquer direção. <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:16</li><li>“Comecei a ter visões de Deus” (rr cap. 3 pars. 13-17)</li><li>página 37, parágrafo 16</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 37, parágrafo 16</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Sem frear, sem virar.</b> “O carro muda de direção sem precisar virar nem diminuir a
+  velocidade!” E anda como relâmpago (Eze. 1:14). <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:17</li><li>“Comecei a ter visões de Deus” (rr cap. 3 pars. 16-17)</li><li>página 37, parágrafo 17</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 37, parágrafo 17</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Olhos em toda a volta.</b> A organização celestial “vê tudo o que está acontecendo”. Os anjos
+  vão a qualquer parte do Universo e relatam ao seu Soberano. <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>páginas 37-38, parágrafo 18</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, páginas 37 e 38, parágrafo 18</p><p class="obs">É a referência que a apostila dá para o ponto 1 (rr 37-38 §§ 18-19).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=25" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Um Deus flexível.</b> Jeová pode se tornar um Guerreiro que luta pelo seu povo e, “num piscar
+  de olhos”, um Deus que perdoa e consola. <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 38, parágrafo 19</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 38, parágrafo 19</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=26" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>O motor do carro.</b> O espírito santo “faz o carro andar, une suas partes e controla seus
+  movimentos perfeitamente sincronizados”. <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 39, parágrafo 22</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 39, parágrafo 22</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=30" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Poder e paz.</b> O arco-íris lembra o pacto de paz depois do Dilúvio: “Jeová é todo-poderoso,
+  mas também é um Deus de paz.” <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 40, parágrafo 24</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 40, parágrafo 24</p><p class="obs">A apostila indica as páginas 38-39; o parágrafo 24 começa no alto da página 40.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=32" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Lembrar a visão dá força.</b> Toda vez que se lembrava da visão, Ezequiel provavelmente se
+  sentia fortalecido para o ministério. <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:28</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 4, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 4, parágrafo 7</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>A pergunta certa.</b> “Estou acompanhando o passo dessa organização?” <details class="rastro"><summary>📍 de onde veio</summary><ol><li>wol.jw.org</li><li>busca: “acompanhar carro celestial”</li><li>Livro <i>Organizados para Fazer a Vontade de Jeová</i></li><li>capítulo 1, “Organizados para fazer a vontade de Jeová”</li><li>página 10, parágrafo 15</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Organizados para Fazer a Vontade de Jeová</i>, capítulo 1, página 10, parágrafo 15</p><p class="obs">A apostila não dá referência para o PARA MEDITAR; esta veio da busca no wol.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102014931#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+</div>
+
+<h2 class="sec" id="fontes">5. As fontes, separadas</h2>
+<p class="pessoal">Nos parágrafos abaixo, o texto é o da publicação. Só os travessões foram tirados: o que vem antes
+da referência bíblica final (a referência ficou entre parênteses) e o aposto “Jeová” no § 24, que ficou entre
+vírgulas.</p>
+
+<div class="src-card">
+  <h3><i>A Adoração Pura</i>, cap. 3, pp. 37-38 §§ 18-19</h3>
+  <p class="tag">Citado na apostila, ponto 1 ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=25" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <p><b>§ 18</b> Então, o que Jeová estava ensinando a Ezequiel e a todos os seus servos fiéis sobre a parte celestial de Sua organização? Vamos relembrar o que já vimos até aqui. A parte celestial da organização de Jeová é gloriosa e impressionante, como o brilho e o tamanho das rodas sugerem. <mark>Ela vê tudo o que está acontecendo, como sugerem os muitos olhos nas rodas</mark>. Os olhos de Jeová veem todas as coisas. (Pro. 15:3; Jer. 23:24) Além disso, Jeová tem muitos milhões de anjos. Ele pode enviá-los a qualquer parte do Universo. Os anjos podem ver tudo o que está acontecendo e relatar para o seu Soberano. (Leia Hebreus 1:13, 14.)</p>
+  <p><b>§ 19</b> Além disso, o carro é muito rápido e consegue mudar de direção com facilidade. Pense na grande diferença que existe entre a parte celestial da organização de Jeová e as instituições, as organizações e os governos humanos. Sem saber para onde ir, eles não conseguem se adaptar às circunstâncias e acabam tomando decisões que resultam em tragédias. <mark>Mas Jeová está no controle do seu carro e é um Deus flexível, que pode se adaptar a qualquer circunstância</mark>. O próprio nome dele dá a entender que ele pode se tornar o que for necessário para fazer a sua vontade. (Êxo. 3:13, 14) Por exemplo, Jeová pode rapidamente se tornar um Guerreiro poderoso que luta pelo seu povo. E num piscar de olhos ele pode mudar para um Deus que perdoa e consola até o mais triste dos pecadores arrependidos. Sal. 30:5; (Isa. 66:13.)</p>
+  <div class="quote"><span class="verse-chip">Provérbios 15:3</span> Os olhos de Jeová estão em todo lugar, Vigiando tanto os maus como os bons.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Hebreus 1:14</span> Não são todos eles espíritos que prestam serviço sagrado, enviados para servir os que vão herdar a salvação?<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Êxodo 3:14</span> Deus disse então a Moisés: “Eu Me Tornarei O Que Eu Decidir Me Tornar.” E acrescentou: “Isto é o que você deve dizer aos israelitas: ‘“Eu Me Tornarei” me enviou a vocês.’”<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Salmo 30:5</span> Pois estar sob a sua ira é apenas por um instante, Mas ser favorecido por ele é para a vida inteira. Ao anoitecer talvez venha o choro, mas de manhã há gritos de alegria.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Isaías 66:13</span> Assim como a mãe consola o seu filho, Assim continuarei a consolar vocês; E por causa de Jerusalém vocês serão consolados.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>páginas 37-38, parágrafo 18</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, páginas 37 e 38, parágrafo 18</p><p class="obs">É a referência que a apostila dá para o ponto 1 (rr 37-38 §§ 18-19).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=25" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 38, parágrafo 19</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 38, parágrafo 19</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=26" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+</div>
+
+<div class="src-card">
+  <h3><i>A Adoração Pura</i>, cap. 3, pp. 37 §§ 15-17 (as rodas)</h3>
+  <p class="tag">Guia de Pesquisa de Ezequiel 1:16-18 ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=22" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <p><b>§ 15</b> Ezequiel ficou admirado com o tamanho das rodas. Ele escreveu: “Seus aros tinham uma altura impressionante.” <mark>Dá para imaginar Ezequiel inclinando a cabeça para trás</mark> para tentar olhar os enormes aros brilhantes, que eram extremamente altos. E ele acrescentou este detalhe interessante: “Os aros das quatro [rodas] estavam cheios de olhos em toda a volta.” Mas talvez o mais fascinante fosse a estrutura das rodas. Ele explicou: “Sua aparência e estrutura eram como se uma roda estivesse dentro de outra.” O que isso significava?</p>
+  <p><b>§ 16</b> Pelo visto, cada roda que Ezequiel viu eram, na verdade, duas rodas, <mark>uma no meio da outra em ângulo reto</mark>. Isso explicaria por que essas rodas faziam o que Ezequiel disse: “Quando se moviam, elas podiam ir em qualquer uma das quatro direções, sem se virar enquanto iam.” O que essas rodas revelam sobre o carro celestial que Ezequiel viu?</p>
+  <p><b>§ 17</b> Rodas tão grandes assim cobririam uma enorme distância com apenas uma rotação. Aliás, a visão indica que o carro se move à velocidade de um relâmpago! (Eze. 1:14) Além disso, o formato diferente que essas rodas têm sugere que o carro tem uma capacidade incrível de mudar de direção, algo que os engenheiros bem que gostariam de imitar! <mark>O carro muda de direção sem precisar virar nem diminuir a velocidade!</mark> Mas ele não faz esse movimento de qualquer jeito. O fato de as rodas estarem cheias de olhos dá a entender que esse carro vê tudo o que está à sua volta, em qualquer direção.</p>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:18</li><li>“Comecei a ter visões de Deus” (rr cap. 3 pars. 15-17)</li><li>página 37, parágrafo 15</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 37, parágrafo 15</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=22" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:16</li><li>“Comecei a ter visões de Deus” (rr cap. 3 pars. 13-17)</li><li>página 37, parágrafo 16</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 37, parágrafo 16</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:17</li><li>“Comecei a ter visões de Deus” (rr cap. 3 pars. 16-17)</li><li>página 37, parágrafo 17</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 37, parágrafo 17</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+</div>
+
+<div class="src-card">
+  <h3><i>A Adoração Pura</i>, cap. 3, pp. 38-40 §§ 21-24</h3>
+  <p class="tag">Citado na apostila, ponto 2 ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=29" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <p><b>§ 21</b> Ezequiel olhou, então, para o que estava acima das rodas. Ele viu “o que parecia ser uma superfície cintilante e impressionante como gelo”. (Eze. 1:22) A enorme superfície estava muito acima dos querubins e seu brilho era muito impressionante. Mas, nesse ponto, alguém que entende de mecânica talvez tenha muitas perguntas sobre o carro, por exemplo: ‘O que segura a plataforma, ou superfície, acima das rodas? E como as rodas podem funcionar sem um eixo que ligue uma à outra?’ <mark>Devemos lembrar que esse carro não depende de leis físicas</mark>. Ele é simbólico; representa uma realidade que existe no mundo espiritual. Note, também, estas palavras importantes: “O espírito que agia nas criaturas viventes também estava nas rodas.” (Eze. 1:20, 21) Que espírito estava agindo naqueles querubins e nas rodas?</p>
+  <p><b>§ 22</b> Sem dúvida, era o espírito santo de Jeová, a força mais poderosa do Universo. <mark>Essa força ativa faz o carro andar, une suas partes e controla seus movimentos perfeitamente sincronizados</mark>. Agora, vamos voltar nossa atenção para Aquele que está no controle do carro.</p>
+  <p><b>§ 23</b> Leia Ezequiel 1:26-28. Em toda a descrição dessa visão, Ezequiel muitas vezes usou expressões como “aparência”, “parecia ser”, “semelhante” e “algo como”. Mas nesses versículos ele fez isso ainda mais. <mark>Pelo visto Ezequiel mal conseguia encontrar palavras para descrever o que estava vendo</mark>. Ele viu “algo semelhante a uma pedra de safira, que parecia um trono”. Consegue imaginar um trono esculpido numa enorme pedra de safira azul-escura? E sentado nele havia uma Pessoa importante, “alguém que parecia um homem”.</p>
+  <p><b>§ 24</b> Não era possível ver de forma nítida aquela Pessoa majestosa, Jeová, já que ele irradiava o que parecia ser fogo da cintura para cima e da cintura para baixo. Dá para imaginar o profeta tentando proteger os olhos por causa do brilho intenso. A seguir, Ezequiel viu algo de tirar o fôlego: “Havia uma luz resplandecente em todo o seu redor, como a de um arco-íris numa nuvem num dia chuvoso.” Você não fica animado ao ver um arco-íris? Ele lembra bem a glória do nosso Criador! Esse arco colorido no céu, que dá uma sensação de tranquilidade, também nos lembra do pacto de paz que Jeová fez depois do Dilúvio. (Gên. 9:11-16) <mark>Jeová é todo-poderoso, mas também é um Deus de paz</mark>. (Heb. 13:20) A paz reina no coração de Jeová, e todos os seus servos fiéis podem sentir essa mesma paz.</p>
+  <div class="quote"><span class="verse-chip">Hebreus 13:20</span> Que o Deus de paz, que com o sangue de um pacto eterno levantou dentre os mortos o grande pastor das ovelhas, o nosso Senhor Jesus,<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>páginas 38-39, parágrafo 21</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, páginas 38 e 39, parágrafo 21</p><p class="obs">É a referência que a apostila dá para o ponto 2 (rr 38-39 §§ 21-24).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=29" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 39, parágrafo 22</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 39, parágrafo 22</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=30" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 39, parágrafo 23</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 39, parágrafo 23</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=31" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 3, “Comecei a ter visões de Deus”</li><li>página 40, parágrafo 24</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 3, página 40, parágrafo 24</p><p class="obs">A apostila indica as páginas 38-39; o parágrafo 24 começa no alto da página 40.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017163#h=32" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+</div>
+
+<div class="src-card">
+  <h3><i>Organizados para Fazer a Vontade de Jeová</i>, cap. 1, §§ 15-17</h3>
+  <p class="tag">PARA MEDITAR (a apostila não dá referência; veio da busca no wol) ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102014931#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <figure class="fig"><img src="img/acompanhar-carro.jpg" alt="Conjunto de imagens: Cenas mostrando como acompanhar o passo do carro celestial de Jeová. 1. Um casal assiste ao JW Broadcasting. 2. Um irmão dirige o estudo de A Sentinela no Salão do Reino. 3. Um grande congresso com muitos irmãos na assistência.">
+    <figcaption><b>Imagem da apostila:</b> cenas mostrando como acompanhar o passo do carro celestial de Jeová. 1. Um
+    casal assiste ao JW Broadcasting. 2. Um irmão dirige o estudo de <i>A Sentinela</i> no Salão do Reino. 3. Um
+    grande congresso com muitos irmãos na assistência.</figcaption></figure>
+  <p><b>§ 15</b> Cada roda desse carro tem outra do mesmo tamanho atravessada dentro dela. É por isso que se pode dizer que as rodas podiam “ir em qualquer uma das quatro direções”. (Eze. 1:17) As rodas podem mudar de direção instantaneamente. Mas esse carro não anda sem controle nem supervisão. Jeová não permite que sua organização siga em qualquer direção em que ela talvez queira ir. Ezequiel 1:20 diz: “Elas iam aonde o espírito as impelia, aonde quer que o espírito fosse.” Portanto, é Jeová que, por meio de seu espírito, faz com que sua organização vá para onde quer que ele queira. A pergunta que devemos fazer a nós mesmos é: ‘<mark>Estou acompanhando o passo dessa organização?</mark>’</p>
+  <p><b>§ 16</b> <mark>Acompanhar o passo da organização de Jeová envolve mais do que apenas assistir às reuniões e participar no ministério de campo</mark>. <mark>Em primeiro lugar, tem a ver com progresso e crescimento espiritual</mark>. Nós nos ‘certificamos de quais são as coisas mais importantes’ e ficamos em dia com o alimento espiritual. (Fil. 1:10; 4:8, 9; João 17:3) Além disso, devemos nos lembrar que, onde existe organização, existe boa coordenação e cooperação. Assim, precisamos reconhecer que é importante usar do melhor modo possível nosso tempo, energias, habilidades e recursos materiais que Jeová nos deu para a realização de sua obra. À medida que acompanhamos o carro celestial de Jeová, vivemos em harmonia com a mensagem que pregamos.</p>
+  <p><b>§ 17</b> Com a ajuda da organização de Jeová nós avançamos, fazendo cada vez mais a vontade dele. Lembre-se de que o Condutor desse carro celestial é Jeová. Portanto, quando acompanhamos esse carro, <mark>mostramos que respeitamos a Jeová e que confiamos em nossa Rocha</mark>. (Sal. 18:31) A Bíblia promete: “Jeová dará força ao seu povo. Jeová abençoará o seu povo com paz.” (Sal. 29:11) Visto que hoje estamos na organização de Jeová, recebemos a força que ele dá e usufruímos a paz com que ele abençoa seu povo organizado. Sem dúvida, continuaremos a ter ricas bênçãos à medida que fizermos a vontade de Jeová agora e para sempre.</p>
+  <div class="quote"><span class="verse-chip">Filipenses 1:10</span> que vocês se certifiquem de quais são as coisas mais importantes, para que sejam sem defeito e não façam outros tropeçar, até o dia de Cristo;<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Salmo 29:11</span> Jeová dará força ao seu povo. Jeová abençoará o seu povo com paz.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>wol.jw.org</li><li>busca: “acompanhar carro celestial”</li><li>Livro <i>Organizados para Fazer a Vontade de Jeová</i></li><li>capítulo 1, “Organizados para fazer a vontade de Jeová”</li><li>página 10, parágrafo 15</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Organizados para Fazer a Vontade de Jeová</i>, capítulo 1, página 10, parágrafo 15</p><p class="obs">A apostila não dá referência para o PARA MEDITAR; esta veio da busca no wol.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102014931#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>wol.jw.org</li><li>busca: “acompanhar carro celestial”</li><li>Livro <i>Organizados para Fazer a Vontade de Jeová</i></li><li>capítulo 1, “Organizados para fazer a vontade de Jeová”</li><li>páginas 10-11, parágrafo 16</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Organizados para Fazer a Vontade de Jeová</i>, capítulo 1, parágrafo 16</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102014931#h=20" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>wol.jw.org</li><li>busca: “acompanhar carro celestial”</li><li>Livro <i>Organizados para Fazer a Vontade de Jeová</i></li><li>capítulo 1, “Organizados para fazer a vontade de Jeová”</li><li>página 11, parágrafo 17</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Organizados para Fazer a Vontade de Jeová</i>, capítulo 1, página 11, parágrafo 17</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102014931#h=21" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+  <p class="pessoal">A imagem da apostila combina com o § 16: assistir ao programa mensal, o estudo de <i>A
+  Sentinela</i> e os congressos são maneiras de ficar em dia com o alimento espiritual. Essa ligação é preparação
+  pessoal.</p>
+</div>
+
+<div class="src-card">
+  <h3><i>A Sentinela</i> de novembro de 2022, p. 4 § 7</h3>
+  <p class="tag">Guia de Pesquisa de Ezequiel 1:28 ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <p>Ezequiel viu o quanto o espírito santo é poderoso. Ele teve uma visão de um carro celestial e viu que o espírito santo estava dando poder aos anjos e movendo as rodas gigantescas desse carro. (Eze. 1:20, 21) Qual foi a reação dele? Ezequiel escreveu o que aconteceu: “Ao ver isso, prostrei-me com o rosto por terra.” Ele ficou tão impressionado com o que viu que caiu no chão. (Eze. 1:28) Depois disso, toda vez que ele se lembrava dessa impressionante visão, Ezequiel provavelmente se sentia fortalecido por saber que, <mark>com a ajuda do espírito de Jeová, ele conseguiria realizar seu ministério</mark>.</p>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:28</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 4, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 4, parágrafo 7</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+</div>
+
+<div class="src-card">
+  <h3>Os textos bíblicos do esboço, completos</h3>
+  <p class="tag">Texto exato da Tradução do Novo Mundo (edição de estudo) do seu JW Library</p>
+  <div class="quote"><span class="verse-chip base">Ezequiel 1:16-18</span> <sup>16</sup> As rodas e sua estrutura pareciam brilhar como o crisólito, e as quatro pareciam iguais. Sua aparência e estrutura eram como se uma roda estivesse dentro de outra. <sup>17</sup> Quando se moviam, elas podiam ir em qualquer uma das quatro direções, sem se virar enquanto iam. <sup>18</sup> Seus aros tinham uma altura impressionante, e os aros das quatro estavam cheios de olhos em toda a volta.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Ezequiel 1:20</span> <sup>20</sup> Elas iam aonde o espírito as impelia, aonde quer que o espírito fosse. As rodas se elevavam junto com elas, pois o espírito que agia nas criaturas viventes também estava nas rodas.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Ezequiel 1:26-28</span> <sup>26</sup> Sobre a superfície que estava acima da cabeça delas, havia algo semelhante a uma pedra de safira, que parecia um trono. Sentado no trono no alto, havia alguém que parecia um homem. <sup>27</sup> Vi algo reluzindo como um metal brilhante, como um fogo irradiando do que parecia ser sua cintura para cima; e, da sua cintura para baixo, vi algo semelhante a fogo. Havia uma luz resplandecente em todo o seu redor, <sup>28</sup> como a de um arco-íris numa nuvem num dia chuvoso. Essa era a aparência da luz resplandecente que havia ao redor. Parecia a glória de Jeová. Ao ver isso, prostrei-me com o rosto por terra e comecei a ouvir a voz de alguém falando.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+</div>
+
+<footer><p>Fontes: <a href="https://www.jw.org/pt/biblioteca/jw-apostila-do-mes/novembro-dezembro-2026-mwb/Programa%C3%A7%C3%A3o-da-Reuni%C3%A3o-Vida-e-Minist%C3%A9rio-para-30-de-novembro-6-de-dezembro-de-2026/">apostila Vida e Ministério de novembro-dezembro de 2026</a>; vídeo
+<i>Introdução a Ezequiel</i> (jw.org); livro <i>A Adoração Pura de Jeová É Restaurada!</i>, cap. 3; livro
+<i>Organizados para Fazer a Vontade de Jeová</i>, cap. 1; <i>A Sentinela</i> de novembro de 2022; Tradução do Novo
+Mundo e Guia de Pesquisa do JW Library. O roteiro, as cenas e as frases de ligação são notas de preparação
+pessoal.</p></footer>
+
+</div>
+</body>
+</html>

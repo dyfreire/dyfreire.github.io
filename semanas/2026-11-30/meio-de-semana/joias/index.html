@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joias de Ezequiel 1-2</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%8E%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Joias espirituais simples de Ezequiel 1 e 2, com comentário pronto.">
+<style>
+  :root{
+    --bg:#0f1622; --panel:#172131; --panel2:#1c2940; --line:#243044;
+    --text:#e7eef7; --muted:#a8b3c4; --accent:#7fb6ff; --accent2:#aeeea0;
+    --warn:#ffb86b; --danger:#ff7575; --gold:#ffd700;
+    --jewel:#b48ee8; --jewel-bg:#2a1f3d; --jewel-line:#7c5fbf;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1020px;margin:0 auto;padding:24px 20px 80px}
+  header.hero{padding:20px 22px;background:linear-gradient(180deg,#2a1f3d,#101a2a);border:1px solid var(--jewel-line);border-radius:14px;margin-bottom:18px}
+  header.hero h1{margin:0 0 6px;font-size:1.5rem;color:var(--text)}
+  header.hero h2{margin:8px 0 4px;font-size:1.05rem;color:var(--jewel);font-weight:600}
+  header.hero p{margin:4px 0;color:var(--muted);font-size:.95rem}
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  .meta-row .pill{background:var(--panel2);border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:.78rem;color:var(--muted)}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:18px;position:sticky;top:8px;z-index:5}
+  .toolbar input[type=search]{flex:1;min-width:220px;background:#0c1422;border:1px solid var(--line);color:var(--text);padding:10px 12px;border-radius:8px;outline:none}
+  .toolbar input[type=search]:focus{border-color:var(--jewel)}
+  .toolbar button{background:var(--panel2);color:var(--text);border:1px solid var(--line);padding:9px 12px;border-radius:8px;cursor:pointer;font-weight:600;font-size:.85rem}
+  .toolbar button:hover{border-color:var(--jewel)}
+  .pill{background:var(--panel2);border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:.8rem;color:var(--muted)}
+  .pill.on{background:var(--jewel);color:#1a0f3a;border-color:transparent;font-weight:600}
+  .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:18px}
+  .toc a{padding:10px 12px;background:var(--panel2);border-radius:8px;border:1px solid var(--line);text-decoration:none;color:#cfe7ff;font-size:.9rem}
+  .toc a:hover{border-color:var(--jewel)}
+  .toc a .num{color:var(--jewel);font-weight:700;margin-right:6px}
+  details.j{background:var(--panel);border:1px solid var(--jewel-line);border-radius:12px;margin-bottom:14px;overflow:hidden}
+  details.j[open]{box-shadow:0 0 0 1px var(--jewel-line) inset,0 0 24px rgba(180,142,232,0.15)}
+  details.j>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;gap:12px;align-items:center}
+  details.j>summary::-webkit-details-marker{display:none}
+  .j-num{min-width:48px;height:48px;background:linear-gradient(135deg,#7c5fbf,#b48ee8);border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.05rem;color:#1a0f3a;flex-shrink:0}
+  .j-title{flex:1;font-weight:600;font-size:1.02rem;color:var(--text)}
+  .j-status{font-size:.8rem;color:var(--muted)}
+  .j-status.answered{color:var(--accent2)}
+  .j-body{padding:6px 18px 18px}
+  .block{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:14px}
+  .block h4{margin:0 0 8px;font-size:1rem;color:var(--jewel);letter-spacing:.2px}
+  .block h5{margin:14px 0 6px;color:#cfe7ff;font-size:.95rem}
+  .block ol,.block ul{padding-left:22px;margin:6px 0}
+  .block p{margin:.55rem 0}
+  .block em{color:#ffd0a8}
+  .verse-chip{display:inline-block;background:#143256;border:1px solid #21477e;color:#bcd9ff;padding:2px 8px;border-radius:999px;font-size:.78rem;margin:0 4px;text-decoration:none;font-weight:600}
+  .verse-chip.base{background:var(--gold);color:#3a2c00;border-color:var(--gold);font-weight:700}
+  .verse-chip.base::before{content:"★ ";font-size:.85em}
+  .quote{border-left:3px solid var(--jewel);background:#0e1a2e;padding:10px 14px;border-radius:6px;margin:10px 0;color:#e6f1ff;font-size:.93rem}
+  .quote .src{display:block;color:var(--muted);font-size:.78rem;margin-top:6px;font-style:italic}
+  .learn{border-left:4px solid var(--gold);background:linear-gradient(180deg,#2a1f3d,#1a1f3d);padding:14px 16px;border-radius:8px;margin:12px 0}
+  .learn h4{margin:0 0 8px;color:var(--gold);font-size:1rem}
+  .learn ul{margin:0;padding-left:22px}
+  .learn li{margin:6px 0}
+  .connection{background:#1a2336;border:1px dashed #4a6080;color:#cfd8e8;padding:12px;border-radius:10px;margin:10px 0;font-size:.9rem}
+  .status-toggle{cursor:pointer;font-size:.85rem;color:var(--muted);user-select:none}
+  .status-toggle:hover{color:var(--jewel)}
+  .status-toggle:hover{color:var(--jewel)}
+  .section-divider{text-align:center;color:var(--jewel);font-size:1.1rem;font-weight:700;margin:30px 0 14px;letter-spacing:.5px}
+  .apply-card{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}
+  .apply-cell{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .apply-cell strong{display:block;color:var(--jewel);font-size:.85rem;margin-bottom:4px;letter-spacing:.5px;text-transform:uppercase}
+  .apply-cell p{margin:0;font-size:.9rem}
+  footer{color:var(--muted);font-size:.85rem;margin-top:24px;text-align:center}
+  @media print{
+    body{background:#fff;color:#000}
+    .toolbar{display:none}
+    .block,.learn,.apply-cell{border:1px solid #888;background:#fff;color:#000}
+    .quote{background:#f4f4f4;color:#000;border-color:#888}
+    details.j{break-inside:avoid}
+  }
+
+  .coment{border-color:#3d6b4a;background:#14261c}
+  .coment h4{color:var(--accent2)}
+  .fonte{color:var(--muted);font-size:.8rem;margin:8px 0 0}
+  .oficial{border:1px solid var(--gold);border-radius:12px;padding:16px 18px;background:var(--panel);margin-bottom:18px}
+  .oficial h3{margin:0 0 6px;color:var(--gold);font-size:1rem}
+  .oficial .q{font-weight:600;font-size:1.02rem;margin:4px 0 10px}
+  details.rastro{margin:10px 0 0;border:1px dashed var(--line);border-radius:10px;padding:6px 12px;background:var(--panel2)}
+  details.rastro summary{cursor:pointer;color:var(--muted);font-size:.85rem}
+  details.rastro ol{margin:8px 0 6px 18px;padding:0;font-size:.85rem}
+  details.rastro p{margin:6px 0;font-size:.88rem}
+  details.rastro .citar{color:var(--text)}
+  details.rastro .obs{color:var(--muted);font-style:italic}
+  details.rastro a{color:var(--accent)}
+  details.rastro hr{border:0;border-top:1px dashed var(--line);margin:8px 0}
+  .pessoal{color:var(--muted);font-size:.8rem;font-style:italic;margin:8px 0 0}
+  .src-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:12px 0}
+  .src-card h3{margin:0 0 4px;font-size:1rem;color:var(--accent)}
+  .src-card .tag{font-size:.78rem;color:var(--muted);margin:0 0 8px}
+  .src-card p{margin:.5rem 0}
+  .src-card mark{background:#3a3110;color:#ffe9a8;padding:0 2px;border-radius:3px}
+  .roteiro{display:grid;gap:10px}
+  .rot{display:grid;grid-template-columns:92px 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .rot .t{font-family:ui-monospace,Menlo,monospace;color:var(--gold);font-weight:700}
+  .rot .t span{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
+  .rot h4{margin:0 0 4px;color:var(--text)}
+  .rot p{margin:.35rem 0}
+  .rot.video{border-color:var(--gold)}
+  .fala{border-left:3px solid var(--accent2);padding:6px 12px;background:#12221a;border-radius:6px;font-style:italic}
+  .fala.leia{border-left-color:var(--gold);background:var(--panel2);font-style:normal}
+  .insight{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+  .ins{background:var(--panel2);border:1px solid var(--jewel-line);border-radius:10px;padding:12px 14px}
+  .ins b{color:var(--jewel)}
+  .fig{margin:12px 0}
+  .fig img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+  .fig figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
+  .vtl{list-style:none;margin:8px 0;padding:0}
+  .vtl li{margin:4px 0}
+  .vtl b{font-family:ui-monospace,Menlo,monospace;color:var(--gold);margin-right:6px}
+  h2.sec{margin:28px 0 10px;color:var(--jewel);font-size:1.15rem}
+  .back{display:inline-block;margin:0 0 12px;color:var(--muted);font-size:.85rem;text-decoration:none}
+  .back:hover{color:var(--accent)}
+  @media (max-width:600px){.wrap{padding:16px 16px 60px}.toolbar{position:static}.rot{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../../../../">&larr; Calendário das reuniões</a>
+
+<header class="hero">
+  <h1>💎 Joias espirituais: Ezequiel 1 e 2</h1>
+  <h2>Vida e Ministério · 30 de novembro a 6 de dezembro de 2026 · parte 2 (10 min)</h2>
+  <p>A pergunta da apostila com a resposta da publicação, e 8 joias simples da leitura: o que o texto me
+  ensina sobre Jeová, sobre Jesus e os anjos, e como isso aparece no dia a dia. Cada uma tem o texto exato do seu
+  JW Library, um comentário pronto de até 30 segundos e o botão “de onde veio”. As joias evitam os versículos do
+  discurso (1:16-28), para não repetir.</p>
+  <div class="meta-row"><span class="pill">💎 1 pergunta + 8 joias</span>
+  <span class="pill">🏠 lições do dia a dia</span><span class="pill">✅ Marque as estudadas</span></div>
+</header>
+
+<section class="oficial" id="oficial">
+  <h3>Pergunta da apostila</h3>
+  <p class="q">Eze. 1:6, 10. O que representam as quatro faces dos querubins da visão de Ezequiel?
+  <span class="pill">rr 43 § 5; 45 § 13; 48 § 14</span></p>
+  <div class="quote"><span class="verse-chip base">Ezequiel 1:6</span> <sup>6</sup> Cada uma tinha quatro faces e quatro asas.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Ezequiel 1:10</span> <sup>10</sup> As suas faces tinham a seguinte aparência: cada uma das quatro tinha uma face de homem, com uma face de leão à direita e uma face de touro à esquerda, e cada uma tinha uma face de águia.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="learn"><h4>💡 O que o livro <i>A Adoração Pura</i> responde</h4><ul>
+    <li><b>A grandeza do poder e da glória de Jeová.</b> Cada face é de uma criatura “que representa grandeza, poder e
+    força”: o leão, animal selvagem impressionante; o touro, animal doméstico muito forte; a águia, ave fascinante; e o
+    homem, que tem domínio sobre os animais. Mesmo assim, os quatro estavam abaixo do trono de Jeová, “o Soberano do
+    Universo” (p. 43 § 5; Salmo 148:13).</li>
+    <li><b>Todas as qualidades de Jeová.</b> Na Bíblia, o número quatro geralmente representa algo completo. Ezequiel
+    usa o número quatro 10 vezes nessa visão. Por isso, as quatro faces, “quando vistas como um todo, representam todas
+    as qualidades de Jeová” (p. 45 § 13).</li>
+    <li><b>A base da personalidade de Jeová.</b> Como as quatro rodas juntas formam a base do carro, as quatro faces
+    juntas “são a base da impressionante personalidade de Jeová” (p. 48 § 14).</li>
+  </ul></div>
+  <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>O livro A Adoração Pura explica que cada face é de uma criatura forte: o homem, o leão, o touro e a águia. Mesmo assim, todos estavam abaixo do trono de Jeová. Isso mostra a grandeza do poder e da glória dele. E o número quatro dá a ideia de algo completo. Por isso, as quatro faces juntas representam todas as qualidades de Jeová, a base da personalidade dele.</p></div>
+  <div class="block"><h4>➕ Para um segundo comentário: cada face, uma qualidade</h4><p>No mesmo capítulo, o livro diz
+  que as publicações costumam explicar assim: a face de leão representa a justiça corajosa, a de águia uma sabedoria
+  que vê além do óbvio, a de touro um poder impressionante (p. 44 § 7). E a face de homem representa o amor, uma
+  qualidade que na Terra só os humanos, criados à imagem de Deus, podem mostrar (§ 8).</p></div>
+  <div class="block"><h4>➕ Outro ângulo: o nome de Jeová</h4><p>A nota do parágrafo 5 diz que a forma como Ezequiel
+  descreveu essas criaturas lembra o nome de Deus. Jeová “pode fazer sua criação se tornar o que ele quiser para
+  cumprir seu propósito”. E o “Resumo dos novos entendimentos” (p. 238) explica a mudança: antes se dizia só que cada
+  face era uma das quatro qualidades principais; hoje se entende que, juntas, elas representam todas as qualidades de
+  Jeová.</p></div>
+  <div class="quote"><span class="verse-chip">Salmo 148:13</span> Que eles louvem o nome de Jeová, Pois somente o seu nome é sublime. Sua majestade está acima da terra e do céu.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, pergunta das joias</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 4, “Quem são as ‘criaturas viventes de quatro faces’?”</li><li>página 43, parágrafo 5</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 4, página 43, parágrafo 5</p><p class="obs">É a primeira referência que a própria apostila dá (rr 43 § 5).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017164#h=11" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, pergunta das joias</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 4, “Quem são as ‘criaturas viventes de quatro faces’?”</li><li>página 45, parágrafo 13</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 4, página 45, parágrafo 13</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017164#h=21" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, pergunta das joias</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 4, “Quem são as ‘criaturas viventes de quatro faces’?”</li><li>página 48, parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 4, página 48, parágrafo 14</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017164#h=22" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Livro <i>A Adoração Pura</i>, capítulo 4, aberto na pergunta das joias</li><li>página 44, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 4, página 44, parágrafo 7</p><p class="obs">Não está entre as referências da apostila; fica no mesmo capítulo, entre os parágrafos 5 e 13.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017164#h=14" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Livro <i>A Adoração Pura</i>, capítulo 4</li><li>página 44, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 4, página 44, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017164#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, pergunta das joias</li><li>Livro <i>A Adoração Pura de Jeová É Restaurada!</i></li><li>capítulo 4, “Quem são as ‘criaturas viventes de quatro faces’?”</li><li>página 43, nota do parágrafo 5</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 4, página 43, nota</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017164#h=28" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:6</li><li>“Resumo dos novos entendimentos” (rr pág. 238)</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, “Resumo dos novos entendimentos”, página 238</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017189#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+</section>
+
+<div class="toolbar">
+  <input type="search" id="search" placeholder="🔎 filtrar por palavra-chave…">
+  <button data-filter="all" class="pill on">Tudo</button>
+  <button data-filter="pending" class="pill">Só pendentes</button>
+  <button data-filter="done" class="pill">Só estudadas</button>
+  <span id="count" class="pill"></span>
+</div>
+
+<nav class="toc" aria-label="Índice das joias"><a href="#j1"><span class="num">1</span>Longe de casa, mas perto de Jeová</a><a href="#j2"><span class="num">2</span>“Pareciam ser”: uma ideia do que não podemos ver</a><a href="#j3"><span class="num">3</span>Os anjos obedecem na hora</a><a href="#j4"><span class="num">4</span>“Filho do homem”: Jeová lembra quem somos</a><a href="#j5"><span class="num">5</span>Jeová põe a gente de pé</a><a href="#j6"><span class="num">6</span>“Estou enviando você”, então não tenha medo</a><a href="#j7"><span class="num">7</span>Quer escutem, quer não</a><a href="#j8"><span class="num">8</span>Um rolo escrito dos dois lados</a></nav>
+<div class="section-divider">Que joias espirituais você encontrou na leitura desta semana?</div>
+<div id="joias">
+<details class="j" id="j1" open>
+  <summary>
+    <span class="j-num">1</span>
+    <span><span class="j-title">Longe de casa, mas perto de Jeová</span><div class="j-status" data-status="Ezequiel 1:1 · Ezequiel 1:3">Ezequiel 1:1 · Ezequiel 1:3</div></span>
+    <span class="status-toggle" data-toggle="j1">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 1:1</span> <sup>1</sup> No trigésimo ano, no quarto mês, no dia cinco do mês, quando eu estava entre o povo exilado junto ao rio Quebar, os céus se abriram e eu comecei a ter visões de Deus.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div><div class="quote"><span class="verse-chip">Ezequiel 1:3</span> <sup>3</sup> Ezequiel, filho do sacerdote Buzi, recebeu a palavra de Jeová junto ao rio Quebar, na terra dos caldeus. Ali a mão de Jeová veio sobre ele.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Ezequiel não estava em Jerusalém. Estava “entre o povo exilado junto ao rio Quebar”, na terra dos caldeus. E foi <strong>ali</strong> que “a mão de Jeová veio sobre ele”.</li><li>O livro <i>A Adoração Pura</i> diz que Ezequiel aprendeu que, mesmo longe de Jerusalém e do templo, <strong>“ele não estava longe de Jeová e da Sua adoração”</strong>. Uma nota cita um estudioso: “Deus está ali, em Babilônia! Que consolo!”</li><li><i>A Sentinela</i> de 1998 chama atenção para a data exata e o lugar preciso do versículo 1: “este não é nenhum conto de fadas”.</li><li><strong>Sobre Jeová:</strong> a adoração pura não depende do lugar. Depende do coração e da vontade de servir.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>O irmão que se mudou para a casa de um filho em outra cidade, ou que está num hospital longe da congregação. Ele pode pensar: “Aqui eu estou esquecido.” Ezequiel estava exilado, longe do templo, e Jeová falou com ele ali mesmo.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Ezequiel 1:3 diz que Ezequiel recebeu a palavra de Jeová junto ao rio Quebar, na terra dos caldeus. Ele estava exilado, longe do templo. O livro A Adoração Pura diz que ele aprendeu uma coisa: não estava longe de Jeová. Isso me consola. Num hospital, numa casa de repouso ou numa cidade nova, eu continuo perto de Jeová. O Salmo 139 diz que até ali a mão dele me guia.</p></div>
+    <div class="connection"><strong>🔗 Ligue com:</strong> <span class="verse-chip">Salmo 139:9, 10</span> <sup>9</sup> Se eu voasse nas asas da aurora Para residir junto ao mar mais distante, <sup>10</sup> Até mesmo ali a tua mão me guiaria, E a tua mão direita me seguraria.</div>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:3</li><li>“Quem são as ‘criaturas viventes de quatro faces’?” (rr cap. 4)</li><li>páginas 48-49, parágrafo 15</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 4, páginas 48 e 49, parágrafo 15</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017164#h=24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:3</li><li>rr cap. 4</li><li>nota c do parágrafo 15, página 49</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 4, página 49, nota</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017164#h=30" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:1</li><li>“Tem apreço pela organização de Jeová?” (w98 15/6 pág. 15 par. 15)</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 15 de junho de 1998, página 15, parágrafo 15</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1998443#h=22" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+    <p class="pessoal">A cena do dia a dia, o comentário e os textos de “Ligue com” sem publicação no rastro são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j2">
+  <summary>
+    <span class="j-num">2</span>
+    <span><span class="j-title">“Pareciam ser”: uma ideia do que não podemos ver</span><div class="j-status" data-status="Ezequiel 1:5">Ezequiel 1:5</div></span>
+    <span class="status-toggle" data-toggle="j2">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 1:5</span> <sup>5</sup> Dentro do fogo havia o que pareciam ser quatro criaturas viventes, e cada uma delas tinha a aparência de homem.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Ezequiel não diz que viu quatro criaturas. Diz que viu <strong>“o que pareciam ser”</strong> quatro criaturas viventes.</li><li>O livro <i>A Adoração Pura</i> explica que ele usou várias vezes “parecia ser”, “era como” e “semelhante”. Isso mostra que ele percebeu que <strong>a visão era apenas uma representação</strong>, uma ideia das coisas do céu que não podemos ver.</li><li><strong>Sobre Jeová:</strong> o mesmo livro lembra que “nosso entendimento sobre as qualidades dele é limitado”. Jó disse que conhecemos “apenas as beiradas dos seus caminhos”.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>Uma irmã idosa que não estudou muito às vezes acha que não entende as coisas profundas da Bíblia. Nem Ezequiel conseguia descrever tudo. O importante é o que a visão ensina: Jeová é grande e está no controle.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Em Ezequiel 1:5, Ezequiel diz que viu o que pareciam ser quatro criaturas viventes. O livro A Adoração Pura explica que ele usou muitas vezes palavras como parecia e semelhante, porque a visão era só uma representação do que existe no céu. Isso me ensina humildade. Como Jó disse, conhecemos apenas as beiradas dos caminhos de Jeová. E isso já é suficiente para confiar nele.</p></div>
+    <div class="connection"><strong>🔗 Ligue com:</strong> <span class="verse-chip">Jó 26:14</span> E essas são apenas as beiradas dos seus caminhos; O que ouvimos sobre ele é somente um leve sussurro! Então quem pode entender seu poderoso trovão?”</div>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:5</li><li>“Quem são as ‘criaturas viventes de quatro faces’?” (rr cap. 4)</li><li>página 43, parágrafo 3</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 4, página 43, parágrafo 3</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017164#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Livro <i>A Adoração Pura</i>, capítulo 4</li><li>página 45, parágrafo 12</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 4, página 45, parágrafo 12</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017164#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+    <p class="pessoal">A cena do dia a dia, o comentário e os textos de “Ligue com” sem publicação no rastro são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j3">
+  <summary>
+    <span class="j-num">3</span>
+    <span><span class="j-title">Os anjos obedecem na hora</span><div class="j-status" data-status="Ezequiel 1:9 · Ezequiel 1:12">Ezequiel 1:9 · Ezequiel 1:12</div></span>
+    <span class="status-toggle" data-toggle="j3">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 1:9</span> <sup>9</sup> Suas asas tocavam umas nas outras. Quando avançavam, não se viravam; cada uma delas ia diretamente para a frente.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div><div class="quote"><span class="verse-chip">Ezequiel 1:12</span> <sup>12</sup> Cada uma delas ia diretamente para a frente, aonde quer que o espírito as impelisse. Quando avançavam, não se viravam.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>“Quando avançavam, não se viravam; cada uma delas ia diretamente para a frente.” E iam <strong>“aonde quer que o espírito as impelisse”</strong>.</li><li><i>A Sentinela</i> de 1991 diz que as quatro asas de cada querubim indicam <strong>a habilidade de reagir prontamente, em qualquer direção, às ordens de Deus</strong>.</li><li><strong>Sobre os anjos:</strong> o Salmo 103:20 diz que eles cumprem a palavra de Jeová, “obedecendo ao que ele diz”.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>Quando chega uma orientação nova da organização, como uma mudança no horário da reunião ou no jeito de pregar, a gente pode demorar a aceitar. Para quem já tem idade, mudar o costume de anos custa. Os querubins mostram outro caminho: ir para onde o espírito leva, sem ficar olhando para trás.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Ezequiel 1:12 diz que as criaturas viventes iam diretamente para a frente, aonde o espírito as impelisse, sem se virar. A Sentinela de 1991 explica que as asas mostram que os querubins reagem prontamente às ordens de Deus. O Salmo 103:20 diz que os anjos obedecem ao que Jeová diz. Isso me ensina a aceitar com boa vontade as orientações de Jeová, mesmo quando preciso mudar um costume antigo.</p></div>
+    <div class="connection"><strong>🔗 Ligue com:</strong> <span class="verse-chip">Salmo 103:20</span> Louvem a Jeová, todos os seus anjos, fortes e poderosos, Que cumprem a sua palavra, obedecendo ao que ele diz.</div>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 1:5</li><li>“Perguntas dos Leitores” (w91 1/3 pág. 31)</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 1.º de março de 1991, página 31, “Perguntas dos Leitores”</p><p class="obs">O artigo cita a tradução anterior (“não se viravam ao irem”). Hoje se lê “quando avançavam, não se viravam” (Ezequiel 1:9, 12).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1991168#h=5" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+    <p class="pessoal">A cena do dia a dia, o comentário e os textos de “Ligue com” sem publicação no rastro são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j4">
+  <summary>
+    <span class="j-num">4</span>
+    <span><span class="j-title">“Filho do homem”: Jeová lembra quem somos</span><div class="j-status" data-status="Ezequiel 2:1">Ezequiel 2:1</div></span>
+    <span class="status-toggle" data-toggle="j4">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 2:1</span> <sup>1</sup> Então ele me disse: “Filho do homem, fique de pé para que eu fale com você.”<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Jeová chama Ezequiel de <strong>“filho do homem”</strong>. O livro <i>A Adoração Pura</i> diz que isso aparece mais de 90 vezes no livro.</li><li>O Estudo Perspicaz explica que a expressão serve para <strong>enfatizar que o profeta simplesmente é terreno</strong>, um humano, e destaca a diferença entre o mensageiro e o Deus Altíssimo, que é a fonte da mensagem.</li><li><strong>Sobre Jesus:</strong> nos Evangelhos, Jesus é chamado de “Filho do Homem” umas 80 vezes. Isso mostra que ele era mesmo um humano, e não um anjo com corpo de homem (Mateus 8:20).</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>O irmão que faz um discurso bonito ou que dirige o estudo há muitos anos. Os irmãos elogiam. É bom lembrar: eu sou só o mensageiro. A mensagem é de Jeová. Para quem tem idade e já não consegue fazer tanto: o valor nunca esteve em nós, mas em quem nos envia.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Em Ezequiel 2:1, Jeová chama Ezequiel de filho do homem. O livro A Adoração Pura diz que isso aparece mais de 90 vezes. O Estudo Perspicaz explica que a expressão lembrava ao profeta que ele era só um humano, e que a mensagem vinha de Deus. Isso me ensina humildade. Quando faço uma boa parte na reunião, eu lembro que sou só o mensageiro. A glória é de Jeová.</p></div>
+    <div class="connection"><strong>🔗 Ligue com:</strong> <span class="verse-chip">Mateus 8:20</span> Mas Jesus lhe disse: “As raposas têm tocas e as aves do céu têm ninhos, mas o Filho do Homem não tem onde deitar a cabeça.”</div>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 2:3</li><li>“Filho do Homem” (it-1 par. 3)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 1, verbete “Filho do Homem”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200004183#h=4" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 2:1</li><li>“Expressões-chave no livro de Ezequiel” (rr pág. 76)</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, quadro “Expressões-chave no livro de Ezequiel”, página 76</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017929#h=5" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+    <p class="pessoal">A cena do dia a dia, o comentário e os textos de “Ligue com” sem publicação no rastro são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j5">
+  <summary>
+    <span class="j-num">5</span>
+    <span><span class="j-title">Jeová põe a gente de pé</span><div class="j-status" data-status="Ezequiel 2:1-2">Ezequiel 2:1-2</div></span>
+    <span class="status-toggle" data-toggle="j5">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 2:1-2</span> <sup>1</sup> Então ele me disse: “Filho do homem, fique de pé para que eu fale com você.” <sup>2</sup> Quando ele falou comigo, espírito entrou em mim e me fez ficar de pé para que eu pudesse ouvir aquele que falava comigo.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Ezequiel estava caído com o rosto no chão. Jeová disse: “Fique de pé.” E <strong>“espírito entrou em mim e me fez ficar de pé”</strong>.</li><li><i>A Sentinela</i> de novembro de 2022 diz que <strong>a ordem, junto com o espírito santo, deu a força que Ezequiel precisava para ficar de pé</strong>.</li><li>A mesma revista diz que, a partir dali e durante todo o ministério, Ezequiel foi guiado pela “mão” de Deus, ou seja, pelo espírito santo.</li><li><strong>Sobre Jeová:</strong> ele não dá uma tarefa e nos deixa sozinhos. Ele dá a força junto.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>A irmã que perdeu o marido e acha que não consegue nem levantar da cama para ir à reunião. Ou o irmão de 85 anos que treme antes de ler um texto no Salão. Jeová fez Ezequiel ficar de pé. Ele também dá força para o próximo passo, um de cada vez.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Ezequiel 2:2 diz que espírito entrou em Ezequiel e o fez ficar de pé. A Sentinela de novembro de 2022 explica que a ordem de Jeová, junto com o espírito santo, deu a Ezequiel a força que ele precisava. Isso me anima. Quando estou cansado ou desanimado, posso pedir o espírito santo. Jeová não só me dá uma tarefa. Ele também me dá força para fazer.</p></div>
+    <div class="connection"><strong>🔗 Ligue com:</strong> <span class="verse-chip">Ezequiel 3:8, 9</span> <sup>8</sup> Pois bem, eu fiz o seu rosto tão duro como o rosto deles e a sua testa tão dura como a testa deles. <sup>9</sup> Fiz a sua testa igual a um diamante, mais dura do que uma pedra. Não tenha medo deles nem fique apavorado por causa da expressão no rosto deles, pois são uma casa rebelde.”</div>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 2:1</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 4, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 4, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+    <p class="pessoal">A cena do dia a dia, o comentário e os textos de “Ligue com” sem publicação no rastro são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j6">
+  <summary>
+    <span class="j-num">6</span>
+    <span><span class="j-title">“Estou enviando você”, então não tenha medo</span><div class="j-status" data-status="Ezequiel 2:3 · Ezequiel 2:6">Ezequiel 2:3 · Ezequiel 2:6</div></span>
+    <span class="status-toggle" data-toggle="j6">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 2:3</span> <sup>3</sup> Ele me disse: “Filho do homem, estou enviando você ao povo de Israel, nações rebeldes que se rebelaram contra mim. Eles e seus antepassados têm transgredido contra mim até o dia de hoje.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div><div class="quote"><span class="verse-chip">Ezequiel 2:6</span> <sup>6</sup> “Mas você, filho do homem, não tenha medo deles nem tenha medo das palavras deles, embora você esteja cercado por espinhos e abrolhos e você more entre escorpiões. Não tenha medo das palavras deles nem fique apavorado por causa da expressão no rosto deles, pois são uma casa rebelde.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Jeová diz duas vezes: <strong>“Estou enviando você.”</strong> E repete: “Não tenha medo deles.”</li><li><i>A Sentinela</i> de novembro de 2022 diz que as pessoas eram “insolentes”, “de coração obstinado” e “rebeldes”. <strong>Era como se Ezequiel estivesse cercado por espinhos e escorpiões.</strong></li><li>Por isso as palavras “Estou enviando você” devem ter fortalecido Ezequiel. A revista diz que, com elas, <strong>Ezequiel teve certeza de que teria o apoio de Jeová</strong>.</li><li><strong>Sobre Jeová:</strong> ele disse algo parecido a Jeremias: “Eu estou com você para livrá-lo.”</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>O vizinho que sempre faz cara feia quando a gente passa com a bolsa de publicações. O parente que zomba no almoço de domingo. Para quem dá testemunho por telefone: a voz do outro lado pode ser ríspida. Lembre: quem me enviou foi Jeová.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Em Ezequiel 2:3, Jeová diz: Estou enviando você. E no versículo 6: não tenha medo deles. A Sentinela de novembro de 2022 diz que Ezequiel estava como que cercado por espinhos e escorpiões, mas teve certeza de que teria o apoio de Jeová. Isso me dá coragem no ministério. Quando alguém me trata mal, eu lembro que não fui sozinho. Foi Jeová que me enviou.</p></div>
+    <div class="connection"><strong>🔗 Ligue com:</strong> <span class="verse-chip">Jeremias 1:8</span> Não tenha medo deles, Pois ‘eu estou com você para livrá-lo’, diz Jeová.”</div>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 2:3</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>páginas 2-3, parágrafo 2</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, páginas 2 e 3, parágrafo 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 2:3</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 3, parágrafo 3</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 3, parágrafo 3</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=9" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+    <p class="pessoal">A cena do dia a dia, o comentário e os textos de “Ligue com” sem publicação no rastro são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j7">
+  <summary>
+    <span class="j-num">7</span>
+    <span><span class="j-title">Quer escutem, quer não</span><div class="j-status" data-status="Ezequiel 2:7">Ezequiel 2:7</div></span>
+    <span class="status-toggle" data-toggle="j7">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 2:7</span> <sup>7</sup> Diga a eles as minhas palavras, quer escutem, quer não, pois são um povo rebelde.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>“Diga a eles as minhas palavras, <strong>quer escutem, quer não</strong>.” No versículo 5, Jeová já tinha dito que, de um jeito ou de outro, “eles certamente saberão que houve um profeta no seu meio”.</li><li><i>A Sentinela</i> de 1997 diz: “Assim como Ezequiel, nós continuamos a falar às pessoas sobre a paz divina, quer escutem, quer não.” E lembra que “o amor suporta todas as coisas”.</li><li><i>A Sentinela</i> de 2008 diz que muitos desprezam a pregação hoje, mas <strong>“em breve eles vão encará-la de outra maneira”</strong>: vão reconhecer que a mensagem vinha de Jeová.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>O território onde quase ninguém abre a porta. O irmão idoso que escreve cartas e nunca recebe resposta. Ele pode pensar que é tempo perdido. Mas Jeová não mede o nosso trabalho pelo número de pessoas que escutam.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Em Ezequiel 2:7, Jeová diz para Ezequiel falar as palavras dele, quer o povo escute, quer não. A Sentinela de 1997 diz que nós também continuamos a falar sobre a paz de Deus, quer escutem, quer não. E a de 2008 diz que um dia as pessoas vão reconhecer que a mensagem vinha de Jeová. Por isso eu não desanimo quando ninguém escuta. O que conta é ser fiel.</p></div>
+    <div class="connection"><strong>🔗 Ligue com:</strong> <span class="verse-chip">1 Coríntios 13:7</span> Suporta todas as coisas, acredita em todas as coisas, espera todas as coisas, persevera em todas as coisas.</div>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 2:5</li><li>“Os mensageiros da paz divina são chamados felizes” (w97 1/5 pág. 23 par. 18)</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 1.º de maio de 1997, página 23, parágrafo 18</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1997325#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 2:5</li><li>“Como vencer os desafios do ministério de casa em casa” (w08 15/7 pág. 11 par. 17)</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 15 de julho de 2008, página 11, parágrafo 17</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2008521#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+    <p class="pessoal">A cena do dia a dia, o comentário e os textos de “Ligue com” sem publicação no rastro são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j8">
+  <summary>
+    <span class="j-num">8</span>
+    <span><span class="j-title">Um rolo escrito dos dois lados</span><div class="j-status" data-status="Ezequiel 2:9-10">Ezequiel 2:9-10</div></span>
+    <span class="status-toggle" data-toggle="j8">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 2:9-10</span> <sup>9</sup> Quando eu olhei, vi uma mão estendida para mim, e nela vi um rolo escrito. <sup>10</sup> Ele o desenrolou diante de mim, e o rolo estava escrito na frente e no verso. Nele estavam escritos cânticos fúnebres, lamentações e ais.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Ezequiel viu uma mão com um rolo. <strong>“O rolo estava escrito na frente e no verso.”</strong> Nele havia “cânticos fúnebres, lamentações e ais”.</li><li>O Estudo Perspicaz explica que normalmente se escrevia só de um lado do rolo. Escrever dos dois lados <strong>talvez se refira ao peso, à extensão e à seriedade dos julgamentos</strong>.</li><li><i>A Sentinela</i> de novembro de 2022 diz que <strong>o rolo veio direto do trono de Jeová</strong> e que a Palavra de Deus fortaleceu a fé de Ezequiel. Em 3:3, quando ele come o rolo, o gosto é “doce como mel”.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>A mensagem que levamos fala do fim deste mundo. Nem todos gostam de ouvir. Mas, para quem ama Jeová, ela é doce, porque traz esperança. Para quem já tem idade e lê a Bíblia devagar, com óculos e lupa: cada página que você lê é alimento que vem do trono de Jeová.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Ezequiel 2:10 diz que o rolo estava escrito na frente e no verso. O Estudo Perspicaz explica que isso talvez mostre o peso e a seriedade dos julgamentos de Jeová. E A Sentinela de novembro de 2022 diz que o rolo veio direto do trono de Jeová. Quando Ezequiel comeu o rolo, ele era doce como mel. Assim também, a Palavra de Deus é doce para mim e fortalece a minha fé.</p></div>
+    <div class="connection"><strong>🔗 Ligue com:</strong> <span class="verse-chip">Ezequiel 3:1 a 3</span> <sup>1</sup> Então ele me disse: “Filho do homem, coma o que está diante de você. Coma este rolo e depois vá, fale à casa de Israel.” <sup>2</sup> Então abri a boca, e ele me fez comer o rolo. <sup>3</sup> Ele acrescentou: “Filho do homem, coma este rolo que lhe dou e encha o estômago com ele.” Então comecei a comê-lo, e na minha boca ele era doce como mel.</div>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 2:10</li><li>“Rolo” (it-2 par. 4)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 2, verbete “Rolo”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200003862#h=5" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 2:10</li><li>“Livro” (it-2 par. 5)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 2, verbete “Livro”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200000789#h=6" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 2:9</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 6, parágrafo 12</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 6, parágrafo 12</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=22" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+    <p class="pessoal">A cena do dia a dia, o comentário e os textos de “Ligue com” sem publicação no rastro são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+</div>
+
+<footer><p>Fontes: <a href="https://www.jw.org/pt/biblioteca/jw-apostila-do-mes/novembro-dezembro-2026-mwb/Programa%C3%A7%C3%A3o-da-Reuni%C3%A3o-Vida-e-Minist%C3%A9rio-para-30-de-novembro-6-de-dezembro-de-2026/">apostila Vida e Ministério de novembro-dezembro de 2026</a>; Tradução do
+Novo Mundo (edição de estudo) e Guia de Pesquisa do JW Library; livro <i>A Adoração Pura de Jeová É Restaurada!</i>,
+cap. 4 e p. 76 e 238; <i>A Sentinela</i> de novembro de 2022, de 15/7/2008, de 15/6/1998, de 1.º/5/1997 e de
+1.º/3/1991; Estudo Perspicaz, verbetes “Filho do Homem”, “Livro” e “Rolo”. As cenas e os comentários são notas de
+preparação pessoal.</p></footer>
+<script>
+(function(){
+  const KEY='joias-ezequiel-1-2-2026-11-30';
+  function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
+  function save(o){try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}
+  const done=load();
+  function paint(id){
+    const sec=document.getElementById(id), st=sec.querySelector('.j-status'), btn=sec.querySelector('[data-toggle]');
+    const on=!!done[id];
+    if(on) sec.dataset.done='1'; else sec.removeAttribute('data-done');
+    st.textContent=(on?'✔ Estudada · ':'')+st.dataset.status;
+    st.classList.toggle('answered',on);
+    btn.textContent=on?'↺ reabrir':'✔ marcar como estudada';
+  }
+  document.querySelectorAll('[data-toggle]').forEach(btn=>{
+    const id=btn.dataset.toggle; paint(id);
+    btn.addEventListener('click',e=>{e.preventDefault(); if(done[id]) delete done[id]; else done[id]=Date.now(); save(done); paint(id); update();});
+  });
+  const inp=document.getElementById('search');
+  function update(){
+    const q=inp.value.toLowerCase().trim();
+    const f=document.querySelector('[data-filter].on').dataset.filter;
+    let n=0;
+    document.querySelectorAll('details.j').forEach(d=>{
+      const ok=(!q||d.textContent.toLowerCase().includes(q))&&(f==='all'||(f==='pending'&&!d.dataset.done)||(f==='done'&&d.dataset.done));
+      d.style.display=ok?'':'none'; if(ok)n++;
+    });
+    document.getElementById('count').textContent=n+' joia(s) visível(is)';
+  }
+  inp.addEventListener('input',update);
+  document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('on')); b.classList.add('on'); update();
+  }));
+  update();
+})();
+</script>
+
+</div>
+</body>
+</html>
