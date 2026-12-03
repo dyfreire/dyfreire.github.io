@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>História 2: o primeiro homem e a primeira mulher</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+/* Layout: uma coluna para tablet; imagem do livro no topo; 5 cartões que se riscam ao tocar, como o roteiro do caderno */
+:root{--bg:#f3f7ef;--card:#ffffff;--fg:#23301f;--muted:#5d6b57;--line:#dbe5d3;--leaf:#3f7d3a;--sun:#e6a417;--done:#9aa894;
+--display:"Baloo 2","Trebuchet MS",sans-serif;--body:"Nunito",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161c14;--card:#20281d;--fg:#e9f0e4;--muted:#a9b8a2;--line:#33402e;--leaf:#8fcf85;--sun:#f2c14e;--done:#6c7a66;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161c14;--card:#20281d;--fg:#e9f0e4;--muted:#a9b8a2;--line:#33402e;--leaf:#8fcf85;--sun:#f2c14e;--done:#6c7a66;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:19px;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px}
+h1{font-family:var(--display);font-size:2.1rem;line-height:1.1;margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:2px 0 0}
+figure{margin:0}
+figure img{width:100%;border-radius:12px;display:block}
+figcaption{font-size:.9rem;color:var(--muted);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:12px;list-style:none;margin:0;padding:0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.step button{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:14px;padding:16px 18px;cursor:pointer}
+.step button:focus-visible{outline:3px solid var(--sun);outline-offset:-3px}
+.num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--leaf);color:var(--card);font-family:var(--display);font-size:1.4rem;display:grid;place-items:center}
+.ttl{font-family:var(--display);font-size:1.35rem;flex:1;min-width:0}
+.min{color:var(--muted);font-size:.9rem;white-space:nowrap}
+.body{padding:0 18px 18px 76px;display:flex;flex-direction:column;gap:8px}
+.body p{margin:0}
+.say{border-left:4px solid var(--sun);padding-left:12px;font-weight:600}
+.step.done .num{background:var(--done)}
+.step.done .ttl{text-decoration:line-through;color:var(--done)}
+.step.done .body{display:none}
+.verse{background:var(--card);border:2px dashed var(--leaf);border-radius:14px;padding:14px 18px;font-weight:600}
+.tips{font-size:.95rem;color:var(--muted)}
+.tips h2{font-family:var(--display);color:var(--fg);font-size:1.2rem;margin:0 0 4px}
+.tips ul{margin:0;padding-left:1.1em}
+.reset{align-self:flex-start;background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:8px 16px;font:inherit;font-size:.9rem;cursor:pointer}
+@media (max-width:480px){.body{padding-left:18px}h1{font-size:1.7rem}}
+</style>
+</head>
+<body>
+<p style="max-width:760px;margin:12px auto 0;padding:0 16px"><a href="../../../" style="color:var(--leaf)">← Início</a></p>
+<div class="wrap">
+<header>
+<h1>História 2: o primeiro homem e a primeira mulher</h1>
+<p class="sub">Aprenda com as Histórias da Bíblia · uns 20 min · toque em cada passo quando terminar</p>
+</header>
+
+<figure>
+<img src="eden.jpg" alt="Adão e Eva no jardim do Éden, com um filhote de leão no colo de Eva, girafas, um elefante, um leão e uma arara">
+<figcaption>Imagem da História 2. Mostre antes de ler: "O que você está vendo aqui?"</figcaption>
+</figure>
+
+<ol class="steps">
+<li class="step"><button aria-expanded="true"><span class="num">1</span><span class="ttl">Lembrar a História 1</span><span class="min">2 min</span></button>
+<div class="body"><p class="say">"Na semana passada, a gente viu que Jeová fez o quê?"</p><p>Ele pode mostrar o desenho da semana passada.</p></div></li>
+
+<li class="step"><button aria-expanded="true"><span class="num">2</span><span class="ttl">Ler a história</span><span class="min">5 min</span></button>
+<div class="body"><p>Leia devagar e pare nas duas perguntas do livro:</p>
+<p class="say">"Sabe o que aconteceu?"</p><p>O homem começou a viver.</p>
+<p class="say">"Será que Adão gostou de sua esposa?"</p><p>Deixe ele responder antes de ler o "Sim!".</p>
+<p>Paraíso, nas palavras do livro: "um lugar bem bonito, igual ao jardim do Éden".</p></div></li>
+
+<li class="step"><button aria-expanded="true"><span class="num">3</span><span class="ttl">Ajudante do Adão</span><span class="min">8 min</span></button>
+<div class="body"><p class="say">"Jeová deu um trabalho para Adão: dar nome para os animais. Hoje você é o ajudante dele."</p>
+<p>Na imagem: quantos animais ele acha? (leão, filhote, girafas, elefante, arara, passarinho)</p>
+<p>No caderno: ele desenha 3 animais de que gosta e inventa um nome para cada um.</p>
+<p class="say">"Qual animal você queria ter conhecido no jardim?"</p></div></li>
+
+<li class="step"><button aria-expanded="true"><span class="num">4</span><span class="ttl">Sabe responder?</span><span class="min">3 min</span></button>
+<div class="body"><p class="say">"Qual foi a tarefa que Jeová deu a Adão?"</p><p>Cuidar do jardim e dar nome aos animais. Pode apontar o desenho.</p>
+<p class="say">"O que ia acontecer se eles comessem a fruta daquela árvore especial?"</p><p>Iam morrer. Responda com calma e não aprofunde: fica para a História 3.</p></div></li>
+
+<li class="step"><button aria-expanded="true"><span class="num">5</span><span class="ttl">Oração e fim</span><span class="min">2 min</span></button>
+<div class="body"><p>Ele diz um animal pelo qual quer agradecer a Jeová.</p>
+<p class="say">"O que você mais gostou hoje?"</p>
+<p class="say">"Na próxima vez a gente vai descobrir por que a Terra não virou um paraíso."</p></div></li>
+</ol>
+
+<div class="verse">Texto para escrever no caderno: "Aquele que os criou no princípio os fez homem e mulher." (Mateus 19:4)</div>
+
+<section class="tips">
+<h2>Lembretes</h2>
+<ul>
+<li>Pausa de 2 minutos entre o passo 3 e o 4. Avise antes.</li>
+<li>"Soprou dentro do nariz" e "costela": leia como está, sem acrescentar detalhes.</li>
+<li>Se ele quiser ficar só nos animais, tudo bem.</li>
+<li>Em casa: ele mostra os animais aos pais e conta o trabalho de Adão.</li>
+</ul>
+</section>
+<button class="reset" type="button" id="reset">Recomeçar os passos</button>
+</div>
+<script>
+document.querySelectorAll('.step button').forEach(b=>b.addEventListener('click',()=>{const s=b.parentElement;s.classList.toggle('done');b.setAttribute('aria-expanded',String(!s.classList.contains('done')));}));
+document.getElementById('reset').addEventListener('click',()=>document.querySelectorAll('.step').forEach(s=>{s.classList.remove('done');s.querySelector('button').setAttribute('aria-expanded','true');}));
+</script>
+</body>
+</html>
