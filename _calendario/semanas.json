@@ -428,6 +428,12 @@
   ],
   "outros": [
     {
+      "tipo": "estudo",
+      "titulo": "História 2: o primeiro homem e a primeira mulher",
+      "detalhe": "Estudo com criança · Aprenda com as Histórias da Bíblia",
+      "href": "estudos/criancas/historia-02/"
+    },
+    {
       "tipo": "sentinela",
       "titulo": "Por que os princípios bíblicos são importantes?",
       "detalhe": "A Sentinela · junho-julho de 2026",
