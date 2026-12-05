@@ -688,6 +688,12 @@ header.disc-header .tema { color: var(--highlight); font-style: italic; margin-t
 .verse-modal .verse-text sup { color: var(--verse); font-weight: 700; font-size: 15px; }
 .verse-modal .verse-src { font-size: 15px; color: var(--muted); margin: 8px 0 0; font-style: italic; }
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1e40af">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estudos">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
 </head>
 <body>
 <div class="container">
@@ -1332,5 +1338,6 @@ const TNM = {"João 13:34": [[34, "Eu lhes dou um novo mandamento: Amem uns aos 
   window.openVerse = open;
 })();
 </script>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
 </body>
 </html>

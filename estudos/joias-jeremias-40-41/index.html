@@ -83,6 +83,12 @@
   .oficial .q{font-weight:600;font-size:1.02rem;margin:4px 0 10px}
   @media (max-width:600px){.wrap{padding:16px 16px 60px}.toolbar{position:static}}
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1e40af">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estudos">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
 </head>
 <body>
 <div class="wrap">
@@ -338,5 +344,6 @@
   update();
 })();
 </script>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
 </body>
 </html>

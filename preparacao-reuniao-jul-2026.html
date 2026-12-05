@@ -479,6 +479,12 @@ footer {
     .welcome .emoji { font-size: 3rem; }
 }
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1e40af">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estudos">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
 </head>
 <body>
 <button class="theme-toggle" onclick="toggleTheme()" aria-label="Alternar tema">🌙</button>
@@ -1665,5 +1671,6 @@ function saveNotes(value) {
     }
 })();
 </script>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
 </body>
 </html>
