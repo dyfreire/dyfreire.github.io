@@ -101,6 +101,12 @@
   h2.sec{margin:28px 0 10px;color:var(--jewel);font-size:1.15rem}
   @media (max-width:600px){.wrap{padding:16px 16px 60px}.toolbar{position:static}.rot{grid-template-columns:1fr}}
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1e40af">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estudos">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
 </head>
 <body>
 <div class="wrap">
@@ -312,5 +318,6 @@ verbetes “Obstinação”, “Egito, egípcio”, “Bete-Semes”, “Om”, 
 </script>
 
 </div>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
 </body>
 </html>

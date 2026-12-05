@@ -24,6 +24,12 @@
   .pessoal{display:inline-block;margin:.4rem 0 .1rem;padding:.12rem .55rem;border-radius:999px;font-family:var(--f-ui);font-size:.74rem;color:var(--ink-faint);background:var(--card-alt);border:1px solid var(--rule)}
   .followup li details.rastro + .pessoal{margin-left:.4rem}
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1e40af">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estudos">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
 </head>
 <body>
 
@@ -673,5 +679,6 @@
 <script src="assets/js/verses.js?v=1"></script>
 <script src="assets/js/notes.js?v=1"></script>
 <script src="assets/js/app.js?v=2"></script>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
 </body>
 </html>
