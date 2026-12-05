@@ -113,6 +113,13 @@ def pagina(titulo, corpo, sub):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{titulo}</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1e40af">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estudos">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%85%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>
 </head>
@@ -128,6 +135,7 @@ def pagina(titulo, corpo, sub):
 propriedade da Watch Tower Bible and Tract Society.</p></footer>
 </div>
 {SCRIPT}
+<script>if("serviceWorker" in navigator){{navigator.serviceWorker.register("/sw.js").catch(function(){{}});}}</script>
 </body>
 </html>
 """
