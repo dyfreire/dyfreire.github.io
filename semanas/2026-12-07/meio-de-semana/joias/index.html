@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joias de Ezequiel 3-4</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%8E%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Joias espirituais simples de Ezequiel 3 e 4, com comentário pronto.">
+<style>
+  :root{
+    --bg:#0f1622; --panel:#172131; --panel2:#1c2940; --line:#243044;
+    --text:#e7eef7; --muted:#a8b3c4; --accent:#7fb6ff; --accent2:#aeeea0;
+    --warn:#ffb86b; --danger:#ff7575; --gold:#ffd700;
+    --jewel:#b48ee8; --jewel-bg:#2a1f3d; --jewel-line:#7c5fbf;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1020px;margin:0 auto;padding:24px 20px 80px}
+  header.hero{padding:20px 22px;background:linear-gradient(180deg,#2a1f3d,#101a2a);border:1px solid var(--jewel-line);border-radius:14px;margin-bottom:18px}
+  header.hero h1{margin:0 0 6px;font-size:1.5rem;color:var(--text)}
+  header.hero h2{margin:8px 0 4px;font-size:1.05rem;color:var(--jewel);font-weight:600}
+  header.hero p{margin:4px 0;color:var(--muted);font-size:.95rem}
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  .meta-row .pill{background:var(--panel2);border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:.78rem;color:var(--muted)}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:18px;position:sticky;top:8px;z-index:5}
+  .toolbar input[type=search]{flex:1;min-width:220px;background:#0c1422;border:1px solid var(--line);color:var(--text);padding:10px 12px;border-radius:8px;outline:none}
+  .toolbar input[type=search]:focus{border-color:var(--jewel)}
+  .toolbar button{background:var(--panel2);color:var(--text);border:1px solid var(--line);padding:9px 12px;border-radius:8px;cursor:pointer;font-weight:600;font-size:.85rem}
+  .toolbar button:hover{border-color:var(--jewel)}
+  .pill{background:var(--panel2);border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:.8rem;color:var(--muted)}
+  .pill.on{background:var(--jewel);color:#1a0f3a;border-color:transparent;font-weight:600}
+  .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:18px}
+  .toc a{padding:10px 12px;background:var(--panel2);border-radius:8px;border:1px solid var(--line);text-decoration:none;color:#cfe7ff;font-size:.9rem}
+  .toc a:hover{border-color:var(--jewel)}
+  .toc a .num{color:var(--jewel);font-weight:700;margin-right:6px}
+  details.j{background:var(--panel);border:1px solid var(--jewel-line);border-radius:12px;margin-bottom:14px;overflow:hidden}
+  details.j[open]{box-shadow:0 0 0 1px var(--jewel-line) inset,0 0 24px rgba(180,142,232,0.15)}
+  details.j>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;gap:12px;align-items:center}
+  details.j>summary::-webkit-details-marker{display:none}
+  .j-num{min-width:48px;height:48px;background:linear-gradient(135deg,#7c5fbf,#b48ee8);border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.05rem;color:#1a0f3a;flex-shrink:0}
+  .j-title{flex:1;font-weight:600;font-size:1.02rem;color:var(--text)}
+  .j-status{font-size:.8rem;color:var(--muted)}
+  .j-status.answered{color:var(--accent2)}
+  .j-body{padding:6px 18px 18px}
+  .block{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:14px}
+  .block h4{margin:0 0 8px;font-size:1rem;color:var(--jewel);letter-spacing:.2px}
+  .block h5{margin:14px 0 6px;color:#cfe7ff;font-size:.95rem}
+  .block ol,.block ul{padding-left:22px;margin:6px 0}
+  .block p{margin:.55rem 0}
+  .block em{color:#ffd0a8}
+  .verse-chip{display:inline-block;background:#143256;border:1px solid #21477e;color:#bcd9ff;padding:2px 8px;border-radius:999px;font-size:.78rem;margin:0 4px;text-decoration:none;font-weight:600}
+  .verse-chip.base{background:var(--gold);color:#3a2c00;border-color:var(--gold);font-weight:700}
+  .verse-chip.base::before{content:"★ ";font-size:.85em}
+  .quote{border-left:3px solid var(--jewel);background:#0e1a2e;padding:10px 14px;border-radius:6px;margin:10px 0;color:#e6f1ff;font-size:.93rem}
+  .quote .src{display:block;color:var(--muted);font-size:.78rem;margin-top:6px;font-style:italic}
+  .learn{border-left:4px solid var(--gold);background:linear-gradient(180deg,#2a1f3d,#1a1f3d);padding:14px 16px;border-radius:8px;margin:12px 0}
+  .learn h4{margin:0 0 8px;color:var(--gold);font-size:1rem}
+  .learn ul{margin:0;padding-left:22px}
+  .learn li{margin:6px 0}
+  .connection{background:#1a2336;border:1px dashed #4a6080;color:#cfd8e8;padding:12px;border-radius:10px;margin:10px 0;font-size:.9rem}
+  .status-toggle{cursor:pointer;font-size:.85rem;color:var(--muted);user-select:none}
+  .status-toggle:hover{color:var(--jewel)}
+  .status-toggle:hover{color:var(--jewel)}
+  .section-divider{text-align:center;color:var(--jewel);font-size:1.1rem;font-weight:700;margin:30px 0 14px;letter-spacing:.5px}
+  .apply-card{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}
+  .apply-cell{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .apply-cell strong{display:block;color:var(--jewel);font-size:.85rem;margin-bottom:4px;letter-spacing:.5px;text-transform:uppercase}
+  .apply-cell p{margin:0;font-size:.9rem}
+  footer{color:var(--muted);font-size:.85rem;margin-top:24px;text-align:center}
+  @media print{
+    body{background:#fff;color:#000}
+    .toolbar{display:none}
+    .block,.learn,.apply-cell{border:1px solid #888;background:#fff;color:#000}
+    .quote{background:#f4f4f4;color:#000;border-color:#888}
+    details.j{break-inside:avoid}
+  }
+
+  .coment{border-color:#3d6b4a;background:#14261c}
+  .coment h4{color:var(--accent2)}
+  .fonte{color:var(--muted);font-size:.8rem;margin:8px 0 0}
+  .oficial{border:1px solid var(--gold);border-radius:12px;padding:16px 18px;background:var(--panel);margin-bottom:18px}
+  .oficial h3{margin:0 0 6px;color:var(--gold);font-size:1rem}
+  .oficial .q{font-weight:600;font-size:1.02rem;margin:4px 0 10px}
+  details.rastro{margin:10px 0 0;border:1px dashed var(--line);border-radius:10px;padding:6px 12px;background:var(--panel2)}
+  details.rastro summary{cursor:pointer;color:var(--muted);font-size:.85rem}
+  details.rastro ol{margin:8px 0 6px 18px;padding:0;font-size:.85rem}
+  details.rastro p{margin:6px 0;font-size:.88rem}
+  details.rastro .citar{color:var(--text)}
+  details.rastro .obs{color:var(--muted);font-style:italic}
+  details.rastro a{color:var(--accent)}
+  details.rastro hr{border:0;border-top:1px dashed var(--line);margin:8px 0}
+  .pessoal{color:var(--muted);font-size:.8rem;font-style:italic;margin:8px 0 0}
+  .src-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:12px 0}
+  .src-card h3{margin:0 0 4px;font-size:1rem;color:var(--accent)}
+  .src-card .tag{font-size:.78rem;color:var(--muted);margin:0 0 8px}
+  .src-card p{margin:.5rem 0}
+  .src-card mark{background:#3a3110;color:#ffe9a8;padding:0 2px;border-radius:3px}
+  .roteiro{display:grid;gap:10px}
+  .rot{display:grid;grid-template-columns:92px 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .rot .t{font-family:ui-monospace,Menlo,monospace;color:var(--gold);font-weight:700}
+  .rot .t span{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
+  .rot h4{margin:0 0 4px;color:var(--text)}
+  .rot p{margin:.35rem 0}
+  .rot.video{border-color:var(--gold)}
+  .fala{border-left:3px solid var(--accent2);padding:6px 12px;background:#12221a;border-radius:6px;font-style:italic}
+  .fala.leia{border-left-color:var(--gold);background:var(--panel2);font-style:normal}
+  .insight{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+  .ins{background:var(--panel2);border:1px solid var(--jewel-line);border-radius:10px;padding:12px 14px}
+  .ins b{color:var(--jewel)}
+  .fig{margin:12px 0}
+  .fig img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+  .fig figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
+  .vtl{list-style:none;margin:8px 0;padding:0}
+  .vtl li{margin:4px 0}
+  .vtl b{font-family:ui-monospace,Menlo,monospace;color:var(--gold);margin-right:6px}
+  h2.sec{margin:28px 0 10px;color:var(--jewel);font-size:1.15rem}
+  .back{display:inline-block;margin:0 0 12px;color:var(--muted);font-size:.85rem;text-decoration:none}
+  .back:hover{color:var(--accent)}
+  @media (max-width:600px){.wrap{padding:16px 16px 60px}.toolbar{position:static}.rot{grid-template-columns:1fr}}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1e40af">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estudos">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../../../../">&larr; Calendário das reuniões</a>
+
+<header class="hero">
+  <h1>💎 Joias espirituais: Ezequiel 3 e 4</h1>
+  <h2>Vida e Ministério · 7 a 13 de dezembro de 2026 · parte 2 (10 min)</h2>
+  <p>A pergunta da apostila com a resposta da publicação, e 8 joias simples da leitura: o que o texto me
+  ensina sobre Jeová e como isso aparece no dia a dia. Cada uma tem o texto exato do seu JW Library, um comentário
+  pronto de até 30 segundos e o botão “de onde veio”. As joias evitam os versículos do discurso (3:8-11, 18, 19), da
+  leitura da Bíblia (3:16-27) e da pergunta (4:12-15), para não repetir.</p>
+  <div class="meta-row"><span class="pill">💎 1 pergunta + 8 joias</span>
+  <span class="pill">🏠 lições do dia a dia</span><span class="pill">✅ Marque as estudadas</span></div>
+</header>
+
+<section class="oficial" id="oficial">
+  <h3>Pergunta da apostila</h3>
+  <p class="q">Eze. 4:12-15. Jeová estava disposto a escutar Ezequiel. O que aprendemos disso?
+  <span class="pill">w94 1/8 13 §§ 14-15</span></p>
+  <div class="quote"><span class="verse-chip base">Ezequiel 4:12-15</span> <sup>12</sup> “Você comerá o seu pão como se fosse um pão redondo de cevada. Deve assá-lo diante dos olhos deles, usando fezes humanas secas como combustível.” <sup>13</sup> E Jeová acrescentou: “Da mesma forma, os israelitas comerão um pão impuro entre as nações pelas quais os espalharei.” <sup>14</sup> Então eu disse: “Isso não, Soberano Senhor Jeová! Desde a minha juventude até agora eu nunca fiquei impuro por comer a carne de um animal encontrado morto ou de um animal dilacerado, nem entrou carne impura na minha boca.” <sup>15</sup> Então ele me disse: “Está bem, deixarei você usar estrume de boi em lugar de fezes humanas para assar o seu pão.”<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="learn"><h4>💡 O que <i>A Sentinela</i> de 1.º de agosto de 1994 responde</h4><ul>
+    <li><b>Jeová escutou o que Ezequiel sentia.</b> A ordem de assar o pão sobre fezes humanas “simplesmente era
+    demais para o profeta”, que pediu para não fazer algo que lhe era muito repugnante. “Jeová não desconsiderou os
+    sentimentos do profeta como irracionais.” Ele deixou Ezequiel usar estrume de gado (§ 14).</li>
+    <li><b>Jeová mudou de rumo, mesmo numa questão pequena.</b> O parágrafo 14 começa dizendo que Jeová mudou de
+    rumo em outras ocasiões, “mesmo em questões relativamente menores”, e dá o exemplo de Ezequiel.</li>
+    <li><b>Isso mostra a humildade de Jeová.</b> “Ele é enormemente mais elevado do que nós; contudo, escuta
+    pacientemente humanos imperfeitos e às vezes até mesmo muda concordemente de rumo.” Ele também deixou Abraão
+    falar sobre Sodoma e Gomorra, e Moisés falar a favor dos israelitas (§ 15; Salmo 18:35).</li>
+    <li><b>O que aprendemos: escutar os outros.</b> Jeová deu “um exemplo perfeito aos seus servos humanos, que
+    devem mostrar uma prontidão similar em escutar outros, quando é razoável e possível fazer isso” (§ 15; Tiago
+    1:19).</li>
+  </ul></div>
+  <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Jeová mandou Ezequiel assar o pão sobre fezes humanas. Para o profeta, isso era demais, e ele pediu para não fazer. A Sentinela de 1994 diz que Jeová não achou que os sentimentos dele eram bobagem. Ele deixou Ezequiel usar estrume de boi. Isso mostra a humildade de Jeová. Ele é o mais alto de todos, mas escuta com paciência. E nós devemos escutar os outros do mesmo jeito.</p></div>
+  <div class="block"><h4>➕ Para um segundo comentário: Deus foi bondoso</h4><p>O Estudo Perspicaz, no verbete
+  “Esterco”, diz que “Deus bondosamente permitiu-lhe usar em vez disso estrume de gado”, e que pelo visto não era
+  costume fazer isso em Israel. No verbete “Combustível”, diz que, “quando ele objetou, Jeová permitiu-lhe usar em vez
+  disso estrume de gado”. Ezequiel não foi castigado por falar o que sentia.</p></div>
+  <div class="block"><h4>➕ Outro ângulo: escutar como Jeová escuta</h4><p>O parágrafo 15 aplica a lição a nós:
+  devemos mostrar a mesma prontidão em escutar outros, “quando é razoável e possível”. Na prática, pense no pai que
+  ouve o filho até o fim antes de responder, ou no ancião que escuta com paciência o irmão idoso que pede para mudar o
+  lugar do grupo de campo, porque já não consegue subir a ladeira. Essas cenas são preparação pessoal.</p></div>
+  <div class="quote"><span class="verse-chip">Salmo 18:35</span> Tu me dás o teu escudo de salvação, A tua mão direita me ampara, E a tua humildade me engrandece.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Tiago 1:19</span> Tenham isto em mente, meus amados irmãos: todos devem ser prontos para ouvir, mas devem demorar para falar e demorar para ficar irados;<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, pergunta das joias</li><li><i>A Sentinela</i> de 1.º de agosto de 1994</li><li>“Jeová é razoável!”</li><li>página 13, parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 1.º de agosto de 1994, página 13, parágrafo 14</p><p class="obs">É a referência que a própria apostila dá (w94 1/8 13 §§ 14-15).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1994563#h=20" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, pergunta das joias</li><li><i>A Sentinela</i> de 1.º de agosto de 1994</li><li>“Jeová é razoável!”</li><li>página 13, parágrafo 15</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 1.º de agosto de 1994, página 13, parágrafo 15</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1994563#h=21" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:15</li><li>“Esterco” (it-1 par. 4)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 1, verbete “Esterco”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200001230#h=5" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:15</li><li>“Combustível” (it-1 par. 2)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 1, verbete “Combustível”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200001573#h=3" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+</section>
+
+<div class="toolbar">
+  <input type="search" id="search" placeholder="🔎 filtrar por palavra-chave…">
+  <button data-filter="all" class="pill on">Tudo</button>
+  <button data-filter="pending" class="pill">Só pendentes</button>
+  <button data-filter="done" class="pill">Só estudadas</button>
+  <span id="count" class="pill"></span>
+</div>
+
+<nav class="toc" aria-label="Índice das joias"><a href="#j1"><span class="num">1</span>“Encha o estômago”: estudar sem pressa</a><a href="#j2"><span class="num">2</span>Rejeitavam Ezequiel, mas na verdade rejeitavam Jeová</a><a href="#j3"><span class="num">3</span>Uma semana para entender a mensagem</a><a href="#j4"><span class="num">4</span>Um tijolo e uma chapa de ferro</a><a href="#j5"><span class="num">5</span>390 dias de um lado, 40 do outro</a><a href="#j6"><span class="num">6</span>“Para cada dia um ano”</a><a href="#j7"><span class="num">7</span>Amarrado, mas obediente</a><a href="#j8"><span class="num">8</span>Pão pesado, água medida</a></nav>
+<div class="section-divider">Que joias espirituais você encontrou na leitura desta semana?</div>
+<div id="joias">
+<details class="j" id="j1" open>
+  <summary>
+    <span class="j-num">1</span>
+    <span><span class="j-title">“Encha o estômago”: estudar sem pressa</span><div class="j-status" data-status="Ezequiel 3:3">Ezequiel 3:3</div></span>
+    <span class="status-toggle" data-toggle="j1">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 3:3</span> <sup>3</sup> Ele acrescentou: “Filho do homem, coma este rolo que lhe dou e encha o estômago com ele.” Então comecei a comê-lo, e na minha boca ele era doce como mel.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Jeová não mandou Ezequiel só provar o rolo. Mandou <strong>“encher o estômago com ele”</strong>.</li><li><i>A Sentinela</i> de novembro de 2022 explica: <strong>Ezequiel precisava entender muito bem a mensagem</strong>. Precisava acreditar nela e falar com convicção.</li><li>O Estudo Perspicaz diz que ele devia <strong>“obter força espiritual por meditar nas palavras escritas no rolo e retê-las na memória”</strong>.</li><li><i>A Sentinela</i> de 15/7/2008 avisa: “Hábitos de estudo superficiais ou irregulares não serão suficientes.” E pergunta: “Poderia meditar mais no que lê?”</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>A irmã que lê a Bíblia todo dia, mas correndo, antes de sair para o médico. Ela pode escolher um versículo só e pensar nele na sala de espera. Para quem já tem a vista cansada, ouvir a gravação da Bíblia também é encher o estômago.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Em Ezequiel 3:3, Jeová mandou Ezequiel encher o estômago com o rolo. O Estudo Perspicaz explica que ele devia meditar nas palavras do rolo e guardar tudo na memória. A Sentinela de 2008 diz que um estudo superficial não basta. Isso me ensina a não ler a Bíblia correndo. Prefiro ler menos e pensar mais. Assim a mensagem fica dentro de mim.</p></div>
+    <div class="connection"><strong>🔗 Ligue com:</strong> <span class="verse-chip">Salmo 1:2, 3</span> <sup>2</sup> Mas seu prazer está na lei de Jeová, E ele lê a Sua lei em voz baixa dia e noite. <sup>3</sup> Ele será como uma árvore plantada junto a correntes de água, Uma árvore que dá fruto na sua estação E cuja folhagem não murcha. Tudo o que ele fizer será bem-sucedido.</div>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:3</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 6, parágrafo 13</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 6, parágrafo 13</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:1</li><li>“Intestinos” (it-1 par. 3)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 1, verbete “Intestinos”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200002186#h=4" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:3</li><li>“Como vencer os desafios do ministério de casa em casa” (w08 15/7 págs. 8-9 pars. 6-7)</li><li>página 9, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 15 de julho de 2008, página 9, parágrafo 7</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2008521#h=10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+    <p class="pessoal">A cena do dia a dia e o comentário são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j2">
+  <summary>
+    <span class="j-num">2</span>
+    <span><span class="j-title">Rejeitavam Ezequiel, mas na verdade rejeitavam Jeová</span><div class="j-status" data-status="Ezequiel 3:7">Ezequiel 3:7</div></span>
+    <span class="status-toggle" data-toggle="j2">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 3:7</span> <sup>7</sup> Mas a casa de Israel não vai querer escutá-lo, pois não querem escutar a mim. Todos os da casa de Israel são de cabeça dura e de coração obstinado.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Jeová avisou antes: <strong>“A casa de Israel não vai querer escutá-lo, pois não querem escutar a mim.”</strong></li><li><i>A Sentinela</i> de novembro de 2022 diz: “Ao rejeitarem Ezequiel, o povo estava na verdade rejeitando a Jeová.” Isso garantiu a Ezequiel que <strong>a reação do povo não significava que ele tinha falhado</strong>.</li><li>A mesma revista diz o mesmo de nós: a reação das pessoas “não significa que estamos falhando como testemunhas do nosso Deus”. Uma pioneira de muitos anos disse: “O que me dá alegria é saber que Jeová recompensa o nosso esforço.”</li><li><strong>Sobre Jeová:</strong> ele olha o trabalho, não o resultado. Cada um recebe a recompensa “segundo o seu próprio trabalho” (1 Coríntios 3:8).</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>A irmã que fica a manhã inteira no carrinho de publicações da praça e vê todo mundo passar sem parar. Ela volta para casa achando que não fez nada. Mas não é falha dela. E Jeová viu cada hora que ela ficou ali.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Em Ezequiel 3:7, Jeová disse que o povo não ia escutar Ezequiel porque não queria escutar a Ele. A Sentinela de novembro de 2022 explica que a reação do povo não mostrava que Ezequiel tinha falhado. Isso me consola. Quando alguém fecha a porta, não é derrota minha. Jeová recompensa o meu esforço, e não o número de pessoas que escutam.</p></div>
+    <div class="connection"><strong>🔗 Ligue com:</strong> <span class="verse-chip">1 Coríntios 3:8</span> Quem planta e quem rega são um só, mas cada um receberá a sua própria recompensa, segundo o seu próprio trabalho.</div>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:7</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 3, parágrafo 4</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 3, parágrafo 4</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:7</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?” (w22.11 págs. 3-5 pars. 4-8)</li><li>página 4, parágrafo 6</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 4, parágrafo 6</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=13" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+    <p class="pessoal">A cena do dia a dia e o comentário são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j3">
+  <summary>
+    <span class="j-num">3</span>
+    <span><span class="j-title">Uma semana para entender a mensagem</span><div class="j-status" data-status="Ezequiel 3:14, 15">Ezequiel 3:14, 15</div></span>
+    <span class="status-toggle" data-toggle="j3">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 3:14, 15</span> <sup>14</sup> O espírito me levantou e me tirou dali. E eu fui, amargurado e com o espírito indignado, e a mão de Jeová era forte sobre mim. <sup>15</sup> Então eu fui ao povo exilado que morava em Tel-Abibe, junto ao rio Quebar, e fiquei onde eles moravam; fiquei ali por sete dias, pasmado no meio deles.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Depois de receber a designação, Ezequiel ficou sete dias em Tel-Abibe, <strong>“pasmado no meio deles”</strong>.</li><li><i>A Sentinela</i> de novembro de 2022 diz que <strong>levou uma semana para Ezequiel entender plenamente a mensagem</strong> e assim conseguir falar com convicção.</li><li><i>A Sentinela</i> de 15/9/1988 diz que ele ficou ali “digerindo a mensagem”. E a de 1.º/7/2007 pergunta: “Não deveríamos também tomar tempo para o estudo diligente e meditação a fim de entender verdades espirituais profundas?”</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>O irmão aposentado que agora fica mais tempo em casa. Ele pode separar uma manhã por semana para estudar com calma, com a televisão desligada. Ou a irmã que prepara <i>A Sentinela</i> aos poucos, um parágrafo por dia, e pensa nele enquanto faz o almoço.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Ezequiel 3:15 diz que Ezequiel ficou sete dias pasmado no meio do povo exilado. A Sentinela de novembro de 2022 explica que levou uma semana para ele entender bem a mensagem e falar com convicção. Isso me ensina que preparar leva tempo. Antes da reunião e da pregação, eu preciso parar, estudar e meditar. Assim eu falo com mais segurança.</p></div>
+    
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:14</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 5, parágrafo 9</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 5, parágrafo 9</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=17" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:14</li><li>“Ouça, o vigia de Jeová fala!” (w88 15/9), página 11, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 15 de setembro de 1988, página 11, parágrafo 7</p><p class="obs">O título original tem um travessão; aqui ele foi trocado por vírgula.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1988683#h=10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:15</li><li>“Destaques do livro de Ezequiel, parte I” (w07 1/7 pág. 13 par. 2)</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 1.º de julho de 2007, página 13, “Destaques do livro de Ezequiel”, parte I</p><p class="obs">O título original tem um travessão antes do “I”; aqui ficou “parte I”.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2007482#h=20" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+    <p class="pessoal">A cena do dia a dia e o comentário são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j4">
+  <summary>
+    <span class="j-num">4</span>
+    <span><span class="j-title">Um tijolo e uma chapa de ferro</span><div class="j-status" data-status="Ezequiel 4:1-3">Ezequiel 4:1-3</div></span>
+    <span class="status-toggle" data-toggle="j4">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 4:1-3</span> <sup>1</sup> “Filho do homem, pegue um tijolo, ponha-o na sua frente e faça nele a gravura de uma cidade: Jerusalém. <sup>2</sup> Cerque a cidade, construa em volta dela um muro de cerco, levante contra ela uma rampa de ataque, arme acampamentos contra ela e coloque aríetes ao redor dela. <sup>3</sup> Pegue uma frigideira de ferro e coloque-a como se fosse um muro de ferro entre você e a cidade. Então volte seu rosto contra ela, e ela estará cercada; sim, você deve cercá-la. Isso será um sinal para a casa de Israel.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Jeová mandou Ezequiel desenhar Jerusalém num tijolo e montar um cerco em volta, com muro, rampa e aríetes.</li><li>O livro <i>A Adoração Pura</i> explica: <strong>o tijolo representava Jerusalém, e Ezequiel representava o exército de Babilônia</strong>. A frigideira de ferro mostrava que os soldados inimigos seriam fortes como o ferro.</li><li>Era um sinal de que algo que parecia impossível ia acontecer: Jeová usaria um exército inimigo para destruir a cidade onde ficava o Seu templo.</li><li>O mesmo capítulo conta que os vizinhos ficavam olhando para Ezequiel sem entender nada. E o Estudo Perspicaz diz que, além das assadeiras de barro, “usavam-se também assadeiras de ferro”.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>Para muita gente, o fim deste mundo parece uma coisa que nunca vai chegar. Para os judeus, parecia impossível Jerusalém cair. Para quem já viu muitos anos passar, vale lembrar: o que Jeová diz, acontece.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Em Ezequiel 4:1-3, Jeová mandou Ezequiel desenhar Jerusalém num tijolo e cercar a cidade. O livro A Adoração Pura explica que o tijolo era Jerusalém e que Ezequiel representava o exército de Babilônia. A chapa de ferro mostrava que os inimigos seriam fortes como o ferro. Parecia impossível, mas aconteceu. Isso me ensina que tudo o que Jeová diz se cumpre.</p></div>
+    
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:1</li><li>“Agora chegou o seu fim” (rr cap. 6 par. 4)</li><li>página 63</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 6, página 63, parágrafo 4</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017166#h=9" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:1</li><li>“Agora chegou o seu fim” (rr cap. 6)</li><li>página 62, parágrafo 1</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 6, página 62, parágrafo 1</p><p class="obs">O Guia aponta o parágrafo 4 para Ezequiel 4:1; a frase dos vizinhos está no parágrafo 1, que abre o capítulo.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017166#h=5" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:3</li><li>“Cozinhar, utensílios de cozinha” (it-1 par. 6)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 1, verbete “Cozinhar, utensílios de cozinha”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200001029#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+    <p class="pessoal">A cena do dia a dia e o comentário são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j5">
+  <summary>
+    <span class="j-num">5</span>
+    <span><span class="j-title">390 dias de um lado, 40 do outro</span><div class="j-status" data-status="Ezequiel 4:4, 5">Ezequiel 4:4, 5</div></span>
+    <span class="status-toggle" data-toggle="j5">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 4:4, 5</span> <sup>4</sup> “Depois, deite-se sobre o seu lado esquerdo e ponha sobre si mesmo a culpa da casa de Israel. Você carregará a culpa deles durante todos os dias em que ficar deitado sobre o seu lado. <sup>5</sup> E eu lhe imporei 390 dias, o equivalente aos anos da culpa deles, e você carregará a culpa da casa de Israel.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Ezequiel devia deitar sobre o lado esquerdo por 390 dias. Depois, sobre o lado direito por 40 dias (versículo 6).</li><li>O livro <i>A Adoração Pura</i> diz que <strong>é provável que ele tenha feito isso só durante parte do dia</strong>. E cada dia representava um ano.</li><li>Os 390 anos eram o tempo que Israel pecou, a partir de 997 a.C., quando o reino das 12 tribos se dividiu. Os 40 anos eram o tempo que Judá pecou, a partir de 647 a.C., quando Jeremias começou a avisar. <strong>Os dois períodos terminaram em 607 a.C.</strong>, quando Jerusalém foi destruída.</li><li><strong>Sobre Jeová:</strong> o mesmo livro diz que Ezequiel “não tinha a menor dúvida de que Jeová cumpriria Sua palavra exatamente na hora marcada”.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>O irmão de 90 anos que esperava ver o fim há muito tempo pode se perguntar: será que está demorando? Jeová marcou o ano exato da queda de Jerusalém com séculos de antecedência. E cumpriu na hora marcada.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Em Ezequiel 4:4, 5, Ezequiel ficou deitado 390 dias de um lado, e depois mais 40 do outro. O livro A Adoração Pura explica que cada dia era um ano. Os dois períodos terminaram em 607 antes de Cristo, quando Jerusalém foi destruída. Isso me dá confiança. Jeová marcou a data com séculos de antecedência e cumpriu. Ele vai cumprir também o que ainda esperamos.</p></div>
+    
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:5</li><li>“Agora chegou o seu fim” (rr cap. 6 par. 13)</li><li>páginas 66-67</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 6, páginas 66 e 67, parágrafo 13</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017166#h=20" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Livro <i>A Adoração Pura</i>, capítulo 6, “Agora chegou o seu fim”</li><li>página 67, parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 6, página 67, parágrafo 14</p><p class="obs">Não vem do Guia: é o parágrafo seguinte ao 13, no mesmo capítulo.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017166#h=21" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+    <p class="pessoal">A cena do dia a dia e o comentário são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j6">
+  <summary>
+    <span class="j-num">6</span>
+    <span><span class="j-title">“Para cada dia um ano”</span><div class="j-status" data-status="Ezequiel 4:6">Ezequiel 4:6</div></span>
+    <span class="status-toggle" data-toggle="j6">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 4:6</span> <sup>6</sup> E você terá de terminar esse período. “Então você se deitará de novo, desta vez sobre o seu lado direito, e carregará a culpa da casa de Judá por 40 dias. Para cada dia um ano, para cada dia um ano é o que lhe impus.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Jeová disse: <strong>“Para cada dia um ano, para cada dia um ano é o que lhe impus.”</strong></li><li>O livro <i>Seja Feliz para Sempre!</i> diz que <strong>algumas partes da Bíblia nos ajudam a entender outras partes</strong>. Às vezes a Bíblia usa um dia para representar um ano, como em Ezequiel 4:6. Por isso, os sete tempos de Daniel representam 2.520 anos.</li><li>O Estudo Perspicaz explica que a Bíblia “às vezes usa um número específico de dias para representar profeticamente um número equivalente de anos”.</li><li>A mesma lição do livro <i>Seja Feliz para Sempre!</i> diz que o Reino de Deus começou a governar no céu em 1914.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>O estudante da Bíblia pergunta: “Como vocês sabem que o Reino começou em 1914?” A gente pode ficar nervoso. Não precisa decorar contas. Basta abrir na lição 32 do livro <i>Seja Feliz para Sempre!</i> e mostrar com calma. Para o irmão idoso que dá estudo por telefone, a lição faz a conta junto com o estudante.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Ezequiel 4:6 diz: para cada dia um ano. O livro Seja Feliz para Sempre, na lição 32, explica que às vezes a Bíblia usa um dia para representar um ano. Assim, os sete tempos de Daniel são 2.520 anos. Isso me mostra que a Bíblia explica a própria Bíblia. Um versículo pequeno de Ezequiel ajuda a entender que o Reino de Deus já está governando.</p></div>
+    
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:6</li><li>“O Reino de Deus já está governando!” (lff lição 32 ponto 4)</li><li>ponto 4, “Quantos anos são sete tempos?”</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Seja Feliz para Sempre!</i>, lição 32, ponto 4</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021232#h=51" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Livro <i>Seja Feliz para Sempre!</i>, lição 32 (a mesma do Guia)</li><li>introdução da lição</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Seja Feliz para Sempre!</i>, lição 32, introdução</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021232#h=3" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:6</li><li>“Tempos designados das nações” (it-2 par. 16)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 2, verbete “Tempos designados das nações”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200000316#h=17" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+    <p class="pessoal">A cena do dia a dia e o comentário são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j7">
+  <summary>
+    <span class="j-num">7</span>
+    <span><span class="j-title">Amarrado, mas obediente</span><div class="j-status" data-status="Ezequiel 4:8">Ezequiel 4:8</div></span>
+    <span class="status-toggle" data-toggle="j7">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 4:8</span> <sup>8</sup> “Escute: vou amarrá-lo com cordas para que você não possa virar-se de um lado para outro até terminar os dias do seu cerco.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Jeová disse: <strong>“Vou amarrá-lo com cordas para que você não possa virar-se de um lado para outro até terminar os dias do seu cerco.”</strong></li><li><i>A Sentinela</i> de 15/9/1988 diz que Ezequiel fez essas encenações <strong>“com humildade e destemor”</strong>.</li><li>E diz que isso é um exemplo que nos deve levar a “cumprir humilde e corajosamente as designações que Deus nos dá”.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>A irmã que, por causa da doença, quase não sai mais de casa. Às vezes ela se sente como se estivesse amarrada. Mas ainda pode cumprir com humildade o que está ao seu alcance: uma oração pelos irmãos, uma carta, um comentário pelo telefone. Ou o irmão que cuida do som no Salão e acha que ninguém vê.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Em Ezequiel 4:8, Jeová disse que ia amarrar Ezequiel com cordas até terminar os dias do cerco. A Sentinela de 1988 diz que ele fez essas encenações com humildade e coragem. E diz que isso é um exemplo para nós. Mesmo quando a minha designação parece pequena ou difícil, eu quero cumprir com humildade o que Jeová me pede.</p></div>
+    
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:1</li><li>“Ouça, o vigia de Jeová fala!” (w88 15/9), página 12, parágrafo 9</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 15 de setembro de 1988, página 12, parágrafo 9</p><p class="obs">O título original tem um travessão; aqui ele foi trocado por vírgula.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1988683#h=13" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+    <p class="pessoal">A cena do dia a dia e o comentário são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+<details class="j" id="j8">
+  <summary>
+    <span class="j-num">8</span>
+    <span><span class="j-title">Pão pesado, água medida</span><div class="j-status" data-status="Ezequiel 4:9-11">Ezequiel 4:9-11</div></span>
+    <span class="status-toggle" data-toggle="j8">✔ marcar como estudada</span>
+  </summary>
+  <div class="j-body">
+    <div class="quote"><span class="verse-chip base">Ezequiel 4:9-11</span> <sup>9</sup> “E você deve pegar trigo, cevada, favas, lentilhas, painço e espelta, colocá-los numa vasilha e fazer o seu pão. Você o comerá durante todos os dias que estiver deitado sobre o seu lado, por 390 dias. <sup>10</sup> Pesará e comerá 20 siclos de alimento por dia. Você o comerá em horários determinados. <sup>11</sup> “E beberá água por medida, um sexto de um him. Você a beberá em horários determinados.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+    <div class="learn"><h4>💡 O que esse texto me ensina</h4><ul><li>Ezequiel fazia um pão com trigo, cevada, favas, lentilhas, painço e espelta. Comia 20 siclos por dia e bebia água por medida.</li><li>O livro <i>A Adoração Pura</i> diz que 20 siclos eram <strong>cerca de 230 gramas</strong>. Agora Ezequiel representava os moradores de Jerusalém: ia faltar comida na cidade cercada. A mistura estranha mostrava que <strong>as pessoas iam comer qualquer coisa que encontrassem</strong>.</li><li><i>A Sentinela</i> de 15/9/1988 conclui: “assim como Jeová sustentou Ezequiel sob circunstâncias difíceis, ele nos ajudará a permanecer fiéis e a cumprir a nossa comissão de pregar”.</li></ul></div>
+    <div class="block"><h4>🏠 No dia a dia</h4><p>A irmã viúva que conta as moedas no fim do mês e vive só da aposentadoria. Ou o irmão que precisa seguir uma dieta rígida por causa da saúde. Ezequiel comeu pouco por muitos dias e continuou fiel. Jeová o sustentou, e pode sustentar a gente também.</p></div>
+    <div class="block coment"><h4>🙋 Comentário pronto (até 30 segundos)</h4><p>Em Ezequiel 4:9-11, Ezequiel comia só um pouco de pão por dia e bebia água medida. O livro A Adoração Pura diz que eram cerca de 230 gramas, e que isso mostrava a fome que viria sobre Jerusalém. A Sentinela de 1988 diz que Jeová sustentou Ezequiel nessa situação difícil. Isso me anima. Quando passo aperto, Jeová também me ajuda a continuar fiel.</p></div>
+    
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:9</li><li>“Agora chegou o seu fim” (rr cap. 6 par. 5)</li><li>página 63</li></ol><p class="citar"><b>Para citar:</b> Livro <i>A Adoração Pura de Jeová É Restaurada!</i>, capítulo 6, página 63, parágrafo 5</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102017166#h=10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 4:9</li><li>“Ouça, o vigia de Jeová fala!” (w88 15/9), página 12, parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de 15 de setembro de 1988, página 12, parágrafo 10</p><p class="obs">O título original tem um travessão; aqui ele foi trocado por vírgula.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1988683#h=14" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+    <p class="pessoal">A cena do dia a dia e o comentário são preparação pessoal: não citar como publicação. As explicações vêm das publicações indicadas em “de onde veio”.</p>
+  </div>
+</details>
+</div>
+
+<footer><p>Fontes: <a href="https://www.jw.org/pt/biblioteca/jw-apostila-do-mes/novembro-dezembro-2026-mwb/Programa%C3%A7%C3%A3o-da-Reuni%C3%A3o-Vida-e-Minist%C3%A9rio-para-7-13-de-dezembro-de-2026/">apostila Vida e Ministério de novembro-dezembro de 2026</a>; Tradução do
+Novo Mundo (edição de estudo) e Guia de Pesquisa do JW Library; <i>A Sentinela</i> de 1.º/8/1994, de novembro de
+2022, de 15/7/2008, de 1.º/7/2007 e de 15/9/1988; livro <i>A Adoração Pura de Jeová É Restaurada!</i>, cap. 6; livro
+<i>Seja Feliz para Sempre!</i>, lição 32; Estudo Perspicaz, verbetes “Esterco”, “Combustível”, “Intestinos”,
+“Cozinhar, utensílios de cozinha” e “Tempos designados das nações”. Os travessões de Ezequiel 4:1 e de alguns
+títulos foram trocados por dois-pontos ou vírgula. As cenas e os comentários são notas de preparação pessoal.</p></footer>
+<script>
+(function(){
+  const KEY='joias-ezequiel-3-4-2026-12-07';
+  function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
+  function save(o){try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}
+  const done=load();
+  function paint(id){
+    const sec=document.getElementById(id), st=sec.querySelector('.j-status'), btn=sec.querySelector('[data-toggle]');
+    const on=!!done[id];
+    if(on) sec.dataset.done='1'; else sec.removeAttribute('data-done');
+    st.textContent=(on?'✔ Estudada · ':'')+st.dataset.status;
+    st.classList.toggle('answered',on);
+    btn.textContent=on?'↺ reabrir':'✔ marcar como estudada';
+  }
+  document.querySelectorAll('[data-toggle]').forEach(btn=>{
+    const id=btn.dataset.toggle; paint(id);
+    btn.addEventListener('click',e=>{e.preventDefault(); if(done[id]) delete done[id]; else done[id]=Date.now(); save(done); paint(id); update();});
+  });
+  const inp=document.getElementById('search');
+  function update(){
+    const q=inp.value.toLowerCase().trim();
+    const f=document.querySelector('[data-filter].on').dataset.filter;
+    let n=0;
+    document.querySelectorAll('details.j').forEach(d=>{
+      const ok=(!q||d.textContent.toLowerCase().includes(q))&&(f==='all'||(f==='pending'&&!d.dataset.done)||(f==='done'&&d.dataset.done));
+      d.style.display=ok?'':'none'; if(ok)n++;
+    });
+    document.getElementById('count').textContent=n+' joia(s) visível(is)';
+  }
+  inp.addEventListener('input',update);
+  document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('on')); b.classList.add('on'); update();
+  }));
+  update();
+})();
+</script>
+
+</div>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
+</body>
+</html>

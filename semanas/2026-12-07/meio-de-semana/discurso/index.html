@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discurso: sem medo de pregar</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%97%A3%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Discurso de 10 minutos de Ezequiel 3, com falas prontas e fontes.">
+<style>
+  :root{
+    --bg:#0f1622; --panel:#172131; --panel2:#1c2940; --line:#243044;
+    --text:#e7eef7; --muted:#a8b3c4; --accent:#7fb6ff; --accent2:#aeeea0;
+    --warn:#ffb86b; --danger:#ff7575; --gold:#ffd700;
+    --jewel:#b48ee8; --jewel-bg:#2a1f3d; --jewel-line:#7c5fbf;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1020px;margin:0 auto;padding:24px 20px 80px}
+  header.hero{padding:20px 22px;background:linear-gradient(180deg,#2a1f3d,#101a2a);border:1px solid var(--jewel-line);border-radius:14px;margin-bottom:18px}
+  header.hero h1{margin:0 0 6px;font-size:1.5rem;color:var(--text)}
+  header.hero h2{margin:8px 0 4px;font-size:1.05rem;color:var(--jewel);font-weight:600}
+  header.hero p{margin:4px 0;color:var(--muted);font-size:.95rem}
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  .meta-row .pill{background:var(--panel2);border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:.78rem;color:var(--muted)}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:18px;position:sticky;top:8px;z-index:5}
+  .toolbar input[type=search]{flex:1;min-width:220px;background:#0c1422;border:1px solid var(--line);color:var(--text);padding:10px 12px;border-radius:8px;outline:none}
+  .toolbar input[type=search]:focus{border-color:var(--jewel)}
+  .toolbar button{background:var(--panel2);color:var(--text);border:1px solid var(--line);padding:9px 12px;border-radius:8px;cursor:pointer;font-weight:600;font-size:.85rem}
+  .toolbar button:hover{border-color:var(--jewel)}
+  .pill{background:var(--panel2);border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:.8rem;color:var(--muted)}
+  .pill.on{background:var(--jewel);color:#1a0f3a;border-color:transparent;font-weight:600}
+  .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:18px}
+  .toc a{padding:10px 12px;background:var(--panel2);border-radius:8px;border:1px solid var(--line);text-decoration:none;color:#cfe7ff;font-size:.9rem}
+  .toc a:hover{border-color:var(--jewel)}
+  .toc a .num{color:var(--jewel);font-weight:700;margin-right:6px}
+  details.j{background:var(--panel);border:1px solid var(--jewel-line);border-radius:12px;margin-bottom:14px;overflow:hidden}
+  details.j[open]{box-shadow:0 0 0 1px var(--jewel-line) inset,0 0 24px rgba(180,142,232,0.15)}
+  details.j>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;gap:12px;align-items:center}
+  details.j>summary::-webkit-details-marker{display:none}
+  .j-num{min-width:48px;height:48px;background:linear-gradient(135deg,#7c5fbf,#b48ee8);border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.05rem;color:#1a0f3a;flex-shrink:0}
+  .j-title{flex:1;font-weight:600;font-size:1.02rem;color:var(--text)}
+  .j-status{font-size:.8rem;color:var(--muted)}
+  .j-status.answered{color:var(--accent2)}
+  .j-body{padding:6px 18px 18px}
+  .block{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:14px}
+  .block h4{margin:0 0 8px;font-size:1rem;color:var(--jewel);letter-spacing:.2px}
+  .block h5{margin:14px 0 6px;color:#cfe7ff;font-size:.95rem}
+  .block ol,.block ul{padding-left:22px;margin:6px 0}
+  .block p{margin:.55rem 0}
+  .block em{color:#ffd0a8}
+  .verse-chip{display:inline-block;background:#143256;border:1px solid #21477e;color:#bcd9ff;padding:2px 8px;border-radius:999px;font-size:.78rem;margin:0 4px;text-decoration:none;font-weight:600}
+  .verse-chip.base{background:var(--gold);color:#3a2c00;border-color:var(--gold);font-weight:700}
+  .verse-chip.base::before{content:"★ ";font-size:.85em}
+  .quote{border-left:3px solid var(--jewel);background:#0e1a2e;padding:10px 14px;border-radius:6px;margin:10px 0;color:#e6f1ff;font-size:.93rem}
+  .quote .src{display:block;color:var(--muted);font-size:.78rem;margin-top:6px;font-style:italic}
+  .learn{border-left:4px solid var(--gold);background:linear-gradient(180deg,#2a1f3d,#1a1f3d);padding:14px 16px;border-radius:8px;margin:12px 0}
+  .learn h4{margin:0 0 8px;color:var(--gold);font-size:1rem}
+  .learn ul{margin:0;padding-left:22px}
+  .learn li{margin:6px 0}
+  .connection{background:#1a2336;border:1px dashed #4a6080;color:#cfd8e8;padding:12px;border-radius:10px;margin:10px 0;font-size:.9rem}
+  .status-toggle{cursor:pointer;font-size:.85rem;color:var(--muted);user-select:none}
+  .status-toggle:hover{color:var(--jewel)}
+  .status-toggle:hover{color:var(--jewel)}
+  .section-divider{text-align:center;color:var(--jewel);font-size:1.1rem;font-weight:700;margin:30px 0 14px;letter-spacing:.5px}
+  .apply-card{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}
+  .apply-cell{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .apply-cell strong{display:block;color:var(--jewel);font-size:.85rem;margin-bottom:4px;letter-spacing:.5px;text-transform:uppercase}
+  .apply-cell p{margin:0;font-size:.9rem}
+  footer{color:var(--muted);font-size:.85rem;margin-top:24px;text-align:center}
+  @media print{
+    body{background:#fff;color:#000}
+    .toolbar{display:none}
+    .block,.learn,.apply-cell{border:1px solid #888;background:#fff;color:#000}
+    .quote{background:#f4f4f4;color:#000;border-color:#888}
+    details.j{break-inside:avoid}
+  }
+
+  .coment{border-color:#3d6b4a;background:#14261c}
+  .coment h4{color:var(--accent2)}
+  .fonte{color:var(--muted);font-size:.8rem;margin:8px 0 0}
+  .oficial{border:1px solid var(--gold);border-radius:12px;padding:16px 18px;background:var(--panel);margin-bottom:18px}
+  .oficial h3{margin:0 0 6px;color:var(--gold);font-size:1rem}
+  .oficial .q{font-weight:600;font-size:1.02rem;margin:4px 0 10px}
+  details.rastro{margin:10px 0 0;border:1px dashed var(--line);border-radius:10px;padding:6px 12px;background:var(--panel2)}
+  details.rastro summary{cursor:pointer;color:var(--muted);font-size:.85rem}
+  details.rastro ol{margin:8px 0 6px 18px;padding:0;font-size:.85rem}
+  details.rastro p{margin:6px 0;font-size:.88rem}
+  details.rastro .citar{color:var(--text)}
+  details.rastro .obs{color:var(--muted);font-style:italic}
+  details.rastro a{color:var(--accent)}
+  details.rastro hr{border:0;border-top:1px dashed var(--line);margin:8px 0}
+  .pessoal{color:var(--muted);font-size:.8rem;font-style:italic;margin:8px 0 0}
+  .src-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:12px 0}
+  .src-card h3{margin:0 0 4px;font-size:1rem;color:var(--accent)}
+  .src-card .tag{font-size:.78rem;color:var(--muted);margin:0 0 8px}
+  .src-card p{margin:.5rem 0}
+  .src-card mark{background:#3a3110;color:#ffe9a8;padding:0 2px;border-radius:3px}
+  .roteiro{display:grid;gap:10px}
+  .rot{display:grid;grid-template-columns:92px 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .rot .t{font-family:ui-monospace,Menlo,monospace;color:var(--gold);font-weight:700}
+  .rot .t span{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
+  .rot h4{margin:0 0 4px;color:var(--text)}
+  .rot p{margin:.35rem 0}
+  .rot.video{border-color:var(--gold)}
+  .fala{border-left:3px solid var(--accent2);padding:6px 12px;background:#12221a;border-radius:6px;font-style:italic}
+  .fala.leia{border-left-color:var(--gold);background:var(--panel2);font-style:normal}
+  .insight{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+  .ins{background:var(--panel2);border:1px solid var(--jewel-line);border-radius:10px;padding:12px 14px}
+  .ins b{color:var(--jewel)}
+  .fig{margin:12px 0}
+  .fig img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+  .fig figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
+  .vtl{list-style:none;margin:8px 0;padding:0}
+  .vtl li{margin:4px 0}
+  .vtl b{font-family:ui-monospace,Menlo,monospace;color:var(--gold);margin-right:6px}
+  h2.sec{margin:28px 0 10px;color:var(--jewel);font-size:1.15rem}
+  .back{display:inline-block;margin:0 0 12px;color:var(--muted);font-size:.85rem;text-decoration:none}
+  .back:hover{color:var(--accent)}
+  @media (max-width:600px){.wrap{padding:16px 16px 60px}.toolbar{position:static}.rot{grid-template-columns:1fr}}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1e40af">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estudos">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../../../../">&larr; Calendário das reuniões</a>
+
+<header class="hero">
+  <h1>🗣️ Por que não temos medo de pregar?</h1>
+  <h2>Tesouros da Palavra de Deus · discurso de 10 min · Ezequiel 3 e 4 · 7 a 13 de dezembro de 2026</h2>
+  <p>O esboço da apostila, um roteiro cronometrado com falas prontas, os insights e as fontes separadas com o trecho
+  que interessa marcado. Cada bloco tem o botão “de onde veio”.</p>
+  <div class="meta-row">
+    <span class="pill">⏱ 10 min de fala</span><span class="pill">📚 w22.11 · bt cap. 17 · w18.05</span>
+    <span class="pill">🔎 Guia de Pesquisa incluído</span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Seções">
+  <a href="#esboco"><span class="num">1</span>Esboço da apostila</a>
+  <a href="#roteiro"><span class="num">2</span>Roteiro de 10 minutos</a>
+  <a href="#insights"><span class="num">3</span>Insights para usar</a>
+  <a href="#fontes"><span class="num">4</span>Fontes separadas</a>
+</nav>
+
+<h2 class="sec" id="esboco">1. O esboço da apostila</h2>
+<div class="oficial">
+  <h3>Como está na apostila</h3>
+  <ul>
+    <li><b>Nossa força vem de Jeová.</b> (Eze. 3:8, 9; <i>w22.11</i> 5 §§ 10-11)</li>
+    <li><b>Nossa mensagem vem de Jeová.</b> (Eze. 3:10, 11; <i>bt</i> 134 § 7)</li>
+    <li><b>Nosso trabalho pode salvar vidas.</b> (Eze. 3:18, 19; 1 Tim. 4:16; <i>w18.05</i> 19 §§ 8-9)</li>
+  </ul>
+  <figure class="fig"><img src="img/pregar-calma.jpg" alt="Dois irmãos pregando de casa em casa são atendidos por um homem que está com raiva; eles calmamente se retiram e vão embora.">
+    <figcaption><b>Imagem da apostila:</b> Dois irmãos pregando de casa em casa são atendidos por um homem que está com
+    raiva; eles calmamente se retiram e vão embora.</figcaption></figure>
+  <div class="learn"><h4>💡 O fio do discurso, em uma frase</h4>
+  <p><b>Não temos medo de pregar porque tudo vem de Jeová: a força e a mensagem.</b> E, como o vigia, sabemos que
+  avisar as pessoas pode salvar a vida delas.</p></div>
+  <p class="pessoal">A frase do fio é preparação pessoal, montada a partir dos três pontos da apostila.</p>
+</div>
+
+<h2 class="sec" id="roteiro">2. Roteiro de 10 minutos, com falas prontas</h2>
+<p class="fonte">Tempo estimado: 1338 palavras faladas (com as leituras) a 140 palavras por minuto. Total:
+9:33. As falas sem fonte estão marcadas como preparação pessoal.</p>
+<div class="roteiro">
+  <div class="rot"><div class="t">0:00<span>34 s</span></div><div>
+    <h4>Abertura</h4>
+    <p class="fala">“Olhe a imagem da apostila. Dois irmãos batem numa porta. O homem que atende está com raiva. Eles não discutem. Vão embora com calma. Será que eles sentiram medo? Talvez. Mas não desistiram de pregar. Por que não temos medo de pregar? Ezequiel 3 dá três motivos. E a apostila resume cada um numa frase: a nossa força vem de Jeová, a nossa mensagem vem de Jeová e o nosso trabalho pode salvar vidas. Vamos ver um de cada vez.”</p>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>jw.org</li><li>Apostila Vida e Ministério, novembro-dezembro de 2026</li><li>7 a 13 de dezembro</li><li>parte 1, “Por que não temos medo de pregar?”, com a imagem</li></ol><p class="citar"><b>Para citar:</b> Apostila <i>Vida e Ministério</i> de novembro-dezembro de 2026</p><p><a href="https://www.jw.org/pt/biblioteca/jw-apostila-do-mes/novembro-dezembro-2026-mwb/Programa%C3%A7%C3%A3o-da-Reuni%C3%A3o-Vida-e-Minist%C3%A9rio-para-7-13-de-dezembro-de-2026/" target="_blank" rel="noopener">abrir no jw.org</a></p></details></div></div>
+  <div class="rot"><div class="t">0:34<span>2 min 21 s</span></div><div>
+    <h4>1. Nossa força vem de Jeová (Eze. 3:8, 9)</h4>
+    <p class="fala">“Ezequiel ia pregar para gente de cabeça dura e de coração obstinado. Vamos ler Ezequiel 3:8, 9.”</p><p class="fala leia">📖 <b>Leia Ezequiel 3:8, 9.</b></p><div class="quote"><span class="verse-chip">Ezequiel 3:8, 9</span> <sup>8</sup> Pois bem, eu fiz o seu rosto tão duro como o rosto deles e a sua testa tão dura como a testa deles. <sup>9</sup> Fiz a sua testa igual a um diamante, mais dura do que uma pedra. Não tenha medo deles nem fique apavorado por causa da expressão no rosto deles, pois são uma casa rebelde.”<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div><p class="fala">“A Sentinela de novembro de 2022 diz que era como se Jeová estivesse dizendo: Não deixe que a teimosia desse povo desanime você. Eu vou fortalecê-lo.”</p><p class="fala">“E a testa igual a um diamante? O Estudo Perspicaz explica que Jeová deu a Ezequiel a resolução, a determinação e a coragem de que ele precisava para levar a mensagem.”</p><p class="fala">“O parágrafo 11 da revista tira daí uma garantia para nós. Se Jeová fez a testa de Ezequiel dura como pedra, o espírito santo também pode nos fortalecer para vencer qualquer problema que enfrentarmos na pregação.”</p><p class="fala">“E hoje? A mesma revista diz que nós só conseguimos pregar por causa da ajuda do espírito santo. Satanás está em guerra contra nós e quer que a gente pare de pregar. Do ponto de vista humano, parecemos indefesos. Mas, quando participamos na pregação, mostramos que não temos medo das ameaças dele. E isso é uma derrota para ele.”</p><p class="fala">“A que conclusão chegamos? Se conseguimos pregar mesmo com oposição, fica claro que temos a aprovação de Jeová e o espírito santo dele.”</p><p class="fala">“Como continuar recebendo essa força? O parágrafo 11 responde: orar sempre, com a certeza de que Jeová vai ouvir. Jesus disse em Lucas 11:13 que o Pai dará espírito santo aos que lhe pedirem.”</p><p class="fala">“Pense na irmã de 80 anos que dá testemunho por telefone. Antes de ligar, ela ora e pede o espírito santo. Do outro lado, alguém responde com grosseria. Ela agradece com educação e liga para o próximo número. Essa força não vem dela. Vem de Jeová.” <span class="pessoal">(preparação pessoal)</span></p>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:8</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 4, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 4, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:9</li><li>“Testa” (it-2 par. 7)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 2, verbete “Testa”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200001547#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, ponto 1</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>páginas 5-6, parágrafo 11</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, páginas 5 e 6, parágrafo 11</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=20" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, ponto 1</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 5, parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 5, parágrafo 10</p><p class="obs">É a referência que a apostila dá para o ponto 1 (w22.11 5 §§ 10-11).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details></div></div>
+  <div class="rot"><div class="t">2:55<span>2 min 43 s</span></div><div>
+    <h4>2. Nossa mensagem vem de Jeová (Eze. 3:10, 11)</h4>
+    <p class="fala">“O segundo motivo está nos versículos seguintes. Vamos ler Ezequiel 3:10, 11.” <span class="pessoal">(preparação pessoal)</span></p><p class="fala leia">📖 <b>Leia Ezequiel 3:10, 11.</b></p><div class="quote"><span class="verse-chip">Ezequiel 3:10, 11</span> <sup>10</sup> Ele prosseguiu dizendo-me: “Filho do homem, aceite no coração e escute todas as palavras que lhe digo. <sup>11</sup> Entre no meio dos exilados do seu povo e fale com eles. Diga-lhes: ‘Assim diz o Soberano Senhor Jeová’, quer eles escutem, quer se recusem a escutar.”<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div><p class="fala">“A Sentinela de novembro de 2022 diz que Jeová estava pedindo para Ezequiel guardar na mente o que estava escrito no rolo e meditar nisso. Era isso que ia fortalecer a fé dele. Com a mensagem de Deus no coração e na boca, Ezequiel estava pronto.”</p><p class="fala">“E a revista aplica isso a nós no parágrafo 15: para continuar pregando, precisamos fortalecer a nossa fé pela Palavra de Deus e aceitar no coração tudo o que Jeová diz.”</p><p class="fala">“Como fazer isso? O parágrafo 16 dá três passos simples. Primeiro, oramos para preparar o coração. Depois, lemos uma passagem da Bíblia. Daí, fazemos uma pausa para meditar no que acabamos de ler. O resultado é uma fé mais forte.”</p><p class="fala">“E repare no que ele tinha que dizer: Assim diz o Soberano Senhor Jeová. O livro Testemunho Cabal diz a mesma coisa sobre nós: a mensagem que levamos não é nossa. Por isso abrimos a Bíblia e mostramos ao morador o que ela diz. Assim as pessoas veem que não pregamos as nossas ideias, mas os ensinos de Deus.”</p><p class="fala">“Foi assim que Paulo fez, e antes dele o próprio Jesus. O livro diz que Jesus usava as Escrituras como base do seu ensino. Quando explicou as Escrituras a dois discípulos na estrada, eles disseram: Não sentíamos arder o coração dentro de nós?”</p><p class="fala">“Hoje acontece algo parecido quando um estudante lê um versículo em voz alta e diz: Eu nunca tinha entendido isso.” <span class="pessoal">(preparação pessoal)</span></p><p class="fala">“O livro acrescenta: a mensagem se baseia firmemente na Palavra de Deus. É totalmente confiável. E Hebreus 4:12 diz que a palavra de Deus é viva e exerce poder. Saber isso nos dá coragem.”</p><p class="fala">“Pense no irmão idoso que não estudou muito e tem medo de não saber responder. Ele não precisa ser um grande orador. Ele pode abrir a Bíblia, pedir para a pessoa ler um versículo e dizer: Veja o que Deus diz aqui. A força está na mensagem, não em quem fala.” <span class="pessoal">(preparação pessoal)</span></p>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:10</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 6, parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 6, parágrafo 14</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li><i>A Sentinela</i> de novembro de 2022, o mesmo artigo</li><li>página 6, parágrafo 15</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 6, parágrafo 15</p><p class="obs">Não vem do Guia: é o parágrafo logo depois do 14, no mesmo artigo.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=26" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li><i>A Sentinela</i> de novembro de 2022, o mesmo artigo</li><li>página 6, parágrafo 16</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 6, parágrafo 16</p><p class="obs">Não vem do Guia: é a continuação do parágrafo 15, no mesmo artigo.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=27" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, ponto 2</li><li>Livro <i>Dê Testemunho Cabal a Respeito do Reino de Deus</i></li><li>capítulo 17, “Paulo ‘raciocinou com eles usando as Escrituras’”</li><li>página 134, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Testemunho Cabal</i>, capítulo 17, página 134, parágrafo 7</p><p class="obs">É a referência que a apostila dá para o ponto 2 (bt 134 § 7).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102009061#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Livro <i>Testemunho Cabal</i>, capítulo 17 (o mesmo da apostila)</li><li>página 134, parágrafo 6</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Testemunho Cabal</i>, capítulo 17, página 134, parágrafo 6</p><p class="obs">A apostila cita o parágrafo 7; este é o parágrafo anterior.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102009061#h=11" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details></div></div>
+  <div class="rot"><div class="t">5:38<span>3 min 24 s</span></div><div>
+    <h4>3. Nosso trabalho pode salvar vidas (Eze. 3:18, 19; 1 Tim. 4:16)</h4>
+    <p class="fala">“O terceiro motivo é o mais sério. Jeová designou Ezequiel como vigia. Vamos ler Ezequiel 3:18, 19.” <span class="pessoal">(preparação pessoal)</span></p><p class="fala leia">📖 <b>Leia Ezequiel 3:18, 19.</b></p><div class="quote"><span class="verse-chip">Ezequiel 3:18, 19</span> <sup>18</sup> Se eu disser àquele que é mau: ‘Você certamente morrerá’, mas você não o avisar, se não falar com aquele que é mau a fim de avisá-lo para que ele abandone seu mau proceder e continue vivo, ele morrerá por causa do erro dele, por ser alguém mau, mas o sangue dele exigirei de você. <sup>19</sup> No entanto, se você avisar aquele que é mau, e ele não recuar da sua maldade e do seu mau proceder, ele morrerá por causa do erro dele, mas você certamente salvará a sua própria vida.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div><p class="fala">“O trabalho do vigia era avisar. Se o povo não escutasse, a culpa era do povo. Mas, se Ezequiel ficasse calado, Jeová ia cobrar dele. E os versículos 20 e 21 mostram que o aviso não era só para os maus. Até quem era justo precisava ser avisado para não pecar.” <span class="pessoal">(preparação pessoal)</span></p><p class="fala">“A Sentinela de maio de 2018 lembra de Noé. Ele foi pregador da justiça e avisou as pessoas sobre o Dilúvio. A maioria nem ligou. Mas ele foi fiel e não desistiu de dar o aviso que Jeová mandou.”</p><p class="fala">“E hoje? A revista diz que pregamos para dar a todos uma chance de saber o que Deus vai fazer. Assim como Jeová, queremos muito que as pessoas aceitem a mensagem e continuem vivas. Ezequiel 18:23 mostra que Jeová não tem prazer na morte de ninguém.”</p><p class="fala">“E tem mais um motivo: o amor. A revista diz que o amor nos faz lembrar que as pessoas podem mudar de atitude quando algo acontece na vida delas. O carcereiro de Filipos queria se matar. Naquela mesma noite, perguntou a Paulo: O que tenho de fazer para ser salvo?”</p><p class="fala">“O apóstolo Paulo disse algo parecido a Timóteo. Vamos ler 1 Timóteo 4:16.” <span class="pessoal">(preparação pessoal)</span></p><p class="fala leia">📖 <b>Leia 1 Timóteo 4:16.</b></p><div class="quote"><span class="verse-chip">1 Timóteo 4:16</span> Preste constante atenção a si mesmo e ao seu ensino. Persevere nessas coisas, pois fazendo isso você salvará tanto a si mesmo como aos que o escutam.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div><p class="fala">“A Sentinela de outubro de 2021 comenta: muitas vidas estão em jogo. Prestamos atenção a nós mesmos quando agimos de um jeito que honra a Jeová. E prestamos atenção ao nosso ensino quando nos preparamos bem e pedimos a bênção de Jeová antes de pregar.”</p><p class="fala">“O livro Seja Feliz para Sempre diz com palavras simples: nem todas as pessoas nos escutam. Mas nós continuamos a pregar porque queremos obedecer a Jeová e alegrar o coração dele.”</p><p class="fala">“Pense no vizinho que você cumprimenta todo dia na padaria, ou na moça que mede a sua pressão no posto de saúde. Uma palavra sua pode ser o aviso que salva a vida dela. Para quem já não sai muito, uma carta ou um telefonema também é um aviso. E, para quem mora num prédio, o porteiro e os vizinhos do andar também são território.” <span class="pessoal">(preparação pessoal)</span></p>
+    <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, ponto 3</li><li><i>A Sentinela</i> de maio de 2018</li><li>“Por que ‘persistir em dar muito fruto’?”</li><li>página 19, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de maio de 2018, página 19, parágrafo 8</p><p class="obs">É a referência que a apostila dá para o ponto 3 (w18.05 19 §§ 8-9).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018404#h=18" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, ponto 3</li><li><i>A Sentinela</i> de maio de 2018</li><li>“Por que ‘persistir em dar muito fruto’?”</li><li>página 19, parágrafo 9</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de maio de 2018, página 19, parágrafo 9</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018404#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li><i>A Sentinela</i> de maio de 2018, o mesmo artigo da apostila</li><li>página 19, parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de maio de 2018, página 19, parágrafo 10</p><p class="obs">A apostila cita os parágrafos 8 e 9; este é o seguinte.</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018404#h=21" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Timóteo 4:16</li><li>“Não desista!” (w21.10 pág. 24 par. 2)</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de outubro de 2021, página 24, parágrafo 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2021605#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Timóteo 4:16</li><li>“Como as boas novas são pregadas?” (lff lição 21 pontos 3-4)</li><li>ponto 3</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Seja Feliz para Sempre!</i>, lição 21, ponto 3</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021221#h=9" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details></div></div>
+  <div class="rot"><div class="t">9:01<span>32 s</span></div><div>
+    <h4>Conclusão</h4>
+    <p class="fala">“Então, por que não temos medo de pregar? Porque a nossa força vem de Jeová. A nossa mensagem vem de Jeová. E o nosso trabalho pode salvar vidas. Como Ezequiel, vamos continuar falando, quer as pessoas escutem, quer não. Na próxima vez que alguém fechar a porta com raiva, como na imagem da apostila, a gente pode sair com calma e com a cabeça erguida. Fizemos a nossa parte. E quem nos enviou foi Jeová.” <span class="pessoal">(preparação pessoal)</span></p>
+    </div></div>
+  <div class="rot"><div class="t">9:33<span>fim</span></div><div><h4>Fim da parte</h4></div></div>
+</div>
+
+<div class="block"><h4>✂️ Se o tempo apertar</h4>
+  <p>Corte a fala do diamante (Estudo Perspicaz), a de Hebreus 4:12 e uma das três cenas. <b>Não pode faltar:</b> as
+  três leituras de Ezequiel com o motivo de cada uma; o espírito santo que nos dá força, pedido em oração (§§ 10-11);
+  a mensagem que não é nossa, por isso usamos a Bíblia (<i>bt</i> § 7); o aviso que salva vidas, com Noé e 1 Timóteo
+  4:16.</p>
+</div>
+<div class="block"><h4>📖 Os textos citados de passagem, para ter à mão</h4>
+  <div class="quote"><span class="verse-chip">Lucas 11:13</span> Portanto, se vocês, embora maus, sabem dar boas coisas aos seus filhos, quanto mais o Pai, no céu, dará espírito santo aos que lhe pedirem!”<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Hebreus 4:12</span> Porque a palavra de Deus é viva e exerce poder, e é mais afiada do que qualquer espada de dois gumes, e penetra a ponto de fazer divisão entre a alma e o espírito, e entre as juntas e a medula, e é capaz de discernir os pensamentos e as intenções do coração.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Ezequiel 18:23</span> “‘Por acaso eu tenho algum prazer na morte de uma pessoa má?’ diz o Soberano Senhor Jeová. ‘Não prefiro que ele abandone os seus caminhos e continue vivo?’<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, ponto 1</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>páginas 5-6, parágrafo 11</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, páginas 5 e 6, parágrafo 11</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=20" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, ponto 2</li><li>Livro <i>Dê Testemunho Cabal a Respeito do Reino de Deus</i></li><li>capítulo 17, “Paulo ‘raciocinou com eles usando as Escrituras’”</li><li>página 134, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Testemunho Cabal</i>, capítulo 17, página 134, parágrafo 7</p><p class="obs">É a referência que a apostila dá para o ponto 2 (bt 134 § 7).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102009061#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, ponto 3</li><li><i>A Sentinela</i> de maio de 2018</li><li>“Por que ‘persistir em dar muito fruto’?”</li><li>página 19, parágrafo 9</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de maio de 2018, página 19, parágrafo 9</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018404#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+</div>
+
+<h2 class="sec" id="insights">3. Insights para usar no discurso</h2>
+<div class="insight">
+  <div class="ins"><b>“Eu vou fortalecê-lo.”</b> Era como se Jeová dissesse: “Não deixe que a teimosia desse povo
+  desanime você.” <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:8</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 4, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 4, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Testa de diamante.</b> Jeová deu ao profeta “a resolução, a determinação e a intrepidez
+  necessárias” para apresentar a mensagem. <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:9</li><li>“Testa” (it-2 par. 7)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 2, verbete “Testa”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200001547#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Pregar derrota Satanás.</b> “Quando participamos na pregação, mostramos que não temos medo das
+  ameaças de Satanás, e isso é uma derrota para ele.” <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, ponto 1</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 5, parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 5, parágrafo 10</p><p class="obs">É a referência que a apostila dá para o ponto 1 (w22.11 5 §§ 10-11).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Prova de aprovação.</b> Se conseguimos pregar apesar de oposição, “fica claro que temos a
+  aprovação de Jeová e que ele nos dá seu espírito santo”. <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, ponto 1</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 5, parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 5, parágrafo 10</p><p class="obs">É a referência que a apostila dá para o ponto 1 (w22.11 5 §§ 10-11).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>A força vem pela oração.</b> “Precisamos orar constantemente, tendo a certeza de que Jeová vai
+  nos ouvir.” <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, ponto 1</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>páginas 5-6, parágrafo 11</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, páginas 5 e 6, parágrafo 11</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=20" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Aceitar no coração.</b> Ezequiel devia guardar na mente o que estava no rolo e meditar nisso:
+  era isso que ia fortalecer a fé dele. <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:10</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 6, parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 6, parágrafo 14</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Não é nossa.</b> “Afinal, a mensagem que levamos não é nossa.” Ela “é totalmente confiável”.
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, ponto 2</li><li>Livro <i>Dê Testemunho Cabal a Respeito do Reino de Deus</i></li><li>capítulo 17, “Paulo ‘raciocinou com eles usando as Escrituras’”</li><li>página 134, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Testemunho Cabal</i>, capítulo 17, página 134, parágrafo 7</p><p class="obs">É a referência que a apostila dá para o ponto 2 (bt 134 § 7).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102009061#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Noé não desistiu.</b> “A maioria das pessoas nem ligou para Noé, mas ele foi fiel e não desistiu
+  de dar o aviso.” <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, ponto 3</li><li><i>A Sentinela</i> de maio de 2018</li><li>“Por que ‘persistir em dar muito fruto’?”</li><li>página 19, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de maio de 2018, página 19, parágrafo 8</p><p class="obs">É a referência que a apostila dá para o ponto 3 (w18.05 19 §§ 8-9).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018404#h=18" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+  <div class="ins"><b>Vidas em jogo.</b> Prestamos atenção ao nosso ensino “por nos preparar bem para o ministério e
+  por pedir que Jeová nos abençoe antes de pregarmos”. <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Timóteo 4:16</li><li>“Não desista!” (w21.10 pág. 24 par. 2)</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de outubro de 2021, página 24, parágrafo 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2021605#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></div>
+</div>
+
+<h2 class="sec" id="fontes">4. As fontes, separadas</h2>
+<p class="pessoal">Nos parágrafos abaixo, o texto é o da publicação. Só os travessões foram tirados: o que vem antes
+da referência bíblica final (a referência ficou entre parênteses). No versículo 18, os travessões da Bíblia viraram
+vírgulas.</p>
+
+<div class="src-card">
+  <h3><i>A Sentinela</i> de novembro de 2022, p. 5 §§ 10-11</h3>
+  <p class="tag">Citado na apostila, ponto 1 ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <p><b>§ 10</b> De que ajuda precisamos para realizar o trabalho de pregação? Para responder, pense de novo no que aconteceu com Ezequiel. Antes de começar a pregar, Ezequiel recebeu forças por meio do espírito santo. Hoje, assim como no caso de Ezequiel, <mark>nós só conseguimos pregar por causa da ajuda do espírito santo</mark>. Precisamos dessa ajuda porque Satanás está em guerra contra nós e quer nos fazer parar de pregar. (Apo. 12:17) Do ponto de vista humano, podemos parecer completamente indefesos. Mas por meio da pregação estamos vencendo esse inimigo. (Apo. 12:9-11) <mark>Quando participamos na pregação, mostramos que não temos medo das ameaças de Satanás, e isso é uma derrota para ele</mark>. Então, a que conclusão chegamos ao saber que conseguimos pregar, apesar de oposição? Fica claro que temos a aprovação de Jeová e que ele nos dá seu espírito santo. Mat. 5:10-12; (1 Ped. 4:14.)</p>
+  <p><b>§ 11</b> Jeová tornou o rosto e a testa de Ezequiel duros como uma pedra, por assim dizer. Isso nos dá a garantia de que <mark>o espírito santo pode nos fortalecer para vencermos qualquer problema que enfrentarmos na pregação</mark>. (2 Cor. 4:7-9) Mas o que podemos fazer para continuar recebendo espírito santo? <mark>Precisamos orar constantemente</mark>, tendo a certeza de que Jeová vai nos ouvir e nos dar espírito santo. Jesus ensinou: “Persistam em pedir, . . . persistam em buscar, . . . persistam em bater.” Como resultado, Jeová “dará espírito santo aos que lhe pedirem”. Luc. 11:9, 13; Atos 1:14; 2:4.</p>
+  <div class="quote"><span class="verse-chip">Lucas 11:13</span> Portanto, se vocês, embora maus, sabem dar boas coisas aos seus filhos, quanto mais o Pai, no céu, dará espírito santo aos que lhe pedirem!”<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, ponto 1</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 5, parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 5, parágrafo 10</p><p class="obs">É a referência que a apostila dá para o ponto 1 (w22.11 5 §§ 10-11).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, ponto 1</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>páginas 5-6, parágrafo 11</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, páginas 5 e 6, parágrafo 11</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=20" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+</div>
+
+<div class="src-card">
+  <h3><i>A Sentinela</i> de novembro de 2022, p. 4 § 8 e p. 6 § 14</h3>
+  <p class="tag">Guia de Pesquisa de Ezequiel 3:8 e 3:10 ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <p><b>§ 8</b> Jeová disse para Ezequiel: “Filho do homem, fique de pé para que eu fale com você.” Essa ordem, junto com o espírito santo de Deus, deu a força que Ezequiel precisava para ficar de pé. Ezequiel escreveu: “Espírito entrou em mim e me fez ficar de pé.” (Eze. 2:1, 2) A partir desse momento e durante todo o seu ministério, Ezequiel foi guiado pela “mão” de Deus, ou seja, pelo espírito santo. (Eze. 3:22; 8:1; 33:22; 37:1; 40:1) O espírito de Deus fortaleceu Ezequiel para sua designação: pregar aos “de cabeça dura e de coração obstinado”. (Eze. 3:7) Jeová disse a Ezequiel: “Eu fiz o seu rosto tão duro como o rosto deles e a sua testa tão dura como a testa deles. Fiz a sua testa igual a um diamante, mais dura do que uma pedra. Não tenha medo deles nem fique apavorado por causa da expressão no rosto deles.” (Eze. 3:8, 9) Era como se Jeová estivesse dizendo para Ezequiel: “<mark>Não deixe que a teimosia desse povo desanime você. Eu vou fortalecê-lo.</mark>”</p>
+  <p><b>§ 14</b> Depois, Jeová disse a Ezequiel: “Aceite no coração e escute todas as palavras que lhe digo.” (Eze. 3:10) Jeová estava dizendo para Ezequiel <mark>guardar na mente o que estava escrito no rolo e meditar nisso</mark>. Era isso que iria fortalecer a fé de Ezequiel. Ele também teria que declarar ao povo a poderosa mensagem que estava no rolo. (Eze. 3:11) Com a mensagem de Deus em seu coração e em sua boca, Ezequiel estava pronto para aceitar e cumprir sua designação. Veja também (Salmo 19:14.)</p>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:8</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 4, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 4, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:10</li><li><i>A Sentinela</i> de novembro de 2022</li><li>“Como Jeová nos ajuda a cumprir nosso ministério?”</li><li>página 6, parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de novembro de 2022, página 6, parágrafo 14</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022640#h=24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+</div>
+
+<div class="src-card">
+  <h3>Estudo Perspicaz, verbete “Testa”</h3>
+  <p class="tag">Guia de Pesquisa de Ezequiel 3:9 ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200001547#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <p>Outros Usos Desse Termo. Outro uso figurado da palavra “testa” encontra-se em Isaías 48:4, onde Jeová declarou que a testa de Israel era de cobre, evidentemente por serem tão grandes sua teimosia e rebeldia. Em Jeremias 3:3, a descarada e vergonhosa apostasia da infiel Jerusalém é metaforicamente descrita como “testa de uma esposa que comete prostituição”. Além disso, em Ezequiel 3:7-9, Deus disse a Ezequiel, que profetizava aos israelitas de cabeça dura (literalmente: “de testa forte”) e de coração duro, que Ele tornara a testa do profeta “igual ao diamante”, no sentido de que <mark>lhe dera a resolução, a determinação e a intrepidez necessárias para apresentar-lhes a mensagem de Deus</mark>.</p>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Ezequiel 3:9</li><li>“Testa” (it-2 par. 7)</li></ol><p class="citar"><b>Para citar:</b> <i>Estudo Perspicaz das Escrituras</i>, volume 2, verbete “Testa”</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200001547#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+</div>
+
+<div class="src-card">
+  <h3><i>Testemunho Cabal</i>, cap. 17, p. 134 § 7</h3>
+  <p class="tag">Citado na apostila, ponto 2 ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102009061#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <p><b>§ 7</b> A mensagem da Palavra de Deus tem poder. (Heb. 4:12) Por isso, os cristãos hoje baseiam seus ensinos nessa Palavra, assim como Paulo, os outros apóstolos e o próprio Jesus fizeram. Nós também raciocinamos com as pessoas, explicamos o significado das Escrituras e provamos aquilo que ensinamos abrindo a Bíblia e mostrando aos moradores o que ela diz. <mark>Afinal, a mensagem que levamos não é nossa</mark>. Por usarmos sempre a Bíblia, ajudamos as pessoas a ver que proclamamos não as nossas próprias ideias, mas os ensinos de Deus. Nós também somos ajudados a sempre nos lembrar de que a mensagem que pregamos se baseia firmemente na Palavra de Deus. <mark>É totalmente confiável</mark>. Saber isso não lhe dá confiança para pregar com coragem, assim como Paulo?</p>
+  <div class="quote"><span class="verse-chip">Hebreus 4:12</span> Porque a palavra de Deus é viva e exerce poder, e é mais afiada do que qualquer espada de dois gumes, e penetra a ponto de fazer divisão entre a alma e o espírito, e entre as juntas e a medula, e é capaz de discernir os pensamentos e as intenções do coração.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, ponto 2</li><li>Livro <i>Dê Testemunho Cabal a Respeito do Reino de Deus</i></li><li>capítulo 17, “Paulo ‘raciocinou com eles usando as Escrituras’”</li><li>página 134, parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> Livro <i>Testemunho Cabal</i>, capítulo 17, página 134, parágrafo 7</p><p class="obs">É a referência que a apostila dá para o ponto 2 (bt 134 § 7).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102009061#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+</div>
+
+<div class="src-card">
+  <h3><i>A Sentinela</i> de maio de 2018, p. 19 §§ 8-9</h3>
+  <p class="tag">Citado na apostila, ponto 3 ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018404#h=18" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <p><b>§ 8</b> Outro motivo para continuarmos pregando é avisar as pessoas sobre o dia de Jeová. A Bíblia diz que Noé foi “pregador da justiça”. (Leia 2 Pedro 2:5.) A mensagem que ele pregou incluía avisar as pessoas sobre o Dilúvio. Como sabemos isso? Veja o que Jesus falou: “Porque naqueles dias antes do dilúvio as pessoas comiam e bebiam, os homens se casavam e as mulheres eram dadas em casamento, até o dia em que Noé entrou na arca, e não fizeram caso, até que veio o dilúvio e varreu a todos eles; assim será na presença do Filho do Homem.” (Mat. 24:38, 39) A maioria das pessoas nem ligou para Noé, mas <mark>ele foi fiel e não desistiu de dar o aviso que Jeová mandou</mark>.</p>
+  <p><b>§ 9</b> Hoje, nós pregamos para dar a todos uma chance de saber o que Deus vai fazer para a humanidade. Assim como Jeová, <mark>queremos muito que as pessoas aceitem nossa mensagem e ‘continuem vivas’</mark>. (Eze. 18:23) Quando pregamos de casa em casa ou em lugares públicos, avisamos o maior número possível de pessoas que o Reino de Deus vai vir e vai acabar com este mundo mau. Eze. 3:18, 19; Dan. 2:44; (Apo. 14:6, 7.)</p>
+  <div class="quote"><span class="verse-chip">Ezequiel 18:23</span> “‘Por acaso eu tenho algum prazer na morte de uma pessoa má?’ diz o Soberano Senhor Jeová. ‘Não prefiro que ele abandone os seus caminhos e continue vivo?’<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>Apostila da semana, ponto 3</li><li><i>A Sentinela</i> de maio de 2018</li><li>“Por que ‘persistir em dar muito fruto’?”</li><li>página 19, parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de maio de 2018, página 19, parágrafo 8</p><p class="obs">É a referência que a apostila dá para o ponto 3 (w18.05 19 §§ 8-9).</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018404#h=18" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>Apostila da semana, ponto 3</li><li><i>A Sentinela</i> de maio de 2018</li><li>“Por que ‘persistir em dar muito fruto’?”</li><li>página 19, parágrafo 9</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de maio de 2018, página 19, parágrafo 9</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018404#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><hr><ol><li>JW Library</li><li>Bíblia (edição de estudo)</li></ol><p class="citar"><b>Para citar:</b> o próprio texto bíblico (Tradução do Novo Mundo).</p></details>
+</div>
+
+<div class="src-card">
+  <h3><i>A Sentinela</i> de outubro de 2021, p. 24 § 2</h3>
+  <p class="tag">Guia de Pesquisa de 1 Timóteo 4:16 ·
+  <a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2021605#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p>
+  <p>Nós levamos nosso ministério muito a sério. O apóstolo Paulo alertou Timóteo: “Preste constante atenção a si mesmo e ao seu ensino.” E Paulo acrescentou: “Fazendo isso você salvará tanto a si mesmo como aos que o escutam.” (1 Tim. 4:16) <mark>Muitas vidas estão em jogo</mark>. Como queremos ser governados pelo Reino de Deus, nós prestamos constante atenção a nós mesmos. Fazemos isso por agir de uma forma que dê honra a Jeová e que esteja em harmonia com as boas novas que pregamos. (Fil. 1:27) Mostramos que ‘prestamos atenção ao nosso ensino’ por nos preparar bem para o ministério e por pedir que Jeová nos abençoe antes de pregarmos a outros.</p>
+  <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Timóteo 4:16</li><li>“Não desista!” (w21.10 pág. 24 par. 2)</li></ol><p class="citar"><b>Para citar:</b> <i>A Sentinela</i> de outubro de 2021, página 24, parágrafo 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2021605#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details>
+</div>
+
+<div class="src-card">
+  <h3>Os textos bíblicos do esboço, completos</h3>
+  <p class="tag">Texto exato da Tradução do Novo Mundo (edição de estudo) do seu JW Library</p>
+  <div class="quote"><span class="verse-chip base">Ezequiel 3:8, 9</span> <sup>8</sup> Pois bem, eu fiz o seu rosto tão duro como o rosto deles e a sua testa tão dura como a testa deles. <sup>9</sup> Fiz a sua testa igual a um diamante, mais dura do que uma pedra. Não tenha medo deles nem fique apavorado por causa da expressão no rosto deles, pois são uma casa rebelde.”<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Ezequiel 3:10, 11</span> <sup>10</sup> Ele prosseguiu dizendo-me: “Filho do homem, aceite no coração e escute todas as palavras que lhe digo. <sup>11</sup> Entre no meio dos exilados do seu povo e fale com eles. Diga-lhes: ‘Assim diz o Soberano Senhor Jeová’, quer eles escutem, quer se recusem a escutar.”<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">Ezequiel 3:18, 19</span> <sup>18</sup> Se eu disser àquele que é mau: ‘Você certamente morrerá’, mas você não o avisar, se não falar com aquele que é mau a fim de avisá-lo para que ele abandone seu mau proceder e continue vivo, ele morrerá por causa do erro dele, por ser alguém mau, mas o sangue dele exigirei de você. <sup>19</sup> No entanto, se você avisar aquele que é mau, e ele não recuar da sua maldade e do seu mau proceder, ele morrerá por causa do erro dele, mas você certamente salvará a sua própria vida.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+  <div class="quote"><span class="verse-chip">1 Timóteo 4:16</span> Preste constante atenção a si mesmo e ao seu ensino. Persevere nessas coisas, pois fazendo isso você salvará tanto a si mesmo como aos que o escutam.<span class="src">Tradução do Novo Mundo (edição de estudo), do seu JW Library</span></div>
+</div>
+
+<footer><p>Fontes: <a href="https://www.jw.org/pt/biblioteca/jw-apostila-do-mes/novembro-dezembro-2026-mwb/Programa%C3%A7%C3%A3o-da-Reuni%C3%A3o-Vida-e-Minist%C3%A9rio-para-7-13-de-dezembro-de-2026/">apostila Vida e Ministério de novembro-dezembro de 2026</a>; <i>A
+Sentinela</i> de novembro de 2022, de maio de 2018 e de outubro de 2021; livro <i>Dê Testemunho Cabal a Respeito do
+Reino de Deus</i>, cap. 17; Estudo Perspicaz, verbete “Testa”; Tradução do Novo Mundo e Guia de Pesquisa do JW
+Library. O roteiro, as cenas e as frases de ligação são notas de preparação pessoal.</p></footer>
+
+</div>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
+</body>
+</html>
