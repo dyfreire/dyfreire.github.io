@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostre que você é grato</title>
+<meta name="description" content="Preparação do estudo de A Sentinela de outubro de 2026, semana de 7 a 13 de dezembro, com comentário base de cerca de 40 segundos em cada pergunta, ilustrações, complementos do Guia de Pesquisa e o caminho de cada fonte.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%99%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
+<style>
+  /* Pontes "Ontem e hoje" */
+  details.ponte{margin-top:.6rem;border:1px solid var(--c-hoje);border-left:4px solid var(--c-hoje);border-radius:2px;background:var(--card)}
+  details.ponte>summary{cursor:pointer;list-style:none;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--c-hoje);padding:.5rem .7rem}
+  details.ponte>summary::-webkit-details-marker{display:none}
+  details.ponte>summary::before{content:"+";display:inline-block;width:1rem}
+  details.ponte[open]>summary::before{content:"\2212"}
+  .pitem{padding:.2rem .9rem .8rem;border-top:1px dashed var(--rule)}
+  .pitem:first-of-type{border-top:0}
+  .pitem p{font-family:var(--f-read);font-size:.98rem;line-height:1.5;margin:.35rem 0}
+  .ptit{font-family:var(--f-ui)!important;font-weight:700;color:var(--ink);margin-top:.6rem!important}
+  .ptag{display:inline-block;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;padding:.08rem .45rem;border-radius:999px;margin-right:.25rem;vertical-align:.1em}
+  .ptag.ontem{background:var(--card-alt);color:var(--c-pesquisa);border:1px solid var(--c-pesquisa)}
+  .ptag.hoje{background:var(--card-alt);color:var(--c-hoje);border:1px solid var(--c-hoje)}
+  .pigual{color:var(--ink-soft)}
+  .pvs{font-family:var(--f-ui);font-size:.85rem}
+  .pontes{margin-top:3rem;scroll-margin-top:5rem}
+  .prow{display:grid;grid-template-columns:3.6rem 1fr;gap:0 .9rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
+  .prow p{margin:.2rem 0;font-size:.95rem}
+  .pnum2{font-family:var(--f-mono);font-size:.85rem;color:var(--c-hoje);text-decoration:none;padding-top:.6rem}
+  /* Rastro da fonte: "de onde veio" em cada adicional e em cada anotação de pesquisa */
+  details.rastro{margin:.45rem 0 .1rem;border:1px dashed var(--rule-strong);border-radius:10px;padding:.3rem .75rem;font-family:var(--f-ui);font-size:.82rem;background:var(--card)}
+  details.rastro summary{cursor:pointer;color:var(--c-pesquisa);font-weight:500}
+  details.rastro ol{margin:.45rem 0 .25rem 1.15rem;padding:0;color:var(--ink-soft)}
+  details.rastro ol li{margin:.1rem 0;list-style:decimal}
+  details.rastro ol li::marker{color:var(--ink-faint)}
+  details.rastro p{margin:.25rem 0}
+  details.rastro .citar{color:var(--ink)}
+  details.rastro a{color:var(--c-scr)}
+  .pessoal{display:inline-block;margin:.4rem 0 .1rem;padding:.12rem .55rem;border-radius:999px;font-family:var(--f-ui);font-size:.74rem;color:var(--ink-faint);background:var(--card-alt);border:1px solid var(--rule)}
+  .followup li details.rastro + .pessoal{margin-left:.4rem}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1e40af">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estudos">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">A Sentinela, out. 2026 &middot; 7/12 a 13/12<b>Mostre que você é grato</b></div>
+    <span class="progress" id="progress"></span>
+    <button class="btn" type="button" id="guideBtn" aria-pressed="true">Cores</button>
+    <button class="btn" type="button" id="routeBtn">Anotações</button>
+    <button class="btn" type="button" id="ansBtn" aria-pressed="false">Adicionais</button>
+    <a class="btn" href="#pontes">Pontes</a>
+    <a class="btn" href="#roteiro">60 min</a>
+    <a class="btn" href="#resumo">Resumo</a>
+    <button class="btn" type="button" id="themeBtn">Tema</button>
+    <button class="btn" type="button" id="resetBtn" title="Limpar marcas de visto">Zerar</button>
+  </div>
+</header>
+
+<section class="guide" id="guide">
+  <div class="guide-in">
+    <h2>Guia de cores, clique para ligar ou desligar cada tipo</h2>
+    <div class="guide-grid" id="guideGrid"></div>
+    <p class="guide-note">
+      Cada trecho colorido abre uma anotação. Os <b>textos bíblicos</b> vêm do seu JW Library (Tradução do Novo
+      Mundo, edição de estudo), e as referências <span class="scr" data-ref="51:3:15">sublinhadas assim</span> abrem o
+      texto completo. Em cada pergunta, o campo já vem com um <b>comentário base de cerca de 40 segundos</b>, ligado aos parágrafos anteriores,, em linguagem
+      simples. O bloco <b>Adicional</b> traz ilustrações, outro ângulo e o Guia de Pesquisa. Cada complemento tem o
+      botão <b>📍 de onde veio</b>, com o caminho da fonte, a frase pronta para citar e o link do wol.jw.org. O que foi
+      criado na preparação leva a etiqueta <span class="pessoal">Preparação pessoal: não citar como publicação</span>.
+    </p>
+  </div>
+</section>
+
+<main>
+
+  <a class="backlink" href="../../../../">&larr; Calendário das reuniões</a>
+  <p class="chapter-eyebrow">Artigo de estudo &middot; Semana de 7 a 13 de dezembro de 2026</p>
+  <h1>Mostre que você é grato: por que e como?</h1>
+
+  <figure class="hero">
+    <img src="assets/img/capa.jpg" alt="Enquanto está sentada lendo a Bíblia, uma irmã pausa e olha para uma foto de suas amigas.">
+  </figure>
+
+  <div class="factbox">
+    <p><b>Texto base:</b> “Mostrem-se gratos.” (<span class="scr" data-ref="51:3:15">Colossenses 3:15</span>)</p>
+    <p><b>Cânticos:</b> 46, “Obrigado, Jeová!” (abertura) e 139, “Imagine a si mesmo no Paraíso” (encerramento)</p>
+    <p><b>Objetivo do artigo:</b> aprender como desenvolver e mostrar gratidão.</p>
+    <p><b>Ponto principal:</b> num mundo ingrato, não basta sentir gratidão: é preciso mostrar. A gratidão traz alegria,
+    diminui a ansiedade e nos aproxima de Jeová. Ela cresce quando pensamos nas bênçãos, e aparece no que dizemos e no
+    que fazemos, para as pessoas e, acima de tudo, para Jeová.</p>
+    <p><b>Três perguntas</b> sustentam o artigo: por que ser gratos (§§4 a 7), como desenvolver gratidão (§§8 a 12) e
+    como mostrar que somos gratos (§§13 a 18). Antes, o exemplo do irmão João, de 95 anos, e o mundo ingrato (§§1 a 3);
+    no fim, a decisão de continuar agradecendo (§19). A <b>nota a</b> avisa que o nome de João foi mudado. No título
+    oficial, o travessão foi trocado por dois-pontos nesta cópia.</p>
+    <p class="src">Cada parágrafo traz o <b>conteúdo resumido</b>, com as frases citadas do artigo, os <b>textos
+    bíblicos escritos</b> e um comentário pronto. O texto oficial completo está no
+    <a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/">jw.org</a>
+    e no JW Library: cada parágrafo tem um link direto.</p>
+  </div>
+
+  <section class="trio" aria-label="As três perguntas do estudo">
+    <p class="trio-h">Como responderia? As três perguntas do estudo</p>
+    <a class="trio-card" href="#par-4" style="--tc: var(--s2)">
+      <span class="trio-n">1 &middot; O motivo</span>
+      <b>Por que devemos ser gratos?</b>
+      <span class="trio-d">Traz alegria, diminui a ansiedade e, o mais importante, nos aproxima de Jeová.</span>
+      <span class="trio-p">§§ 4 a 7</span>
+    </a>
+    <a class="trio-card" href="#par-8" style="--tc: var(--s3)">
+      <span class="trio-n">2 &middot; O sentimento</span>
+      <b>Como você pode desenvolver gratidão?</b>
+      <span class="trio-d">Pensando nas bênçãos do passado, nas de hoje e na bondade dos irmãos.</span>
+      <span class="trio-p">§§ 8 a 12</span>
+    </a>
+    <a class="trio-card" href="#par-13" style="--tc: var(--s4)">
+      <span class="trio-n">3 &middot; A ação</span>
+      <b>Como você pode mostrar que é grato?</b>
+      <span class="trio-d">Com palavras e com ações, para as pessoas e, acima de tudo, para Jeová.</span>
+      <span class="trio-p">§§ 13 a 18</span>
+    </a>
+  </section>
+
+  <aside class="direction" id="direcao" aria-label="Direção do estudo">
+    <h2>Para onde este estudo quer levar</h2>
+    <p class="dsub">O artigo começa com um irmão idoso que agradecia tudo, mostra por que a gratidão faz bem, ensina a
+    cultivá-la e termina com maneiras práticas de mostrá-la. O número da etapa aparece ao lado de cada parágrafo.</p>
+    <ol class="steps" id="stepsList"></ol>
+    <p class="dnote"><b>Em uma frase:</b> pensar nas bênçãos enche o coração de gratidão; e quem é grato mostra isso em
+    palavras e ações, para as pessoas e para Jeová, que também mostra que é grato.</p>
+  </aside>
+
+  <!-- ============================ §1 ============================ -->
+  <div class="para" id="par-1">
+    <div class="pnum">§1</div>
+    <div class="ptxt">
+      <p class="qofficial">1. O que aprendemos com o exemplo de João? (Veja também as imagens.)</p>
+      <p class="resumo"><span data-n="a1">UM IRMÃO de 95 anos chamado João</span> tinha muitos problemas de saúde e dependia de cuidadores.
+  Todo dia ele <span data-n="a2">fazia questão de agradecer</span> quando alguém o visitava ou ajudava, mesmo em coisas
+  simples. Depois <span data-n="a3">ele escrevia o nome da pessoa em um caderno</span>. À noite, com ajuda, ele se
+  ajoelhava ao lado da cama e agradecia a Jeová por cada pessoa bondosa. Um cuidador disse: <span data-n="a4">“Mesmo
+  muito fraco, João continuava sendo uma pessoa feliz e satisfeita.”</span> A lição: <span data-n="a5">uma atitude grata
+  nos ajuda a sentir alegria e satisfação</span>.</p>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p7">ler o §1 no jw.org</a> &middot; <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p38">ler a nota a no jw.org</a></p>
+      <figure>
+        <img src="assets/img/fig1.jpg" loading="lazy" alt="Conjunto de imagens: 1. Um casal jovem visitando um irmão idoso. A esposa prepara um lanche enquanto o irmão idoso mostra fotos para o marido dela. 2. Antes de dormir, o irmão idoso se ajoelha perto da cama para orar. Um cuidador o observa e há um caderno aberto em cima da cama.">
+        <figcaption>A gratidão nos ajuda a ter felicidade e satisfação (Veja o parágrafo 1.)</figcaption>
+      </figure>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p1">O irmão João tinha 95 anos e muitos problemas de saúde. Mesmo assim, ele agradecia cada visita e cada ajuda, até as pequenas. Anotava o nome da pessoa num caderno e, à noite, agradecia a Jeová por ela. O cuidador disse que, mesmo muito fraco, ele continuava feliz e satisfeito. Isso me ensina que a alegria não depende de ter saúde ou de ter muita coisa. Depende de reparar no bem que recebemos. Quem agradece enxerga mais coisas boas na vida.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p1">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>A imagem.</b> Na primeira cena, um casal jovem visita o irmão idoso: a esposa prepara um lanche enquanto ele mostra fotos ao marido. Na segunda, antes de dormir, ele se ajoelha para orar, e há um caderno aberto em cima da cama.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Mostre que você é grato: por que e como?”</li><li>imagem e legenda do § 1</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Mostre que você é grato: por que e como?”, imagem e legenda do § 1</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p73" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>Nota a.</b> O artigo avisa, sobre o nome de João: “O nome foi mudado.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Mostre que você é grato: por que e como?”</li><li>nota a (no § 1)</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Mostre que você é grato: por que e como?”, nota a (no § 1)</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p38" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de 15/2/1998 diz que “a gratidão de coração é uma virtude divina” e que “Jeová Deus se agrada quando mostramos gratidão nos assuntos cotidianos da vida”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Colossenses 3:15</li><li>“Por que ser grato?” (w98 15/2 pág. 4)</li><li>wol.jw.org: subtítulo “Mostrai-vos gratos”</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de fevereiro de 1998, página 4</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1998120#h=10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Dona Cida guarda na gaveta uma caderneta de capa azul. Ali ela anota quem levou remédio, quem deu carona para a reunião, quem ligou no aniversário. Quando fica triste, ela abre e lê.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem depende de outros para tomar banho, comer ou ir ao médico pode se sentir um peso. João mostra outro caminho: cada ajuda vira um motivo para agradecer, a quem ajudou e a Jeová.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §2 ============================ -->
+  <div class="para" id="par-2">
+    <div class="pnum">§2</div>
+    <div class="ptxt">
+      <p class="qofficial">2. Que atitude é comum no mundo em que vivemos?</p>
+      <p class="resumo">Infelizmente, vivemos num mundo onde <span data-n="a6">a ingratidão é muito comum</span>. A Bíblia predisse que
+  nestes últimos dias <span data-n="a7">as pessoas seriam ingratas</span>. Alguns só esquecem de agradecer. Mas muitos
+  <span data-n="a8">nem veem a necessidade de fazer isso</span>. Eles <span data-n="a9">acham que merecem tudo o que
+  têm</span>. Essa é uma atitude egoísta.</p>
+      <div class="vtext" data-ref="55:3:1-2"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p8">ler o §2 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p2">O irmão João agradecia tudo. Mas o mundo em volta é bem diferente. Segunda Timóteo 3:2 já dizia que, nos últimos dias, as pessoas seriam ingratas. Algumas só esquecem de agradecer. Outras nem acham que precisam. Elas pensam que merecem ser bem tratadas e que tudo o que têm é direito delas. O artigo chama isso de atitude egoísta. Quando a gente vê isso todo dia, na rua e na televisão, é fácil ir pegando o mesmo jeito sem perceber.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p2">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de janeiro de 2018 explica que ingratas são as pessoas que não dão “valor às coisas boas que outros fariam por elas”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>2 Timóteo 3:2</li><li>“Você enxerga a diferença?” (w18.01 págs. 28-29 pars. 3-10)</li><li>wol.jw.org: parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de janeiro de 2018, página 29, parágrafo 10</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018247#h=19" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Na mesma lista.</b> Em 2 Timóteo 3:2, “ingratos” aparece logo depois de “desobedientes aos pais”. A ingratidão muitas vezes começa dentro de casa.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>2 Timóteo 3:2</li></ol><p class="citar"><b>Para citar:</b> 2 Timóteo 3:2</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/55/3#v=55:3:2" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Ilustração.</b> O motorista do ônibus espera, com calma, a senhora de bengala subir. Ninguém diz nada. No ponto seguinte, alguém reclama porque ele demorou.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem já criou filhos e netos sabe como dói dar tudo e não ouvir um obrigado. Não deixe essa dor virar amargura. Jeová vê o que você fez.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §3 ============================ -->
+  <div class="para" id="par-3">
+    <div class="pnum">§3</div>
+    <div class="ptxt">
+      <p class="qofficial">3. O que vamos ver neste estudo?</p>
+      <p class="resumo"><span data-n="a10">Os servos de Jeová precisam ser diferentes das pessoas deste mundo egoísta</span>. Paulo diz:
+  “Mostrem-se gratos.” Então <span data-n="a11">não basta sentir gratidão</span>. Precisamos procurar maneiras de
+  mostrar. O estudo responde a três perguntas: <span data-n="a12">(1) Por que devemos ser gratos? (2) Como podemos
+  desenvolver gratidão? (3) Como podemos mostrar que somos gratos?</span></p>
+      <div class="vtext" data-ref="51:3:15"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p9">ler o §3 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p3">O mundo é ingrato, mas nós precisamos ser diferentes. Colossenses 3:15 diz: mostrem-se gratos. Repare que Paulo não disse só para sentir gratidão. Ele disse para mostrar. Sentir fica do lado de dentro, e ninguém vê. Mostrar chega até a outra pessoa e até Jeová. Por isso o estudo vai responder três perguntas: por que ser gratos, como desenvolver a gratidão e como mostrar que somos gratos. É um caminho: primeiro o motivo, depois o sentimento, depois a ação.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p3">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Nota de estudo.</b> Em Colossenses 3:15, “reine no seu coração” também pode ser “controle o seu coração”. O verbo grego está ligado à palavra usada para o árbitro das competições atléticas antigas.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Colossenses 3:15</li><li>nota de estudo: “a paz do Cristo” e “reine no seu coração”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Colossenses 3:15</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/51/3#study=discover&v=51:3:15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>O contexto.</b> O versículo 16 fala de “cânticos espirituais cantados com gratidão”. E o 17 manda fazer tudo “agradecendo a Deus, o Pai”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Colossenses 3:16-17</li></ol><p class="citar"><b>Para citar:</b> Colossenses 3:16-17</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/51/3#v=51:3:16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Sentir gratidão e não mostrar é como embrulhar um presente e deixar no armário. A intenção é boa, mas o presente nunca chega.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Muitos de nós aprendemos de criança a dizer obrigado e por favor. O artigo vai mais longe: mostrar gratidão também a Jeová, todos os dias.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §4 ============================ -->
+  <div class="para" id="par-4">
+    <div class="pnum">§4</div>
+    <div class="ptxt">
+      <p class="qofficial">4. Por que a ingratidão faz mal para nós?</p>
+      <p class="resumo"><span data-n="a13">A ingratidão faz mal para nós</span>. Pessoas ingratas geralmente veem as coisas de forma
+  negativa. A Bíblia diz: <span data-n="a14">“Para o aflito, todos os dias são maus.”</span> <span data-n="a15">Nem
+  sempre conseguimos controlar os problemas que enfrentamos, mas podemos controlar como reagimos</span>. Se olhamos só
+  para o que é ruim, todo dia parece triste. <span data-n="a16">Essa atitude tira a nossa alegria</span>, porque não
+  deixa ver as coisas boas que temos.</p>
+      <div class="vtext" data-ref="20:15:15"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p11">ler o §4 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p4">Agora começa a primeira pergunta: por que ser gratos? A primeira resposta é que a ingratidão faz mal para a própria pessoa. Provérbios 15:15 diz que, para o aflito, todos os dias são maus. Quem só olha para o que deu errado acaba achando que a vida inteira é ruim. O artigo diz uma coisa que me ajuda: nem sempre controlo os problemas, mas posso controlar como reajo. Posso escolher reparar no que Jeová me dá, mesmo num dia difícil.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p4">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Despertai! de novembro de 2013 explica que o “atribulado” só vê o lado negativo das coisas e, por isso, seus dias “são maus” ou deprimentes.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 15:15</li><li>“Como ter sempre um ‘banquete’” (g 11/13 pág. 16)</li><li>wol.jw.org: parágrafo 1</li></ol><p class="citar"><b>Para citar:</b> Despertai! de novembro de 2013, página 16</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/102013408#h=3" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Estudo Perspicaz.</b> A ansiedade “pode levar à depressão, privando a pessoa de força e da iniciativa de agir”. E o verbete cita Provérbios 12:25.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 12:25</li><li>“Ansiedade” (it-1 “Ansiedade” par. 2)</li><li>wol.jw.org: parágrafo 2 do verbete</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 1, verbete “Ansiedade”, parágrafo 2</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200000297#h=3" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de rodapé.</b> Em Provérbios 12:25, “a ansiedade sobrecarrega o coração do homem” também pode ser “a ansiedade no coração do homem o deprime”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Provérbios 12:25</li><li>nota de rodapé em “sobrecarrega o coração”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Provérbios 12:25</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/20/12#study=discover&v=20:12:25" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Duas vizinhas pegam a mesma chuva no caminho da feira. Uma chega reclamando da roupa molhada. A outra chega dizendo que pelo menos a horta vai ficar regada.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> A dor no joelho não vai embora porque a gente agradece. Mas o dia fica menos pesado quando a gente lembra também do neto que ligou e do irmão que trouxe o pão.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §5 ============================ -->
+  <div class="para" id="par-5">
+    <div class="pnum">§5</div>
+    <div class="ptxt">
+      <p class="qofficial">5. Por que a gratidão nos ajuda a ser mais felizes?</p>
+      <p class="resumo"><span data-n="a17">Ser grato traz benefícios</span>. Provérbios 15:15 termina dizendo: <span data-n="a18">“Quem é
+  alegre de coração tem sempre um banquete.”</span> A pessoa alegre de coração <span data-n="a19">geralmente se concentra
+  no que é positivo</span>. Então <span data-n="a20">ela deixa de dar tanta importância aos problemas da vida</span>. É
+  como se tivesse “sempre um banquete”.</p>
+      <div class="vtext" data-ref="20:15:15-17"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p12">ler o §5 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p5">O parágrafo 4 mostrou o aflito. Agora o mesmo versículo mostra o outro lado: quem é alegre de coração tem sempre um banquete. Essa pessoa também tem problemas, mas olha primeiro para os motivos que tem para agradecer. Aí os problemas perdem um pouco do tamanho. Banquete não quer dizer mesa cheia de coisa cara. Pode ser arroz, feijão e a família reunida em paz. Quem é grato aproveita a vida assim, como se cada dia fosse uma festa.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p5">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>Estudo Perspicaz.</b> Tomar refeições com moderação pode ser “muitíssimo deleitoso”. Por isso, “a condição de alguém que é alegre de coração é comparável a um contínuo banquete”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 15:15</li><li>“Refeição” (it-2 “Refeição” par. 11)</li><li>wol.jw.org: parágrafo 11 do verbete</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 2, verbete “Refeição”, parágrafo 11</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200002945#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de rodapé.</b> Em Provérbios 15:15, “alegre” também pode ser “bom”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Provérbios 15:15</li><li>nota de rodapé em “alegre”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Provérbios 15:15</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/20/15#study=discover&v=20:15:15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Despertai! de novembro de 2013 diz que o “bom de coração” tenta ver o lado positivo das coisas e, por isso, “tem alegria interior”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 15:15</li><li>“Como ter sempre um ‘banquete’” (g 11/13 pág. 16)</li><li>wol.jw.org: parágrafo 1</li></ol><p class="citar"><b>Para citar:</b> Despertai! de novembro de 2013, página 16</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/102013408#h=3" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Seu Joaquim almoça sozinho desde que ficou viúvo. Antes de comer, ele ora e agradece pela comida, pela vista da janela e pelo telefonema da filha. O prato é simples, mas para ele é banquete.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Faça uma pergunta no fim do almoço: o que de bom aconteceu hoje? Com o tempo, a cabeça aprende a procurar o que é bom.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Um banquete de verduras</p>
+          <p><span class="ptag ontem">Ontem</span> O Estudo Perspicaz explica que a pessoa alegre de coração vive como num “contínuo banquete”. E lembra o provérbio: “Melhor um prato de verduras onde há amor, do que um touro cevado e com ele ódio.” <span class="pvs"><span class="scr" data-ref="20:15:15-17">Provérbios 15:15-17</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Na casa de Dona Neusa, o almoço de domingo é arroz, feijão e salada da horta. Mas os netos vêm, todo mundo ora junto e ninguém briga. Ela diz que é o melhor almoço da semana.</p>
+          <p class="pigual"><b>O que é igual:</b> O banquete não está na mesa cara. Está no coração alegre e grato.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 15:15</li><li>“Refeição” (it-2 “Refeição” par. 11)</li><li>wol.jw.org: parágrafo 11 do verbete</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 2, verbete “Refeição”, parágrafo 11</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200002945#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §6 ============================ -->
+  <div class="para" id="par-6">
+    <div class="pnum">§6</div>
+    <div class="ptxt">
+      <p class="qofficial">6. Por que podemos dizer que a gratidão nos ajuda a ‘não ficar ansiosos’? (Filipenses 4:6, 7)</p>
+      <p class="resumo"><span data-n="a21">Orar a Jeová, agradecendo por tudo o que ele nos dá, nos ajuda a ‘não ficar ansiosos’</span>. Por
+  quê? <span data-n="a22">Quando somos gratos, nosso foco muda</span>. Em vez de pensar nas incertezas do amanhã,
+  pensamos no que Jeová já nos deu. Assim <span data-n="a23">fortalecemos nossa confiança de que ele vai continuar
+  cuidando de nós no futuro</span>. Além disso, <span data-n="a24">Jeová ouve nossas orações, vê nossas lágrimas</span> e
+  nos dá a “paz de Deus”, que acalma a mente e o coração.</p>
+      <div class="vtext leia" data-ref="50:4:6-7"></div>
+      <div class="vtext" data-ref="40:6:26,34"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p13">ler o §6 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p6">Filipenses 4:6, 7 manda orar junto com agradecimentos. O artigo explica por que isso diminui a ansiedade. Quando agradeço, meu foco muda. Paro de pensar só no que pode dar errado amanhã e lembro de tudo o que Jeová já fez por mim até hoje. Se ele cuidou de mim até aqui, vai continuar cuidando. Além disso, ele ouve a oração, vê as lágrimas e dá a paz de Deus, que acalma a mente e o coração.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p6">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de fevereiro de 2020 lembra que “Paulo foi específico quando disse que devemos fazer orações de agradecimento”. E dá motivos: “o dom da vida, as coisas que ele criou, o amor leal dele por nós e a maravilhosa esperança que ele nos dá”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Filipenses 4:6</li><li>“Deixe Jeová acalmar você” (w20.02 pág. 22 par. 6)</li><li>wol.jw.org: parágrafo 6</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2020, página 21, parágrafo 6</p><p><i>O Guia indica a página 22; no wol, o parágrafo 6 começa no fim da página 21.</i></p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2020286#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em Filipenses 4:6, ‘ficar ansiosos’ pode indicar “o tipo de ansiedade que divide e distrai a mente da pessoa, tirando sua alegria”. E Paulo escreveu essa carta “enquanto estava preso pela primeira vez em Roma”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Filipenses 4:6</li><li>nota de estudo: “Não fiquem ansiosos” e “em tudo”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Filipenses 4:6</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/50/4#study=discover&v=50:4:6" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> “A paz de Deus” se refere “à calma e à tranquilidade que um cristão sente por causa da sua preciosa amizade com Jeová Deus”. Ela não vem “por meio de mera meditação ou algum esforço pessoal”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Filipenses 4:7</li><li>nota de estudo: “a paz de Deus” e “que está além de toda compreensão”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Filipenses 4:7</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/50/4#study=discover&v=50:4:7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Estudo Perspicaz.</b> Quem lança sua ansiedade sobre Jeová ganha “uma calma íntima, na paz de Deus, que guardará o coração e as faculdades mentais”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Filipenses 4:7</li><li>“Ansiedade” (it-1 “Ansiedade” par. 11)</li><li>wol.jw.org: parágrafo 11 do verbete</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 1, verbete “Ansiedade”, parágrafo 11</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200000297#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Na sala de espera do exame, em vez de imaginar o pior, a irmã agradece baixinho: pela carona da filha, pelo médico, por ter chegado até aqui. O exame é o mesmo, mas o coração fica mais calmo.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Ana orou com calma</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de fevereiro de 2020 lembra que Ana “passou um bom tempo conversando com seu Pai celestial”. E diz que Paulo “foi específico quando disse que devemos fazer orações de agradecimento”. <span class="pvs"><span class="scr" data-ref="9:1:12">1 Samuel 1:12</span> &middot; <span class="scr" data-ref="50:4:6-7">Filipenses 4:6-7</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Na sala de espera do posto de saúde, Seu Valdir fecha os olhos. Conta a Jeová o medo do resultado. Depois agradece: pela carona do irmão, pela consulta marcada, por ter chegado aos 80 anos.</p>
+          <p class="pigual"><b>O que é igual:</b> Ana e Seu Valdir abriram o coração. E quem agradece no meio da aflição sai da oração mais calmo.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Filipenses 4:6</li><li>“Deixe Jeová acalmar você” (w20.02 pág. 22 par. 6)</li><li>wol.jw.org: parágrafo 6</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2020, página 21, parágrafo 6</p><p><i>O Guia indica a página 22; no wol, o parágrafo 6 começa no fim da página 21.</i></p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2020286#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>1 Samuel 1:12</li></ol><p class="citar"><b>Para citar:</b> 1 Samuel 1:12</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/9/1#v=9:1:12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §7 ============================ -->
+  <div class="para" id="par-7">
+    <div class="pnum">§7</div>
+    <div class="ptxt">
+      <p class="qofficial">7. Por que meditar nas coisas boas que Jeová nos dá fortalece nossa amizade com ele? (Tiago 1:17)</p>
+      <p class="resumo"><span data-n="a25">A gratidão fortalece nossa amizade com Jeová</span>. <span data-n="a26">Tudo o que temos de bom
+  vem de Jeová</span>. Ele já nos deu muitos presentes, como o resgate e a esperança de vida eterna. <span data-n="a27">Jeová
+  nos deu essas coisas, não porque merecemos, mas porque ele nos ama</span>. Quando pensamos nisso, a gratidão aumenta.
+  <span data-n="a28">Percebemos que Jeová é um Pai amoroso e nosso melhor Amigo</span>.</p>
+      <div class="vtext leia" data-ref="59:1:17"></div>
+      <div class="vtext" data-ref="45:3:24"></div>
+      <div class="vtext" data-ref="49:2:8"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p14">ler o §7 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p7">Os parágrafos 5 e 6 falaram do bem que a gratidão faz para nós. O parágrafo 7 traz o motivo mais importante: ela nos aproxima de Jeová. Tiago 1:17 diz que toda boa dádiva vem de cima. O resgate, a esperança, a própria vida: tudo veio dele, e não porque merecíamos, mas porque ele nos ama. Quanto mais eu penso nisso, mais eu vejo Jeová como um Pai amoroso e como o meu melhor Amigo.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p7">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de 1.º/12/1993: “Com Jeová não há variação; ele não muda. Assim, a natureza de suas dádivas não muda. São sempre puras.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Tiago 1:17</li><li>“O dador de ‘toda boa dádiva’” (w93 1/12 págs. 28-29)</li><li>wol.jw.org: subtítulo “O exemplo de Deus”, 2.º parágrafo</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 1.º de dezembro de 1993, página 28</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1993886#h=9" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de rodapé.</b> Em Tiago 1:17, “não muda como sombras inconstantes” também pode ser “com quem não há variação da virada da sombra”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Tiago 1:17</li><li>nota de rodapé em “não muda como sombras inconstantes”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Tiago 1:17</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/59/1#study=discover&v=59:1:17" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de setembro de 2024 diz que Jeová “foi o primeiro a fazer algo bom pelos outros, e ninguém é mais bondoso do que Jeová”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Atos 20:35</li><li>“Faça o bem a outros e seja mais feliz” (w24.09 págs. 26-27)</li><li>wol.jw.org: parágrafo 3</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de setembro de 2024, página 26, parágrafo 3</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2024567#h=9" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Dádiva, não salário.</b> Romanos 3:24 diz que somos declarados justos “como dádiva”. E Efésios 2:8 diz que a salvação “não se deve a vocês; na verdade, é dádiva de Deus”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Romanos 3:24</li></ol><p class="citar"><b>Para citar:</b> Romanos 3:24</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/45/3#v=45:3:24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Efésios 2:8</li></ol><p class="citar"><b>Para citar:</b> Efésios 2:8</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/2#v=49:2:8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> O avô que recebe a visita do neto sem motivo nenhum, só porque o neto gosta dele, fica com o coração quentinho. Jeová nos dá coisas boas desse jeito: por amor, não por obrigação.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">A sombra que muda de lugar</p>
+          <p><span class="ptag ontem">Ontem</span> Tiago escreveu que Jeová “não muda como sombras inconstantes”. A nota de rodapé traz outra forma: “com quem não há variação da virada da sombra”. A Sentinela de 1.º/12/1993 completa: “Com Jeová não há variação; ele não muda.” <span class="pvs"><span class="scr" data-ref="59:1:17">Tiago 1:17</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> No quintal, Seu Pedro põe a cadeira debaixo da mangueira de manhã. À tarde, tem que arrastar a cadeira, porque a sombra mudou de lugar.</p>
+          <p class="pigual"><b>O que é igual:</b> A sombra da árvore muda o dia inteiro. O amor de Jeová e as dádivas dele não mudam.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Tiago 1:17</li><li>nota de rodapé em “não muda como sombras inconstantes”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Tiago 1:17</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/59/1#study=discover&v=59:1:17" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Tiago 1:17</li><li>“O dador de ‘toda boa dádiva’” (w93 1/12 págs. 28-29)</li><li>wol.jw.org: subtítulo “O exemplo de Deus”, 2.º parágrafo</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 1.º de dezembro de 1993, página 28</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1993886#h=9" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §8 ============================ -->
+  <div class="para" id="par-8">
+    <div class="pnum">§8</div>
+    <div class="ptxt">
+      <p class="qofficial">8. Por que é bom pensar nas bênçãos que Jeová já nos deu? (2 Coríntios 4:7)</p>
+      <p class="resumo"><span data-n="a29">Pare e pense nas bênçãos que já recebeu</span>. Talvez você já tenha passado por um grande
+  desafio: <span data-n="a30">a morte de alguém que você ama, um grave problema de saúde ou oposição por causa da sua
+  fé</span>. Você pode ter pensado: ‘Como eu consegui passar por isso?’ Olhando para trás, você vê que
+  <span data-n="a31">não perseverou nas suas próprias forças</span>. <span data-n="a32">Foi Jeová que abençoou seus
+  esforços</span> e deu o poder que você precisava.</p>
+      <div class="vtext leia" data-ref="47:4:7"></div>
+      <div class="vtext" data-ref="19:103:2"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p16">ler o §8 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p8">Agora vem a segunda pergunta: como desenvolver gratidão? O primeiro passo é olhar para trás. Talvez eu tenha perdido alguém que amava, ou passado por uma doença grave. Na hora, achei que não ia aguentar. Mas aguentei. Segunda Coríntios 4:7 explica: o poder além do normal é de Deus, e não nosso. Quando lembro disso, a gratidão cresce. É o que o Salmo 103:2 pede: que a minha alma nunca se esqueça de tudo o que Jeová fez.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p8">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="3">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 3</span></summary>
+        <ul>
+          <li><b>Nota de estudo citada no artigo.</b> Em 2 Coríntios 4:7, “além do normal” traduz a palavra grega hyperbolé. Aqui, ela “foi usada para se referir ao poder extraordinário que apenas Deus pode dar”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>2 Coríntios 4:7</li><li>nota de estudo: “tesouro em vasos de barro” e “o poder além do normal”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de 2 Coríntios 4:7</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/47/4#study=discover&v=47:4:7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de 1.º/2/1992: “Caso se depare com uma situação provadora, recorra confiantemente a Jeová em busca de ajuda.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>2 Coríntios 4:7</li><li>“‘Poder além do normal’” (w92 1/2 pág. 32)</li><li>wol.jw.org: último parágrafo</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 1.º de fevereiro de 1992, página 32</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1992089#h=5" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de 15/5/1999 diz que “o sentimento de gratidão a Jeová evidentemente está ligado a meditar com apreço” sobre os atos dele.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 103:2</li><li>“‘Bendize a Jeová, ó minha alma’” (w99 15/5 pág. 21)</li><li>wol.jw.org: parágrafo que comenta Salmo 103:2</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de maio de 1999, página 21</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1999368#h=6" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Muita gente guarda a receita do médico, o exame, a conta do hospital. Vale guardar também a lembrança de quem ajudou e de como Jeová deu força naqueles dias.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem tem muitos anos tem muitas histórias de como Jeová ajudou. Conte uma delas para um jovem da congregação. A fé dele fica mais forte, e a sua gratidão cresce junto.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Tesouro em pote de barro</p>
+          <p><span class="ptag ontem">Ontem</span> A nota de estudo de 2 Coríntios 4:7 conta que, nos dias de Paulo, vasos de barro levavam de grãos e óleo até “moedas de prata e de ouro”. Eles quebravam com facilidade, e “era comum ver grandes pilhas de vasos quebrados perto de portos e mercados”. <span class="pvs"><span class="scr" data-ref="47:4:7">2 Coríntios 4:7</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> A avó guarda as joias da família numa lata velha de biscoito, no fundo do armário. Ninguém olha para a lata. Mas o que está dentro vale muito.</p>
+          <p class="pigual"><b>O que é igual:</b> Nós somos a lata simples. O poder que nos fez aguentar a prova é de Jeová, e por isso o agradecimento vai para ele.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>2 Coríntios 4:7</li><li>nota de estudo: “tesouro em vasos de barro” e “o poder além do normal”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de 2 Coríntios 4:7</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/47/4#study=discover&v=47:4:7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §9-10 ============================ -->
+  <div class="para" id="par-9">
+    <div class="pnum">§9-10</div>
+    <div class="ptxt">
+      <p class="qofficial">9-10. Que bênçãos de Jeová você recebe a cada dia? (Veja também a imagem.)</p>
+      <p class="resumo"><span data-n="a33">Pare e pense nas bênçãos que tem agora</span>. A Bíblia diz: “Deem graças por todas as coisas.”
+  Você pode fazer isso <span data-n="a34">de manhã (para começar bem o dia), à noite (para fechar com chave de
+  ouro)</span> ou em outro horário. <span data-n="a35">Assim como João, mencionado antes, você pode escrever cada uma das
+  suas bênçãos</span>. Comece pelo lado espiritual: <span data-n="a36">cada oração que ele ouve, cada texto bíblico que te
+  encoraja</span>. E pelo lado físico: Jeová nos dá “vida” e “fôlego”, e por isso você pode <span data-n="a37">apreciar um
+  belo pôr do sol, provar uma comida saborosa ou sentir o abraço apertado de alguém que ama</span>.</p>
+      <div class="vtext" data-ref="52:5:18"></div>
+      <div class="vtext" data-ref="19:92:1-2"></div>
+      <div class="vtext" data-ref="19:40:5"></div>
+      <div class="vtext" data-ref="44:17:25"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p17">ler o §9 no jw.org</a> &middot; <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p18">ler o §10 no jw.org</a></p>
+      <figure>
+        <img src="assets/img/fig2.jpg" loading="lazy" alt="Enquanto está sentada lendo a Bíblia, uma irmã pausa e olha para uma foto de suas amigas.">
+        <figcaption>Preste atenção todos os dias nas bênçãos que está recebendo (Veja os parágrafos 9-10.)</figcaption>
+      </figure>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p9-10">O parágrafo 8 olhou para o passado. Os parágrafos 9 e 10 olham para hoje. Primeira Tessalonicenses 5:18 diz: deem graças por todas as coisas. O artigo sugere fazer isso de manhã, para começar bem o dia, ou à noite, para fechar com chave de ouro. Dá para fazer como o irmão João e escrever. Na lista entram coisas espirituais, como uma oração respondida, e coisas simples, como um pôr do sol, uma comida gostosa ou um abraço apertado.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p9-10">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="3">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 3</span></summary>
+        <ul>
+          <li><b>A imagem.</b> Num dia triste, a irmã para de ler a Bíblia e olha a foto das amigas. A descrição diz que ela “para e pensa nas bênçãos que tem, como textos bíblicos que a consolam”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Mostre que você é grato: por que e como?”</li><li>descrição da imagem, nota c (nos §§ 9 e 10)</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Mostre que você é grato: por que e como?”, descrição da imagem, nota c (nos §§ 9 e 10)</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p80" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> O livro Seja Feliz para Sempre! diz que “meditar no quanto Jeová ama você vai aumentar sua gratidão”. E pede para ler Salmo 40:5.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 40:5</li><li>“Você está pronto para ser batizado?” (lff lição 47 ponto 7)</li><li>wol.jw.org: ponto 7</li></ol><p class="citar"><b>Para citar:</b> Seja Feliz para Sempre!, lição 47, ponto 7</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021247#h=34" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> O mesmo livro, sobre Atos 17:25: “Jeová nos dá tudo o que precisamos para ter prazer na vida.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Atos 17:25</li><li>“Dê valor ao presente da vida” (lff lição 38 ponto 1)</li><li>wol.jw.org: ponto 1</li></ol><p class="citar"><b>Para citar:</b> Seja Feliz para Sempre!, lição 38, ponto 1</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1102021238#h=5" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Salmo 92.</b> “É bom declarar de manhã o teu amor leal, E durante a noite a tua fidelidade.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Salmo 92:2</li></ol><p class="citar"><b>Para citar:</b> Salmo 92:2</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/19/92#v=19:92:2" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Quem não enxerga bem para escrever pode pedir ao neto para anotar, ou gravar um áudio no celular. O importante é contar as bênçãos, não a letra bonita.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Davi olhava as estrelas</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de 15/5/1999 diz que Davi “ficou profundamente maravilhado com os céus estrelados”. E que observar “os céus cravejados de estrelas numa noite limpa” pode nos fazer “sentir profunda gratidão pelo Criador”. <span class="pvs"><span class="scr" data-ref="19:8:3-4">Salmo 8:3-4</span> &middot; <span class="scr" data-ref="19:103:2">Salmo 103:2</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Seu Geraldo senta na varanda depois do jantar. Olha o céu, lembra do dia e conta baixinho as bênçãos: o remédio que chegou, a visita do irmão, o comentário que conseguiu dar.</p>
+          <p class="pigual"><b>O que é igual:</b> Davi e Seu Geraldo fazem a mesma coisa: param, olham e agradecem. É o “fechar com chave de ouro” do § 9.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 103:2</li><li>“‘Bendize a Jeová, ó minha alma’” (w99 15/5 pág. 21)</li><li>wol.jw.org: parágrafo que comenta Salmo 103:2</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de maio de 1999, página 21</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1999368#h=6" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Mostre que você é grato: por que e como?”</li><li>§ 9</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Mostre que você é grato: por que e como?”, parágrafo 9</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p17" target="_blank" rel="noopener">abrir no jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §11-12 ============================ -->
+  <div class="para" id="par-11">
+    <div class="pnum">§11-12</div>
+    <div class="ptxt">
+      <p class="qofficial">11-12. Como nossos irmãos podem ser uma bênção para nós?</p>
+      <p class="resumo">Pense também <span data-n="a38">na bênção que é fazer parte de uma família mundial unida e amorosa</span>.
+  <span data-n="a39">Não deixe nenhum gesto de bondade passar despercebido, nem mesmo os pequenos</span>. Uma irmã tinha
+  perdido a filha e chorava ao cantar na reunião. Ela conta que uma irmã da fileira ao lado ficou do seu lado,
+  <span data-n="a40">colocou o braço em volta de mim e cantou o resto do cântico junto comigo</span>.
+  <span data-n="a41">Um simples abraço foi o suficiente para encher de gratidão o coração daquela mãe enlutada</span>.
+  Quando pensamos nas bênçãos, o coração se enche de gratidão. <span data-n="a42">Mas como vimos antes, não basta sentir
+  gratidão</span>.</p>
+      <div class="vtext" data-ref="19:133:1"></div>
+      <div class="vtext" data-ref="20:18:24"></div>
+      <div class="vtext" data-ref="20:12:25"></div>
+      <div class="vtext" data-ref="20:16:24"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p19">ler o §11 no jw.org</a> &middot; <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p20">ler o §12 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p11-12">Até aqui pensamos nas bênçãos que vêm direto de Jeová. Os parágrafos 11 e 12 lembram que ele também nos abençoa por meio dos irmãos. A irmã que tinha perdido a filha não conseguia cantar na reunião. Outra irmã ficou do lado dela, abraçou e cantou junto. Foi um gesto pequeno, mas encheu de gratidão o coração daquela mãe. Por isso não posso deixar passar nenhum gesto de bondade, nem os pequenos. E não basta sentir. Preciso mostrar.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p11-12">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="3">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 3</span></summary>
+        <ul>
+          <li><b>Provérbios 16:24.</b> “Declarações agradáveis são como um favo de mel, Doces para a alma e uma cura para os ossos.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Provérbios 16:24</li></ol><p class="citar"><b>Para citar:</b> Provérbios 16:24</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/20/16#v=20:16:24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de rodapé.</b> Em Provérbios 16:24, “alma” também pode ser “o paladar”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Provérbios 16:24</li><li>nota de rodapé em “alma”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Provérbios 16:24</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/20/16#study=discover&v=20:16:24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Provérbios 12:25.</b> A ansiedade pesa no coração, “mas a boa palavra alegra o coração”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Provérbios 12:25</li></ol><p class="citar"><b>Para citar:</b> Provérbios 12:25</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/20/12#v=20:12:25" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> O irmão que todo domingo guarda a cadeira da ponta para a irmã de muletas. Ele nunca comentou. Ela nunca esqueceu.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem não sai mais de casa também recebe bondade: a ligação no dia do aniversário, o irmão que lê A Sentinela pelo telefone. Anote esses gestos. Eles também entram na lista de bênçãos.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §13 ============================ -->
+  <div class="para" id="par-13">
+    <div class="pnum">§13</div>
+    <div class="ptxt">
+      <p class="qofficial">13. De que formas podemos mostrar gratidão?</p>
+      <p class="resumo">Como podemos mostrar que somos gratos? <span data-n="a43">Veja o contexto do texto temático deste estudo</span>.
+  Paulo continua: “O que for que fizerem, em palavras ou em ações, façam tudo em nome do Senhor Jesus, agradecendo a
+  Deus, o Pai, por meio dele.” <span data-n="a44">Podemos mostrar que somos gratos por meio do que dizemos e
+  fazemos</span>. Aqui Paulo fala da gratidão a Jeová. <span data-n="a45">Mas nosso Deus também fica feliz quando
+  mostramos gratidão a outros</span>.</p>
+      <div class="vtext" data-ref="51:3:15-17"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p22">ler o §13 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p13">Agora vem a terceira pergunta: como mostrar gratidão? A resposta está logo depois do texto temático. Colossenses 3:17 diz: o que fizerem, em palavras ou em ações, façam tudo agradecendo a Deus. Então são dois caminhos: o que eu falo e o que eu faço. Paulo está falando da gratidão a Jeová. Mas o artigo lembra que Jeová também fica feliz quando agradeço às pessoas. Os próximos parágrafos dão ideias para as palavras e depois para as ações.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p13">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="4">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 4</span></summary>
+        <ul>
+          <li><b>Nota de estudo.</b> Em Colossenses 3:17, agir “em nome do Senhor Jesus” quer dizer agir “como representantes dele”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Colossenses 3:17</li><li>nota de estudo: “em nome do Senhor Jesus”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Colossenses 3:17</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/51/3#study=discover&v=51:3:17" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Hebreus 13:15.</b> O louvor também é sacrifício: “o fruto dos nossos lábios, que fazem declaração pública do seu nome”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Hebreus 13:15</li></ol><p class="citar"><b>Para citar:</b> Hebreus 13:15</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/58/13#v=58:13:15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Na carta, palavra. Na panela de sopa levada à casa do doente, ação. As duas dizem a mesma coisa: eu me importo com você.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem não tem mais força para fazer muito pode agradecer muito. E quem fala pouco pode mostrar com um gesto: um bilhete, um sorriso, uma fruta do quintal.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §14 ============================ -->
+  <div class="para" id="par-14">
+    <div class="pnum">§14</div>
+    <div class="ptxt">
+      <p class="qofficial">14. Como você pode mostrar por palavras que é grato? (Veja também as imagens.)</p>
+      <p class="resumo"><span data-n="a46">Mostre por palavras que você é grato</span>. <span data-n="a47">Dizer “muito obrigado” deve ser um
+  hábito na sua vida</span>, mesmo nas coisas pequenas, como segurar a porta ou dar um elogio. Você pode agradecer
+  <span data-n="a48">por escrito, mandando uma mensagem, um e-mail ou uma carta</span>. Um ancião fez uma visita de
+  pastoreio que ajudou sua família? Mande uma mensagem agradecendo. E <span data-n="a49">também é bom agradecer às
+  esposas dos anciãos</span>, porque <span data-n="a50">elas abrem mão do tempo que poderiam passar com os
+  maridos</span>.</p>
+      <div class="vtext" data-ref="52:5:12-13"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p23">ler o §14 no jw.org</a></p>
+      <figure>
+        <img src="assets/img/fig3.jpg" loading="lazy" alt="Conjunto de imagens: A irmã da imagem anterior expressando sua gratidão. 1. Ela conversa com dois irmãos que estão fazendo uma visita de encorajamento para ela. 2. Ela dá biscoitos e um cartão para a esposa de um dos irmãos que fizeram a visita para ela.">
+        <figcaption>Como você pode mostrar sua gratidão pelo que outros fazem por você? (Veja o parágrafo 14.)</figcaption>
+      </figure>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p14">O parágrafo 13 falou de palavras e ações. Começando pelas palavras: dizer muito obrigado tem que virar costume, até por uma porta que seguraram para mim. Posso também escrever uma mensagem ou uma carta. Se um ancião fez uma visita que ajudou minha família, vale mandar um recado agradecendo. E não posso esquecer a esposa dele. Ela abre mão do tempo com o marido para que ele cuide de nós. Na imagem, a irmã agradece a visita com biscoitos e um cartão.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p14">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="4">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 4</span></summary>
+        <ul>
+          <li><b>A imagem.</b> A irmã conversa com dois irmãos que vieram encorajá-la. Depois, ela dá “biscoitos e um cartão para a esposa de um dos irmãos que fizeram a visita para ela”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Mostre que você é grato: por que e como?”</li><li>imagem e legenda do § 14</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Mostre que você é grato: por que e como?”, imagem e legenda do § 14</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p77" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de outubro de 2024 lembra que, no tempo dos apóstolos, os anciãos “precisavam trabalhar para sustentar suas famílias e ainda manter sua fé e sua amizade com Jeová fortes”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Tessalonicenses 5:12</li><li>“Mostre gratidão pelas ‘dádivas em homens’” (w24.10 pág. 20)</li><li>wol.jw.org: parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2024, página 20, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2024607#h=16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em 1 Tessalonicenses 5:13, “a mais alta” traduz uma combinação de palavras gregas que significam “além”, “excessivo” e “abundantemente”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>1 Tessalonicenses 5:13</li><li>nota de estudo: “tenham a mais alta consideração por eles”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de 1 Tessalonicenses 5:13</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/52/5#study=discover&v=52:5:13" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> O cartão escrito à mão fica anos na porta da geladeira do ancião. A mensagem no celular leva um minuto para mandar e alegra a semana inteira.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Se a mão treme para escrever, ligue. Se a voz falha, peça a alguém para escrever o que você ditar. O agradecimento chega do mesmo jeito.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Anciãos que também trabalhavam</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de outubro de 2024 lembra que, no tempo dos apóstolos, os anciãos “trabalhavam bastante para ajudar a congregação” e ainda “precisavam trabalhar para sustentar suas famílias”. <span class="pvs"><span class="scr" data-ref="52:5:12-13">1 Tessalonicenses 5:12-13</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> O ancião sai do serviço às seis, janta rápido e às sete e meia está na casa da irmã viúva para a visita. Em casa, a esposa coloca as crianças para dormir sozinha.</p>
+          <p class="pigual"><b>O que é igual:</b> Ontem e hoje, os anciãos cuidam de nós além do próprio trabalho. Um recado de obrigado, para ele e para a esposa, faz diferença.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Tessalonicenses 5:12</li><li>“Mostre gratidão pelas ‘dádivas em homens’” (w24.10 pág. 20)</li><li>wol.jw.org: parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2024, página 20, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2024607#h=16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §15 ============================ -->
+  <div class="para" id="par-15">
+    <div class="pnum">§15</div>
+    <div class="ptxt">
+      <p class="qofficial">15. Como podemos mostrar por palavras nossa gratidão a Jeová?</p>
+      <p class="resumo"><span data-n="a51">Acima de tudo, queremos mostrar por palavras que somos gratos a Jeová</span>. Como?
+  <span data-n="a52">Por meio das nossas orações</span>. <span data-n="a53">É bom lembrar que existem vários tipos de
+  oração</span>. Costumamos fazer pedidos: força, sabedoria, perdão. Mas, quando pensamos nas bênçãos, sentimos vontade de
+  <span data-n="a54">fazer orações de agradecimento</span>. Vale se perguntar: <span data-n="a55">‘Será que quando oro a
+  Jeová, eu me lembro de agradecer as bênçãos que tenho recebido ou só oro para pedir alguma coisa?’</span></p>
+      <div class="vtext" data-ref="49:6:18"></div>
+      <div class="vtext" data-ref="19:95:2"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p24">ler o §15 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p15">O parágrafo 14 falou de agradecer às pessoas. O parágrafo 15 diz: acima de tudo, a Jeová. E o jeito é pela oração. Efésios 6:18 fala de toda forma de oração. Muitas vezes eu oro só para pedir: força, saúde, perdão. Tudo isso é certo. Mas o artigo sugere uma pergunta: será que eu lembro de agradecer, ou só peço? Posso começar cada oração agradecendo por alguma coisa daquele dia, antes de fazer os pedidos.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p15">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="4">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 4</span></summary>
+        <ul>
+          <li><b>Nota de estudo.</b> Em Efésios 6:18, “toda forma de” passa a ideia de “diferentes tipos de oração, como orações de agradecimento, de louvor ou para expressar arrependimento”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Efésios 6:18</li><li>nota de estudo: “toda forma de oração” e “em todas as ocasiões”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Efésios 6:18</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/6#study=discover&v=49:6:18" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de rodapé.</b> No Salmo 95:2, “à sua presença” é literalmente “diante da sua face”. Agradecer é chegar perto de Jeová.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Salmo 95:2</li><li>nota de rodapé em “à sua presença”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Salmo 95:2</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/19/95#study=discover&v=19:95:2" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Mais fundo.</b> A Sentinela de fevereiro de 2020 lembra que Ana “passou um bom tempo conversando com seu Pai celestial”. E diz que Jeová “nunca se cansa de nos ouvir”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Filipenses 4:6</li><li>“Deixe Jeová acalmar você” (w20.02 pág. 22 par. 6)</li><li>wol.jw.org: parágrafo 6</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2020, página 21, parágrafo 6</p><p><i>O Guia indica a página 22; no wol, o parágrafo 6 começa no fim da página 21.</i></p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2020286#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> O filho que só liga para a mãe quando precisa de dinheiro. Ela atende, mas fica triste. No dia em que ele liga só para dizer obrigado, o dia dela muda.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem tem insônia pode usar a madrugada para isso: agradecer a Jeová, uma bênção de cada vez, até o sono voltar.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §16 ============================ -->
+  <div class="para" id="par-16">
+    <div class="pnum">§16</div>
+    <div class="ptxt">
+      <p class="qofficial">16. Por que devemos mostrar por ações que somos gratos?</p>
+      <p class="resumo"><span data-n="a56">Mostre por ações que você é grato</span>. Se alguém foi bondoso com você, <span data-n="a57">busque
+  maneiras de mostrar a ela sua gratidão</span>. Quando você faz isso em palavras e em ações, <span data-n="a58">você sente
+  a felicidade que vem de dar</span>. E <span data-n="a59">vai ajudar as pessoas a se sentir amadas e valorizadas</span>.
+  Isso fortalece a amizade.</p>
+      <div class="vtext" data-ref="44:20:35"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p25">ler o §16 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p16">Depois das palavras, as ações. Se alguém foi bondoso comigo, posso procurar um jeito de retribuir. O artigo cita Atos 20:35: há mais felicidade em dar do que em receber. Então quem mostra gratidão com ações também ganha: sente a alegria de dar. E a outra pessoa se sente amada e valorizada. É como a vizinha que devolve a panela com um bolo dentro. A amizade fica mais forte dos dois lados, e todo mundo sai feliz.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p16">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="5">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 5</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de setembro de 2024 diz que Jeová nos criou com uma característica: “nós sentimos muito mais alegria quando fazemos coisas boas por outros do que quando outros fazem coisas boas por nós”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Atos 20:35</li><li>“Faça o bem a outros e seja mais feliz” (w24.09 págs. 26-27)</li><li>wol.jw.org: parágrafo 1</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de setembro de 2024, página 26, parágrafo 1</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2024567#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> As palavras de Jesus em Atos 20:35 “são citadas apenas pelo apóstolo Paulo”. Mas “a ideia que elas transmitem também é encontrada nos Evangelhos”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Atos 20:35</li><li>nota de estudo: “as palavras do Senhor Jesus”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Atos 20:35</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/44/20#study=discover&v=44:20:35" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> O irmão conserta de graça o chuveiro da irmã viúva. No domingo, ela entrega a ele um pote de doce de leite. Ele ri e diz que saiu ganhando.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> A ação não precisa ser grande. Uma muda de planta, um pote de doce caseiro, um bilhete deixado no Salão. O que conta é a pessoa perceber que foi lembrada.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">A panela que volta cheia</p>
+          <p><span class="ptag ontem">Ontem</span> Paulo lembrou as palavras de Jesus: “Há mais felicidade em dar do que em receber.” A nota de estudo diz que essas palavras “são citadas apenas pelo apóstolo Paulo”. <span class="pvs"><span class="scr" data-ref="44:20:35">Atos 20:35</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Quando Dona Lurdes ficou doente, a vizinha levou sopa três dias. Na semana seguinte, Dona Lurdes devolveu a panela com um bolo de fubá dentro. As duas ficaram felizes.</p>
+          <p class="pigual"><b>O que é igual:</b> Retribuir a bondade também é dar. E quem dá sente a felicidade de que Jesus falou.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Atos 20:35</li></ol><p class="citar"><b>Para citar:</b> Atos 20:35</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/44/20#v=44:20:35" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Atos 20:35</li><li>nota de estudo: “as palavras do Senhor Jesus”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Atos 20:35</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/44/20#study=discover&v=44:20:35" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §17-18 ============================ -->
+  <div class="para" id="par-17">
+    <div class="pnum">§17-18</div>
+    <div class="ptxt">
+      <p class="qofficial">17-18. Como podemos mostrar por ações que somos gratos a Jeová? (Romanos 12:1)</p>
+      <p class="resumo">A gratidão por tudo o que Jeová faz <span data-n="a60">nos motiva a dar nosso melhor para ele</span>. O que podemos
+  dar? <span data-n="a61">Podemos apresentar o nosso “corpo como sacrifício vivo”</span>. A nota de estudo explica que
+  esse sacrifício <span data-n="a62">inclui a mente, o coração e a força da pessoa</span>. <span data-n="a63">A gratidão
+  nos motivou a dedicar nossa vida a Jeová e nos batizar</span>. E continuamos usando nosso tempo, energia e recursos:
+  lemos a Bíblia, pregamos, vamos às reuniões e participamos, e <span data-n="a64">fazemos donativos para apoiar a obra
+  do Reino</span>. <span data-n="a65">Trabalhar de toda a alma para Jeová</span> é uma forma de mostrar gratidão.</p>
+      <div class="vtext leia" data-ref="45:12:1"></div>
+      <div class="vtext" data-ref="19:1:2-3"></div>
+      <div class="vtext" data-ref="47:8:4"></div>
+      <div class="vtext" data-ref="58:10:24-25"></div>
+      <div class="vtext" data-ref="58:13:15"></div>
+      <div class="vtext" data-ref="51:3:23-24"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p26">ler o §17 no jw.org</a> &middot; <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p27">ler o §18 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p17-18">O parágrafo 16 falou de ações com as pessoas. Os parágrafos 17 e 18 falam de ações para Jeová. Romanos 12:1 diz para apresentar o corpo como sacrifício vivo. A nota de estudo explica que isso inclui a mente, o coração e a força, todos os dias. Na prática, é ler a Bíblia, pregar, ir às reuniões e comentar, e fazer donativos. Colossenses 3:23 diz para fazer tudo de toda a alma. Jeová não pede mais do que posso dar, mas pede o meu melhor.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p17-18">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="5">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 5</span></summary>
+        <ul>
+          <li><b>Nota de estudo citada no artigo.</b> Na Lei, cada animal sacrificado “podia ser oferecido uma única vez”. O sacrifício dos cristãos é vivo: eles apresentam todo o seu ser “de forma contínua”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Romanos 12:1</li><li>nota de estudo: “Portanto” e “apresentem o seu corpo”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Romanos 12:1</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/45/12#study=discover&v=45:12:1" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mesma nota.</b> A partir do capítulo 12, Paulo incentiva os cristãos “a serem gratos e a mostrarem sua fé e gratidão por serem obedientes a Deus”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Romanos 12:1</li><li>nota de estudo: “Portanto” e “apresentem o seu corpo”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Romanos 12:1</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/45/12#study=discover&v=45:12:1" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de 15/10/1997 explica que servir de toda a alma “significa fazer tudo o que a nossa alma consegue fazer”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Colossenses 3:23</li><li>“Jeová aprecia serviço prestado de toda a alma” (w97 15/10 págs. 13-18)</li><li>wol.jw.org: parágrafo 4</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de outubro de 1997, página 13, parágrafo 4</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1997764#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A mesma revista: “o que importa para Jeová não é que você faça tanto quanto outro, mas que faça o que você mesmo”, a sua alma, pode fazer.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Colossenses 3:23</li><li>“Jeová aprecia serviço prestado de toda a alma” (w97 15/10 págs. 13-18)</li><li>wol.jw.org: parágrafo 12</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de outubro de 1997, página 15, parágrafo 12</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1997764#h=16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> A Sentinela de 15/10/1997 lembra que, por causa da “saúde fraca” ou da “idade avançada”, alguns talvez se achem “mais fracos”. Mas Jeová “preza nosso serviço dentro das nossas limitações”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Colossenses 3:23</li><li>“Jeová aprecia serviço prestado de toda a alma” (w97 15/10 págs. 13-18)</li><li>wol.jw.org: parágrafo 11</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de outubro de 1997, página 15, parágrafo 11</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1997764#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Sacrifício de uma vez, sacrifício todo dia</p>
+          <p><span class="ptag ontem">Ontem</span> A nota de estudo de Romanos 12:1 explica que, na Lei, os israelitas ofereciam animais mortos, e assim “cada sacrifício podia ser oferecido uma única vez”. E alguns eram “inaceitáveis, como os de animais mancos ou com outros defeitos graves”. <span class="pvs"><span class="scr" data-ref="45:12:1">Romanos 12:1</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Dona Aparecida não consegue mais pregar de casa em casa. Mas toda manhã lê o texto do dia, liga para duas irmãs, escreve cartas e comenta na reunião pelo telefone. Parece pouco para alguns. É o melhor dela.</p>
+          <p class="pigual"><b>O que é igual:</b> Jeová não quer um sacrifício de vez em quando. Quer o nosso melhor, todos os dias, do jeito que a nossa força permite.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Romanos 12:1</li><li>nota de estudo: “Portanto” e “apresentem o seu corpo”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Romanos 12:1</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/45/12#study=discover&v=45:12:1" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+        <div class="pitem">
+          <p class="ptit">As duas moedinhas da viúva</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de 15/10/1997 lembra que a viúva deu “tudo o que tinha”, e que sua contribuição “quase não tinha nenhum valor material”. E completa: “Aos olhos de Deus, porém, era inestimável!” <span class="pvs"><span class="scr" data-ref="41:12:42-44">Marcos 12:42-44</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> A irmã aposentada dobra uma nota pequena e põe na caixa de donativos do Salão, sem ninguém ver. No mês seguinte, faz de novo.</p>
+          <p class="pigual"><b>O que é igual:</b> Jeová não mede pelo valor. Ele olha o coração de quem dá o melhor que tem.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Colossenses 3:23</li><li>“Jeová aprecia serviço prestado de toda a alma” (w97 15/10 págs. 13-18)</li><li>wol.jw.org: parágrafo 17</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de outubro de 1997, página 17, parágrafo 17</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1997764#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §19 ============================ -->
+  <div class="para" id="par-19">
+    <div class="pnum">§19</div>
+    <div class="ptxt">
+      <p class="qofficial">19. Por que você está decidido a continuar mostrando que é grato?</p>
+      <p class="resumo"><span data-n="a66">Vivemos num mundo cheio de ingratidão, mas nós temos todos os motivos para mostrar que somos
+  gratos</span>. <span data-n="a67">A gratidão nos ajuda a ser mais felizes, diminui a ansiedade e, o mais importante,
+  fortalece nossa amizade com Jeová</span>. Por isso estamos decididos a mostrar gratidão em palavras e ações. E então
+  <span data-n="a68">nosso Deus também vai mostrar que é grato</span> e vai nos recompensar com inúmeras bênçãos.</p>
+      <div class="vtext" data-ref="19:106:1"></div>
+      <div class="vtext" data-ref="58:11:6"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Mostre-que-voc%C3%AA-%C3%A9-grato-Por-que-e-como/#p28">ler o §19 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p19">O artigo começou falando de um mundo ingrato e termina com uma decisão. Lembrando os motivos: a gratidão me deixa mais feliz, diminui a ansiedade e, o mais importante, me aproxima de Jeová. Por isso quero continuar agradecendo, com palavras e com ações. E o último parágrafo tem uma frase bonita: o nosso Deus também vai mostrar que é grato. Hebreus 11:6 diz que ele recompensa quem o busca. Jeová nunca esquece o que fazemos por ele.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p19">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="5">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 5</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de 1.º/11/2013: “A pessoa que acha que Deus é insensível, ingrato e mesquinho não conhece o Deus da Bíblia.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Hebreus 11:6</li><li>“‘O recompensador dos que seriamente o buscam’” (w13 1/11 pág. 11)</li><li>wol.jw.org: parágrafo “Segunda, ‘temos de crer que’ Deus é ‘o recompensador’”</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 1.º de novembro de 2013, página 11</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2013807#h=6" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de dezembro de 2016: “Para nós, o que fazemos para Jeová pode parecer pouco, mas ele sempre recompensa tudo o que fazemos com fé e amor.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Hebreus 11:6</li><li>“Jeová vai recompensar você!” (w16.12 págs. 24-28)</li><li>wol.jw.org: parágrafo 16</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de dezembro de 2016, página 28, parágrafo 16</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2016923#h=28" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Hebreus 6:10.</b> “Deus não é injusto para se esquecer da sua obra e do amor que vocês mostraram ao nome dele.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Hebreus 6:10</li></ol><p class="citar"><b>Para citar:</b> Hebreus 6:10</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/58/6#v=58:6:10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em Colossenses 3:24, a nota lembra que a Bíblia descreve Jeová como “aquele que recompensa seus servos fiéis por suas ações”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Colossenses 3:24</li><li>nota de estudo: “é de Jeová que receberão a herança como recompensa”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Colossenses 3:24</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/51/3#study=discover&v=51:3:24" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> A Sentinela de dezembro de 2016 conta de Paula, de 70 anos, com uma doença séria na coluna. Ela diz: “Eu prego por telefone e dou testemunho informal.” E anota textos num caderno que chama de “Meu caderno de sobrevivência”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Hebreus 11:6</li><li>“Jeová vai recompensar você!” (w16.12 págs. 24-28)</li><li>wol.jw.org: parágrafo 19</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de dezembro de 2016, página 28, parágrafo 19</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2016923#h=31" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+
+  <section class="pontes" id="pontes">
+    <h2 class="sect">Ontem e hoje</h2>
+    <p class="rsub">O que o artigo e a Bíblia contam, ao lado de uma cena dos nossos dias. Toque no § para ir ao parágrafo, onde estão a ponte completa e a fonte de cada lado.</p>
+    <p class="rsub"><b>Lembrete:</b> o lado “ontem” vem das publicações e pode ser citado. O lado “hoje” é ilustração desta preparação: use como exemplo seu, não como publicação.</p>
+    <div class="prow"><a class="pnum2" href="#par-5">§5</a><div><p class="ptit">Um banquete de verduras</p><p><span class="ptag ontem">Ontem</span> A pessoa alegre de coração vive num contínuo banquete.</p><p><span class="ptag hoje">Hoje</span> O arroz com feijão de domingo, com os netos e sem briga.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-6">§6</a><div><p class="ptit">Ana orou com calma</p><p><span class="ptag ontem">Ontem</span> Ana passou um bom tempo orando; Paulo pediu orações de agradecimento.</p><p><span class="ptag hoje">Hoje</span> Seu Valdir agradecendo na sala de espera do posto.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-7">§7</a><div><p class="ptit">A sombra que muda de lugar</p><p><span class="ptag ontem">Ontem</span> Jeová não muda como as sombras.</p><p><span class="ptag hoje">Hoje</span> A cadeira arrastada atrás da sombra da mangueira.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-8">§8</a><div><p class="ptit">Tesouro em pote de barro</p><p><span class="ptag ontem">Ontem</span> Tesouro levado em vaso de barro barato.</p><p><span class="ptag hoje">Hoje</span> As joias da avó guardadas na lata de biscoito.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-9">§9-10</a><div><p class="ptit">Davi olhava as estrelas</p><p><span class="ptag ontem">Ontem</span> Davi maravilhado com o céu estrelado.</p><p><span class="ptag hoje">Hoje</span> Seu Geraldo contando as bênçãos na varanda à noite.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-14">§14</a><div><p class="ptit">Anciãos que também trabalhavam</p><p><span class="ptag ontem">Ontem</span> Os anciãos trabalhavam e ainda cuidavam da congregação.</p><p><span class="ptag hoje">Hoje</span> O ancião que sai do serviço e vai visitar a irmã viúva.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-16">§16</a><div><p class="ptit">A panela que volta cheia</p><p><span class="ptag ontem">Ontem</span> Há mais felicidade em dar do que em receber.</p><p><span class="ptag hoje">Hoje</span> A panela de sopa devolvida com um bolo de fubá.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-17">§17-18</a><div><p class="ptit">Sacrifício de uma vez, sacrifício todo dia</p><p><span class="ptag ontem">Ontem</span> O sacrifício da Lei era de uma vez só.</p><p><span class="ptag hoje">Hoje</span> Dona Aparecida dando o melhor dela todos os dias.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-17">§17-18</a><div><p class="ptit">As duas moedinhas da viúva</p><p><span class="ptag ontem">Ontem</span> As duas moedinhas da viúva, inestimáveis para Deus.</p><p><span class="ptag hoje">Hoje</span> A nota pequena dobrada na caixa de donativos.</p></div></div>
+  </section>
+
+  <h2 class="sect">Como responderia?</h2>
+
+  <div class="qblock">
+    <p class="qtext">Por que devemos ser gratos?</p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="r1">Porque a ingratidão faz mal e tira a alegria. A pessoa grata olha para o que é bom e tem sempre um banquete. Agradecer em oração diminui a ansiedade e traz a paz de Deus. E, o mais importante, pensar em tudo o que Jeová nos deu sem merecermos nos aproxima dele.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="r1">voltar ao comentário base</button></p>
+      </div>
+  </div>
+
+  <div class="qblock">
+    <p class="qtext">Como você pode desenvolver gratidão?</p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="r2">Parando para pensar nas bênçãos. Primeiro, as do passado: lembrar como Jeová me deu força numa perda, numa doença ou numa oposição. Depois, as de hoje: de manhã ou à noite, anotar as bênçãos espirituais e as físicas, como o irmão João fazia. E reparar em cada gesto de bondade dos irmãos, até os pequenos.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="r2">voltar ao comentário base</button></p>
+      </div>
+  </div>
+
+  <div class="qblock">
+    <p class="qtext">Como você pode mostrar que é grato?</p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="r3">Por palavras e por ações. Dizendo muito obrigado como hábito, mandando uma mensagem ao ancião que ajudou e à esposa dele, e fazendo orações de agradecimento, não só de pedidos. Retribuindo a bondade que recebo. E dando a Jeová o meu melhor: leitura da Bíblia, reuniões, pregação e donativos, de toda a alma.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="r3">voltar ao comentário base</button></p>
+      </div>
+  </div>
+
+
+  <section class="runsheet" id="roteiro">
+    <h2 class="sect">Roteiro de 60 minutos</h2>
+    <p class="rsub">Estudo de A Sentinela, 19 parágrafos e 16 perguntas, mais 3 de revisão. Os tempos são referência.</p>
+    <div class="rs">
+      <div class="rsrow"><div class="t">0:00<span>3 min</span></div><div>
+        <h4>Cântico 46 e oração</h4><p>“Obrigado, Jeová!”.</p></div></div>
+      <div class="rsrow"><div class="t">3:00<span>2 min</span></div><div>
+        <h4>Texto base e objetivo</h4>
+        <p>Leia <span class="scr" data-ref="51:3:15">Colossenses 3:15</span>. Destaque: não basta sentir gratidão, é
+        preciso mostrar. Três perguntas: por quê, como desenvolver e como mostrar.</p></div></div>
+      <div class="rsrow"><div class="t">5:00<span>7 min</span></div><div>
+        <h4>§§1 a 3, João e o mundo ingrato</h4><p>Peça um comentário sobre a primeira imagem: o irmão idoso, o caderno
+        e a oração (§1). O mundo ingrato de <span class="scr" data-ref="55:3:1-2">2 Timóteo 3:1, 2</span> (§2). As três
+        perguntas (§3).</p></div></div>
+      <div class="rsrow"><div class="t">12:00<span>11 min</span></div><div>
+        <h4>§§4 a 7, por que ser gratos</h4>
+        <p>O aflito e o banquete de <span class="scr" data-ref="20:15:15">Provérbios 15:15</span> (§§4 e 5). Leia
+        <span class="scr" data-ref="50:4:6-7">Filipenses 4:6, 7</span> (§6) e
+        <span class="scr" data-ref="59:1:17">Tiago 1:17</span> (§7).</p></div></div>
+      <div class="rsrow"><div class="t">23:00<span>12 min</span></div><div>
+        <h4>§§8 a 12, como desenvolver gratidão</h4>
+        <p>Leia <span class="scr" data-ref="47:4:7">2 Coríntios 4:7</span> e a nota de estudo (§8). As bênçãos de cada dia
+        e a segunda imagem (§§9 e 10). O abraço no cântico (§§11 e 12).</p></div></div>
+      <div class="rsrow"><div class="t">35:00<span>9 min</span></div><div>
+        <h4>§§13 a 15, mostrar com palavras</h4>
+        <p><span class="scr" data-ref="51:3:17">Colossenses 3:17</span>: palavras e ações (§13). A terceira imagem e o
+        agradecimento aos anciãos e às esposas (§14). As orações de agradecimento (§15).</p></div></div>
+      <div class="rsrow"><div class="t">44:00<span>9 min</span></div><div>
+        <h4>§§16 a 19, mostrar com ações</h4>
+        <p>Felicidade em dar (§16). Leia <span class="scr" data-ref="45:12:1">Romanos 12:1</span> e a nota de estudo
+        (§§17 e 18). Jeová também mostra que é grato (§19).</p></div></div>
+      <div class="rsrow"><div class="t">53:00<span>4 min</span></div><div>
+        <h4>Como responderia?</h4><p>Uma resposta curta para cada pergunta de revisão.</p></div></div>
+      <div class="rsrow"><div class="t">57:00<span>3 min</span></div><div>
+        <h4>Encerramento e cântico 139</h4><p>“Imagine a si mesmo no Paraíso”.</p></div></div>
+    </div>
+    <div class="rstips">
+      <h4>Se o tempo apertar</h4>
+      <p><b>Pode encurtar:</b> §3, §12 e §16.</p>
+      <p><b>Não pode faltar:</b> o exemplo de João e a primeira imagem (§1), Filipenses 4:6, 7 (§6), 2 Coríntios 4:7
+      (§8), a lista de bênçãos (§§9 e 10), a pergunta sobre as nossas orações (§15) e Romanos 12:1 (§§17 e 18).</p>
+    </div>
+  </section>
+
+  <section class="wrapup" id="resumo">
+    <h2 class="sect">Resumo: os pontos altos deste estudo</h2>
+    <h3 class="sub">O caminho que percorremos</h3>
+    <ol class="recap">
+      <li data-step="1"><b>Um mundo ingrato.</b> João agradecia tudo e era feliz; nós precisamos mostrar gratidão. <em>§1 a §3</em></li>
+      <li data-step="2"><b>Por que ser gratos.</b> Mais alegria, menos ansiedade e mais perto de Jeová. <em>§4 a §7</em></li>
+      <li data-step="3"><b>Como desenvolver gratidão.</b> Pensar nas bênçãos de ontem, de hoje e na bondade dos irmãos. <em>§8 a §12</em></li>
+      <li data-step="4"><b>Mostrar com palavras.</b> Obrigado, mensagens e orações de agradecimento. <em>§13 a §15</em></li>
+      <li data-step="5"><b>Mostrar com ações.</b> Retribuir e dar a Jeová o nosso melhor. <em>§16 a §19</em></li>
+    </ol>
+    <h3 class="sub">Os sete pontos altos</h3>
+    <ol class="highs">
+      <li>Mesmo fraco e dependente, João era feliz porque agradecia tudo.</li>
+      <li>Num mundo ingrato, não basta sentir gratidão: é preciso mostrar.</li>
+      <li>Quem é alegre de coração tem sempre um banquete; quem agradece em oração recebe a paz de Deus.</li>
+      <li>Tudo o que temos de bom vem de Jeová, por amor e não por merecimento.</li>
+      <li>Olhar para trás mostra que o poder além do normal foi de Jeová.</li>
+      <li>Dizer obrigado, escrever para quem ajudou e agradecer a Jeová antes de pedir.</li>
+      <li>Dar a Jeová o nosso melhor, de toda a alma; e ele também mostra que é grato.</li>
+    </ol>
+    <h3 class="sub">Três frases para o encerramento</h3>
+    <ul class="closing">
+      <li>“Gratidão guardada não chega a ninguém.”</li>
+      <li>“O banquete não está na mesa cara, está no coração grato.”</li>
+      <li>“Jeová nunca esquece o que fazemos por ele.”</li>
+    </ul>
+  </section>
+
+<section class="backup" id="backup">
+    <h2 class="sect">Suas respostas</h2>
+    <p class="bkp-txt">Cada campo já vem com um comentário pronto. O que você ajustar fica salvo automaticamente
+    <b>neste navegador, neste aparelho</b>. Para levar para outro aparelho, baixe o arquivo aqui e carregue no outro
+    lado.</p>
+    <p class="bkp-status" id="backupStatus"></p>
+    <div class="bkp-acoes">
+      <button class="btn" type="button" id="backupSave">Baixar minhas respostas</button>
+      <button class="btn" type="button" id="backupLoad">Carregar de um arquivo</button>
+      <input type="file" id="backupFile" accept="application/json,.json" hidden>
+    </div>
+    <p class="bkp-nota">O arquivo é um .json com os seus comentários e as anotações marcadas como vistas.</p>
+  </section>
+
+  <div class="colophon">
+    <p>Preparação baseada no artigo de estudo “Mostre que você é grato: por que e como?”, A Sentinela, edição de estudo
+    de outubro de 2026, para a semana de 7 a 13 de dezembro de 2026. Complementos tirados do Guia de Pesquisa, das notas
+    de estudo e das notas de rodapé da Tradução do Novo Mundo; cada um mostra o caminho da fonte no botão “de onde veio”.
+    Bíblia: Tradução do Novo Mundo (edição de estudo), extraída do JW Library.</p>
+    <p>Os resumos, os comentários base, as ilustrações, as anotações e o roteiro são notas de preparação pessoal, não
+    material publicado pelas Testemunhas de Jeová. O artigo, as imagens e o texto da Bíblia são propriedade da Watch
+    Tower Bible and Tract Society.</p>
+  </div>
+
+</main>
+
+<dialog class="sheet" id="sheet" aria-label="Anotação">
+  <div class="sheet-box" id="sheetBox"></div>
+</dialog>
+
+<dialog class="drawer" id="drawer" aria-label="Roteiro de anotações">
+  <div class="drawer-box">
+    <div style="display:flex;align-items:flex-start;gap:.6rem">
+      <div>
+        <h3>Roteiro</h3>
+        <p class="hint">Todas as anotações, agrupadas por tipo. Clique para abrir e rolar até o trecho.</p>
+      </div>
+      <button class="sheet-close" type="button" id="drawerClose" aria-label="Fechar" style="margin-left:auto">&#10005;</button>
+    </div>
+    <div id="drawerList"></div>
+  </div>
+</dialog>
+
+<script src="assets/js/verses.js?v=4"></script>
+<script src="assets/js/notes.js?v=4"></script>
+<script src="assets/js/app.js?v=4"></script>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
+</body>
+</html>
