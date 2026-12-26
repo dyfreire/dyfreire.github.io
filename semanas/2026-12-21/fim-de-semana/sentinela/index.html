@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Com bons amigos podemos resistir</title>
+<meta name="description" content="Preparação do estudo de A Sentinela de outubro de 2026, semana de 21 a 27 de dezembro, com comentário base de cerca de 40 segundos em cada pergunta, ilustrações, complementos do Guia de Pesquisa e o caminho de cada fonte.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A4%9D%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
+<style>
+  /* Pontes "Ontem e hoje" */
+  details.ponte{margin-top:.6rem;border:1px solid var(--c-hoje);border-left:4px solid var(--c-hoje);border-radius:2px;background:var(--card)}
+  details.ponte>summary{cursor:pointer;list-style:none;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--c-hoje);padding:.5rem .7rem}
+  details.ponte>summary::-webkit-details-marker{display:none}
+  details.ponte>summary::before{content:"+";display:inline-block;width:1rem}
+  details.ponte[open]>summary::before{content:"\2212"}
+  .pitem{padding:.2rem .9rem .8rem;border-top:1px dashed var(--rule)}
+  .pitem:first-of-type{border-top:0}
+  .pitem p{font-family:var(--f-read);font-size:.98rem;line-height:1.5;margin:.35rem 0}
+  .ptit{font-family:var(--f-ui)!important;font-weight:700;color:var(--ink);margin-top:.6rem!important}
+  .ptag{display:inline-block;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;padding:.08rem .45rem;border-radius:999px;margin-right:.25rem;vertical-align:.1em}
+  .ptag.ontem{background:var(--card-alt);color:var(--c-pesquisa);border:1px solid var(--c-pesquisa)}
+  .ptag.hoje{background:var(--card-alt);color:var(--c-hoje);border:1px solid var(--c-hoje)}
+  .pigual{color:var(--ink-soft)}
+  .pvs{font-family:var(--f-ui);font-size:.85rem}
+  .pontes{margin-top:3rem;scroll-margin-top:5rem}
+  .prow{display:grid;grid-template-columns:3.6rem 1fr;gap:0 .9rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
+  .prow p{margin:.2rem 0;font-size:.95rem}
+  .pnum2{font-family:var(--f-mono);font-size:.85rem;color:var(--c-hoje);text-decoration:none;padding-top:.6rem}
+  /* Rastro da fonte: "de onde veio" em cada adicional e em cada anotação de pesquisa */
+  details.rastro{margin:.45rem 0 .1rem;border:1px dashed var(--rule-strong);border-radius:10px;padding:.3rem .75rem;font-family:var(--f-ui);font-size:.82rem;background:var(--card)}
+  details.rastro summary{cursor:pointer;color:var(--c-pesquisa);font-weight:500}
+  details.rastro ol{margin:.45rem 0 .25rem 1.15rem;padding:0;color:var(--ink-soft)}
+  details.rastro ol li{margin:.1rem 0;list-style:decimal}
+  details.rastro ol li::marker{color:var(--ink-faint)}
+  details.rastro p{margin:.25rem 0}
+  details.rastro .citar{color:var(--ink)}
+  details.rastro a{color:var(--c-scr)}
+  .pessoal{display:inline-block;margin:.4rem 0 .1rem;padding:.12rem .55rem;border-radius:999px;font-family:var(--f-ui);font-size:.74rem;color:var(--ink-faint);background:var(--card-alt);border:1px solid var(--rule)}
+  .followup li details.rastro + .pessoal{margin-left:.4rem}
+  /* Subtítulos do artigo e quadro */
+  h2.subtit{font-family:var(--f-ui);font-size:.92rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-soft);margin:2.4rem 0 .4rem;padding-top:1rem;border-top:2px solid var(--rule-strong)}
+  h2.subtit .jwlink{font-size:.72rem;letter-spacing:0;text-transform:none;margin-left:.4rem}
+  aside.quadro{margin:1rem 0;padding:.9rem 1.1rem;border:1px solid var(--c-jeova);border-left:5px solid var(--c-jeova);border-radius:4px;background:var(--card)}
+  aside.quadro .qtit{font-family:var(--f-ui);font-weight:700;margin:0 0 .4rem}
+  aside.quadro p,aside.quadro li{font-family:var(--f-read);font-size:.98rem;line-height:1.5}
+  aside.quadro ul{margin:.4rem 0 .4rem 1.1rem;padding:0}
+  aside.quadro .qnota{font-size:.85rem;color:var(--ink-soft)}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1e40af">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estudos">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">A Sentinela, out. 2026 &middot; 21/12 a 27/12<b>Com bons amigos podemos resistir</b></div>
+    <span class="progress" id="progress"></span>
+    <button class="btn" type="button" id="guideBtn" aria-pressed="true">Cores</button>
+    <button class="btn" type="button" id="routeBtn">Anotações</button>
+    <button class="btn" type="button" id="ansBtn" aria-pressed="false">Adicionais</button>
+    <a class="btn" href="#pontes">Pontes</a>
+    <a class="btn" href="#roteiro">60 min</a>
+    <a class="btn" href="#resumo">Resumo</a>
+    <button class="btn" type="button" id="themeBtn">Tema</button>
+    <button class="btn" type="button" id="resetBtn" title="Limpar marcas de visto">Zerar</button>
+  </div>
+</header>
+
+<section class="guide" id="guide">
+  <div class="guide-in">
+    <h2>Guia de cores, clique para ligar ou desligar cada tipo</h2>
+    <div class="guide-grid" id="guideGrid"></div>
+    <p class="guide-note">
+      Cada trecho colorido abre uma anotação. Os <b>textos bíblicos</b> vêm do seu JW Library (Tradução do Novo
+      Mundo, edição de estudo), e as referências <span class="scr" data-ref="21:4:12">sublinhadas assim</span> abrem o
+      texto completo. Em cada pergunta, o campo já vem com um <b>comentário base de cerca de 40 segundos</b>, ligado aos parágrafos anteriores, em linguagem
+      simples. O bloco <b>Adicional</b> traz ilustrações, outro ângulo e o Guia de Pesquisa. Cada complemento tem o
+      botão <b>📍 de onde veio</b>, com o caminho da fonte, a frase pronta para citar e o link do wol.jw.org. O que foi
+      criado na preparação leva a etiqueta <span class="pessoal">Preparação pessoal: não citar como publicação</span>.
+    </p>
+  </div>
+</section>
+
+<main>
+
+  <a class="backlink" href="../../../../">&larr; Calendário das reuniões</a>
+  <p class="chapter-eyebrow">Artigo de estudo &middot; Semana de 21 a 27 de dezembro de 2026</p>
+  <h1>Com bons amigos ‘podemos resistir’</h1>
+  <figure class="hero">
+    <img src="assets/img/capa.jpg" alt="Daniel, Sadraque, Mesaque e Abednego fortalecendo uns aos outros em Babilônia.">
+  </figure>
+  <div class="factbox">
+    <p><b>Texto base:</b> “Alguém pode vencer a um que está só, mas dois juntos podem resistir ao agressor.” (<span class="scr" data-ref="21:4:12">Eclesiastes 4:12</span>)</p>
+    <p><b>Cânticos:</b> 135, “Seja sábio, meu filho” (abertura) e 161, “Fazer tua vontade é o meu prazer” (encerramento)</p>
+    <p><b>Objetivo do artigo:</b> ter verdadeiros amigos pode ajudar os jovens a continuar leais a Jeová.</p>
+    <p><b>Ponto principal:</b> o mundo tem ideias erradas sobre amizade. Jeová quer que a gente escolha amigos que nos
+    ajudem a ser leais a ele. Daniel teve os pais, o exemplo de Jeremias e três amigos fiéis, e com eles resistiu às
+    tentações e enfrentou um desafio impossível. Quando ficou sozinho na cova dos leões, o melhor Amigo dele, Jeová, o salvou.</p>
+    <p><b>Cinco partes</b>, uma para cada subtítulo: escolher servir a Jeová (§§1 a 8), as tentações (§§9 a 12), os desafios
+    que parecem impossíveis (§§13 a 15), o Amigo que sempre está ao nosso lado (§§16 a 18) e amigos para toda a vida
+    (§§19 e 20). A <b>nota a</b>, no §2, explica que Eclesiastes 4:9-12 fala principalmente do valor da amizade. No título
+    do quadro do §18, o travessão foi trocado por dois-pontos nesta cópia.</p>
+    <p class="src">Cada parágrafo traz o <b>conteúdo resumido</b>, com as frases citadas do artigo, os <b>textos
+    bíblicos escritos</b> e um comentário pronto. O texto oficial completo está no
+    <a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/">jw.org</a>
+    e no JW Library: cada parágrafo tem um link direto.</p>
+  </div>
+  <section class="trio" aria-label="As três perguntas de revisão">
+    <p class="trio-h">Como responderia? Como verdadeiros amigos podem nos ajudar quando . . .</p>
+    <a class="trio-card" href="#par-9" style="--tc: var(--s2)">
+      <span class="trio-n">1 &middot; Tentações</span>
+      <b>. . . enfrentamos tentações?</b>
+      <span class="trio-d">Ajudam a tomar a decisão certa e a ser fiel no mínimo, como Daniel e os três amigos.</span>
+      <span class="trio-p">§§ 9 a 12</span>
+    </a>
+    <a class="trio-card" href="#par-13" style="--tc: var(--s3)">
+      <span class="trio-n">2 &middot; O impossível</span>
+      <b>. . . passamos por desafios que parecem impossíveis?</b>
+      <span class="trio-d">Oram por nós e com a gente; não enfrentamos sozinhos.</span>
+      <span class="trio-p">§§ 13 a 15</span>
+    </a>
+    <a class="trio-card" href="#par-16" style="--tc: var(--s4)">
+      <span class="trio-n">3 &middot; Sozinhos</span>
+      <b>. . . nos sentimos sozinhos?</b>
+      <span class="trio-d">Jeová, o melhor Amigo, está do nosso lado onde quer que estejamos.</span>
+      <span class="trio-p">§§ 16 a 18</span>
+    </a>
+  </section>
+
+  <aside class="direction" id="direcao" aria-label="Direção do estudo">
+    <h2>Para onde este estudo quer levar</h2>
+    <p class="dsub">O artigo começa com as ideias do mundo sobre amizade, segue a vida de Daniel, de adolescente em
+    Babilônia até idoso na cova dos leões, e termina mostrando por que precisamos de bons amigos e de Jeová como o melhor
+    deles. O número da etapa aparece ao lado de cada parágrafo.</p>
+    <ol class="steps" id="stepsList"></ol>
+    <p class="dnote"><b>Em uma frase:</b> com amigos que amam a Jeová, resistimos às tentações e aos desafios; e,
+    quando não houver ninguém por perto, Jeová, o nosso melhor Amigo, continua do nosso lado.</p>
+  </aside>
+
+  <!-- ============================ §1 ============================ -->
+  <div class="para" id="par-1">
+    <div class="pnum">§1</div>
+    <div class="ptxt">
+      <p class="qofficial">1. O que muitos jovens que não conhecem a Jeová pensam sobre ter amigos?</p>
+      <p class="resumo"><span data-n="a1">NÓS, Testemunhas de Jeová, sabemos muito bem do esforço que precisamos fazer para continuar fiéis a
+  Jeová</span>. Isso envolve <span data-n="a2">lutar contra o ponto de vista do mundo sobre amizades</span>. Alguns jovens
+  acham que <span data-n="a3">o mais importante é a quantidade de amigos, mesmo que sejam amizades superficiais</span>.
+  Outros acham que <span data-n="a4">apenas quem tem a mesma idade que eles consegue entender o que eles passam</span>. E
+  ainda outros <span data-n="a5">acham que não precisam de amigo nenhum</span>. O que Jeová e Jesus pensam sobre ter
+  amigos?</p>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p7">ler o §1 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p1">O artigo começa lembrando que a gente luta todo dia para continuar fiel a Jeová, e parte dessa luta é sobre amizade. O mundo tem três ideias erradas. Uma: quanto mais amigos, melhor, mesmo que a amizade seja rasa. Outra: só quem tem a minha idade me entende. E a terceira: não preciso de amigo nenhum. Os jovens ouvem isso na escola e nas redes sociais. Por isso o artigo pergunta o que Jeová e Jesus pensam sobre ter amigos. É a opinião deles que importa.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p1">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de fevereiro de 2025 lembra que vivemos em “tempos críticos, difíceis de suportar”, e que isso pode nos fazer sentir isolados. E conclui: “Mas não precisamos enfrentar nossos problemas sozinhos.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 17:17</li><li>“Como ser um verdadeiro amigo?” (w25.02 págs. 28-29)</li><li>wol.jw.org: 1.º parágrafo</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2025, página 28</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2025295#h=2" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Rafael tem 15 anos e 800 seguidores no celular. Quando o avô dele ficou internado, ninguém dali mandou uma mensagem. Quem foi ao hospital foi um irmão de 60 anos da congregação.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> O jovem pode achar que só gente da idade dele o entende. Você, que já tem cabelo branco, pode mostrar o contrário: pergunte como foi a semana dele na escola e escute com calma.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §2 ============================ -->
+  <div class="para" id="par-2">
+    <div class="pnum">§2</div>
+    <div class="ptxt">
+      <p class="qofficial">2. (a) Que tipo de amigos Jesus escolheu? (b) De acordo com Eclesiastes 4:9-12, por que é importante ter o tipo certo de amigos?</p>
+      <p class="resumo"><span data-n="a6">Jeová quer que a gente escolha amigos que vão nos ajudar a continuar leais a ele</span>. Jesus escolheu
+  amigos assim. Pouco antes de morrer, elogiou seus apóstolos fiéis: <span data-n="a7">“Vocês são os que ficaram comigo nas
+  minhas provações.”</span> <span data-n="a8">Um verdadeiro amigo é aquele que continua do nosso lado não só quando as coisas
+  estão indo bem, mas também em “tempos de aflição”</span>. Eclesiastes 4:9-12 mostra que <span data-n="a9">um amigo de
+  verdade nos motiva a fazer o que é certo e nos apoia quando ficamos pra baixo</span>. Com amigos assim,
+  <span data-n="a10">podemos “resistir” a qualquer ameaça espiritual</span>. E fazendo coisas para Jeová juntos, temos
+  <span data-n="a11">amizades que vão durar para sempre</span>.</p>
+      <div class="vtext" data-ref="42:22:28"></div>
+      <div class="vtext" data-ref="20:17:17"></div>
+      <div class="vtext leia" data-ref="21:4:9-12"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p8">ler o §2 no jw.org</a> &middot; <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p41">ler a nota a no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p2">Jesus escolheu amigos que ficaram do lado dele nas provações, e chamou os apóstolos de amigos. Provérbios 17:17 diz que o verdadeiro amigo se torna um irmão em tempos de aflição. E Eclesiastes 4 mostra o que um amigo faz: se um cai, o outro ajuda a levantar. Ele nos motiva a fazer o certo e nos apoia quando ficamos pra baixo. Sozinho, a gente é vencido fácil. Juntos, podemos resistir. Por isso não basta ter amigos. Precisa ser o tipo certo de amigo, que nos ajuda a ser leais a Jeová.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p2">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Nota a.</b> O artigo explica: “Embora muitas vezes apliquemos esses versículos ao casamento, a aplicação principal deles é sobre o valor da amizade.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Com bons amigos ‘podemos resistir’”</li><li>nota a (no § 2)</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Com bons amigos ‘podemos resistir’”, nota a (no § 2)</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p41" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> O Estudo Perspicaz explica o cordão tríplice: desfiado, cada fio rompe fácil. Mas os servos de Deus, “como que entrelaçados um com o outro em união de conceito e de objetivo, têm maior força espiritual”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Eclesiastes 4:12</li><li>“Cordão, corda” (it-1 “Cordão, corda” par. 6)</li><li>wol.jw.org: parágrafo “Uso Figurado”</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 1, verbete “Cordão, corda”, página 561</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200001036#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de rodapé.</b> Em Eclesiastes 4:9, “boa recompensa” também pode ser “maior benefício”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Eclesiastes 4:9</li><li>nota de rodapé em “boa recompensa”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Eclesiastes 4:9</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/21/4#study=discover&v=21:4:9" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>João 15:15.</b> Jesus disse aos apóstolos: “Eu os chamo de amigos, porque lhes revelei tudo que ouvi do meu Pai.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>João 15:15</li></ol><p class="citar"><b>Para citar:</b> João 15:15</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/43/15#v=43:15:15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Quem tem um amigo que liga quando a gente falta à reunião, ou que dá a mão na escada do Salão, entende o versículo 10: se um cai, o outro ajuda a levantar.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">O cordão de três fios</p>
+          <p><span class="ptag ontem">Ontem</span> O Estudo Perspicaz explica Eclesiastes 4:12: desfiando-se um cordão tríplice, “é possível romper prontamente cada fio”. Mas os servos de Deus, unidos, “têm maior força espiritual, tal qual é necessária para lidar com oposição”. <span class="pvs"><span class="scr" data-ref="21:4:12">Eclesiastes 4:12</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Na roça, Seu Zé amarrava a porteira com corda de três pernas. O barbante sozinho o boi arrebentava. A corda trançada aguentava o ano inteiro.</p>
+          <p class="pigual"><b>O que é igual:</b> Um fio sozinho rompe fácil. Trançado com outros, aguenta o puxão.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Eclesiastes 4:12</li><li>“Cordão, corda” (it-1 “Cordão, corda” par. 6)</li><li>wol.jw.org: parágrafo “Uso Figurado”</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 1, verbete “Cordão, corda”, página 561</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200001036#h=7" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §3 ============================ -->
+  <div class="para" id="par-3">
+    <div class="pnum">§3</div>
+    <div class="ptxt">
+      <p class="qofficial">3. O que vamos ver neste estudo?</p>
+      <p class="resumo">Se você é jovem, <span data-n="a12">como amigos verdadeiros podem te ajudar a ser leal a Jeová?</span>
+  <span data-n="a13">Como seus pais e outros irmãos espirituais podem ser bons amigos para você?</span>
+  <span data-n="a14">O exemplo do profeta Daniel nos ajuda a responder essas perguntas</span>. Vamos ver como ele enfrentou
+  desafios que pareciam impossíveis e como <span data-n="a15">o melhor Amigo de Daniel, Jeová, o ajudou quando ninguém mais
+  podia fazer isso</span>.</p>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p9">ler o §3 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p3">Depois de ver que precisamos do tipo certo de amigo, o artigo diz o que vamos estudar. Primeiro: como amigos verdadeiros ajudam o jovem a ser leal a Jeová. Segundo: como os pais e os irmãos da congregação podem ser amigos dos jovens. A resposta vem da vida do profeta Daniel. Ele enfrentou desafios que pareciam impossíveis. E, quando ninguém mais podia ajudar, o melhor Amigo dele, Jeová, ajudou. Então o estudo não é só para os jovens. É para os pais e para todos nós.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p3">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de agosto de 2023 diz: “Quando era jovem, com certeza Daniel aprendeu com o exemplo dos pais dele.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:8</li><li>“Aprenda com o exemplo de Daniel” (w23.08 págs. 2-7)</li><li>wol.jw.org: parágrafo 6</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de agosto de 2023, página 3, parágrafo 6</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2023520#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Uma ponte não fica de pé com uma coluna só. Daniel teve várias: os pais, Jeremias, três amigos fiéis e, acima de todos, Jeová.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Daniel continuou fiel até ficar idoso, com uns 90 anos, como diz o § 16. A história dele serve para o jovem de 15 e para o irmão de 80.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Com bons amigos ‘podemos resistir’”</li><li>§ 16</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Com bons amigos ‘podemos resistir’”, parágrafo 16</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p26" target="_blank" rel="noopener">abrir no jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <h2 class="subtit" id="sub-4">Verdadeiros amigos nos ajudam a escolher servir a Jeová <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p10">jw.org</a></h2>
+
+  <!-- ============================ §4 ============================ -->
+  <div class="para" id="par-4">
+    <div class="pnum">§4</div>
+    <div class="ptxt">
+      <p class="qofficial">4. Que desafios Daniel enfrentou quando era jovem?</p>
+      <p class="resumo"><span data-n="a16">Daniel cresceu num período muito difícil para o povo de Deus</span>. Muitos israelitas em Judá já
+  não serviam a Jeová. Por isso, <span data-n="a17">no ano 620 antes de Cristo (a.C.), Jeová permitiu que o rei de Babilônia,
+  Nabucodonosor, conquistasse Judá</span>. <span data-n="a18">Nessa época, Daniel provavelmente era um adolescente</span>.
+  Uns três anos depois, foi levado a Babilônia para ser treinado para servir ao rei. <span data-n="a19">Agora o jovem Daniel
+  estava longe de casa e separado de sua família</span>.</p>
+      <div class="vtext" data-ref="27:1:2"></div>
+      <div class="vtext" data-ref="27:1:3-6"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p11">ler o §4 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p4">Agora começa a história de Daniel. Ele cresceu num tempo em que muitos em Judá já não serviam a Jeová. Por isso, Jeová deixou Nabucodonosor conquistar Judá. Daniel provavelmente era um adolescente. Uns três anos depois, foi levado para Babilônia para ser treinado para servir ao rei. Imagine um menino longe do pai e da mãe, numa terra com outra língua e outros deuses. Ninguém da família para dar um conselho. É aí que se vê se a amizade com Jeová é dele mesmo.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p4">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> O livro Profecia de Daniel diz que eles eram “filhos de Judá”, a tribo real, e jovens o bastante para serem chamados de “mancebos”, “talvez no início da adolescência”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:6</li><li>“Provados, mas fiéis a Jeová!” (dp cap. 3 pars. 8-9)</li><li>wol.jw.org: parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> Preste Atenção à Profecia de Daniel!, capítulo 3, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1101999022#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Os pais.</b> O mesmo livro lembra: “deve ter sido aflitivo para os pais ver os filhos serem levados para um país distante.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:6</li><li>“Provados, mas fiéis a Jeová!” (dp cap. 3 pars. 8-9)</li><li>wol.jw.org: parágrafo 9</li></ol><p class="citar"><b>Para citar:</b> Preste Atenção à Profecia de Daniel!, capítulo 3, parágrafo 9</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1101999022#h=13" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> O rapaz passa no concurso e vai trabalhar em outro estado. Mora numa pensão e não conhece ninguém. A primeira coisa que ele procura é o Salão do Reino mais perto.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Muitos irmãos idosos se lembram de quando saíram do interior para a cidade grande, ainda moços. O que os segurou na verdade? Conte isso aos jovens.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Levados para longe de casa</p>
+          <p><span class="ptag ontem">Ontem</span> O livro Profecia de Daniel diz que os quatro eram “filhos de Judá”, jovens, “talvez no início da adolescência”. E que “deve ter sido aflitivo para os pais ver os filhos serem levados para um país distante”. <span class="pvs"><span class="scr" data-ref="27:1:3-6">Daniel 1:3-6</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Dona Rosa leva o filho de 18 anos à rodoviária. Ele vai trabalhar em outro estado. Na despedida, ela entrega uma Bíblia e o endereço do Salão do Reino de lá.</p>
+          <p class="pigual"><b>O que é igual:</b> Os pais não vão junto. O que eles ensinaram em casa, vai.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:6</li><li>“Provados, mas fiéis a Jeová!” (dp cap. 3 pars. 8-9)</li><li>wol.jw.org: parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> Preste Atenção à Profecia de Daniel!, capítulo 3, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1101999022#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:6</li><li>“Provados, mas fiéis a Jeová!” (dp cap. 3 pars. 8-9)</li><li>wol.jw.org: parágrafo 9</li></ol><p class="citar"><b>Para citar:</b> Preste Atenção à Profecia de Daniel!, capítulo 3, parágrafo 9</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1101999022#h=13" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §5-6 ============================ -->
+  <div class="para" id="par-5">
+    <div class="pnum">§5-6</div>
+    <div class="ptxt">
+      <p class="qofficial">5-6. Quem pode ter ajudado Daniel a escolher servir a Jeová?</p>
+      <p class="resumo">A Bíblia diz que Daniel <span data-n="a20">“decidiu no coração” seguir as leis de Deus</span>. Quem o ajudou a aprender
+  essas leis? <span data-n="a21">Provavelmente foram os pais dele</span>. <span data-n="a22">O nome Daniel quer dizer “meu
+  juiz é Deus”</span>. Talvez os pais tenham escolhido esse nome esperando que ele se tornasse um servo de Jeová. Além disso,
+  <span data-n="a23">Daniel deve ter aprendido muito com o exemplo do profeta Jeremias</span>, que levava a mensagem de Jeová
+  ao rei e às famílias importantes de Judá. <span data-n="a24">Não podemos afirmar que Jeremias e Daniel foram amigos</span>.
+  Mas Daniel pode ter visto em Jeremias o exemplo de <span data-n="a25">alguém que foi corajoso e leal mesmo cercado de pessoas
+  que não serviam a Jeová</span>.</p>
+      <div class="vtext" data-ref="27:1:8"></div>
+      <div class="vtext" data-ref="5:6:6-7"></div>
+      <div class="vtext" data-ref="24:1:17-18"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p12">ler o §5 no jw.org</a> &middot; <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p13">ler o §6 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p5-6">Daniel não ficou fiel por acaso. A Bíblia diz que ele decidiu no coração seguir as leis de Deus. Quem ensinou essas leis? Provavelmente os pais. Até o nome dele, que quer dizer meu juiz é Deus, mostra o que eles esperavam do filho. Deuteronômio 6:7 manda os pais falarem das palavras de Deus em casa e no caminho. E Daniel tinha o exemplo de Jeremias, corajoso no meio de gente que não servia a Jeová. A decisão foi de Daniel, mas ele teve quem o ajudasse a chegar nela.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p5-6">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de agosto de 2023: “Daniel conhecia coisas básicas da Lei, como os Dez Mandamentos.” E conhecia detalhes, como o que um israelita podia ou não comer.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:8</li><li>“Aprenda com o exemplo de Daniel” (w23.08 págs. 2-7)</li><li>wol.jw.org: parágrafo 6</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de agosto de 2023, página 3, parágrafo 6</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2023520#h=12" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Os pais de Daniel.</b> O livro Profecia de Daniel admite: “O relato não nos diz quem eram os pais desses jovens.” Mas diz que “parece certo de que eram pessoas piedosas, que haviam tomado a sério suas responsabilidades como pais”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:6</li><li>“Provados, mas fiéis a Jeová!” (dp cap. 3 pars. 8-9)</li><li>wol.jw.org: parágrafo 9</li></ol><p class="citar"><b>Para citar:</b> Preste Atenção à Profecia de Daniel!, capítulo 3, parágrafo 9</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1101999022#h=13" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Jeremias 1:18.</b> Jeová disse a Jeremias: “Pois hoje faço de você uma cidade fortificada, uma coluna de ferro e muralhas de cobre.” Esse era o profeta que Daniel talvez conhecesse.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Jeremias 1:18</li></ol><p class="citar"><b>Para citar:</b> Jeremias 1:18</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/24/1#v=24:1:18" target="_blank" rel="noopener">abrir no wol.jw.org</a></p><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Com bons amigos ‘podemos resistir’”</li><li>§ 6</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Com bons amigos ‘podemos resistir’”, parágrafo 6</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p13" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Você talvez não tenha filhos na verdade. Mas pode ser um Jeremias para algum jovem: corajoso, fiel e perto o bastante para ele ver.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §7-8 ============================ -->
+  <div class="para" id="par-7">
+    <div class="pnum">§7-8</div>
+    <div class="ptxt">
+      <p class="qofficial">7-8. Como os pais e outros que amam a Jeová podem ajudar os jovens a continuar leais?</p>
+      <p class="resumo"><span data-n="a26">Tudo indica que os pais de Daniel, o profeta Jeremias e outros servos fiéis de Jeová foram uma boa
+  influência para ele</span>. Hoje os pais também podem ser uma boa influência. Se você é pai ou mãe, pergunte-se:
+  <span data-n="a27">‘Será que meus filhos estão preparados para enfrentar testes de neutralidade?</span> O que vão fazer
+  diante de uma tentação na escola ou na internet? Estão preparados para a grande tribulação?’ Como ajudar?
+  <span data-n="a28">Sempre converse com seus filhos sobre assuntos espirituais</span>, ensine a se preparar para as reuniões
+  e participar nelas, e <span data-n="a29">trabalhem juntos na pregação</span>. E todos nós podemos ser uma boa influência:
+  <span data-n="a30">tire tempo para conhecer os jovens e se torne amigo deles</span>.</p>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p14">ler o §7 no jw.org</a> &middot; <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p15">ler o §8 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p7-8">Daniel teve boas influências: os pais, Jeremias e outros servos fiéis. Hoje o artigo faz três perguntas aos pais: meus filhos estão prontos para os testes de neutralidade, para as tentações da escola e da internet, e para a grande tribulação? A ajuda vem do dia a dia: conversar sobre assuntos espirituais, preparar as reuniões juntos e pregar juntos. E o artigo fala com todos nós. Assim como Jeremias foi exemplo para Daniel, qualquer irmão pode ser. É só tirar tempo para conhecer os jovens e ser amigo deles.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p7-8">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="1">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 1</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de fevereiro de 2025 sugere: “será que você poderia oferecer uma carona para um irmão ou uma irmã de idade? Essa pode ser uma oportunidade para vocês encorajarem um ao outro.” O jovem que dá a carona ganha um amigo mais velho.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 17:17</li><li>“Como ser um verdadeiro amigo?” (w25.02 págs. 28-29)</li><li>wol.jw.org: parágrafo sobre dar carona</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2025, página 28</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2025295#h=6" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Ilustração.</b> Seu Antônio, de 78 anos, pede ao rapaz de 16 que leia o texto na porta, na saída de campo. No caminho de volta, conta como conheceu a verdade. O rapaz nunca mais esquece aquela manhã.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para pais.</b> A conversa espiritual não precisa ser um estudo formal. Pode ser no carro, voltando da escola: o que você faria se um colega te oferecesse isso?<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Guarde o nome dos jovens da congregação. Pergunte da prova, do estágio, do futebol. É assim que a amizade começa.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <h2 class="subtit" id="sub-9">Verdadeiros amigos nos ajudam quando enfrentamos tentações <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p16">jw.org</a></h2>
+
+  <!-- ============================ §9 ============================ -->
+  <div class="para" id="par-9">
+    <div class="pnum">§9</div>
+    <div class="ptxt">
+      <p class="qofficial">9. Em que situação desafiadora Daniel e outros jovens hebreus estavam?</p>
+      <p class="resumo">Em Babilônia, <span data-n="a31">eles passaram por tentações que não tinham passado antes, quando estavam perto da
+  família</span>. <span data-n="a32">Os babilônios logo tentaram influenciar os jovens hebreus com seus costumes e modo de
+  pensar</span>. E durante o treinamento para servir ao rei, <span data-n="a33">eles passariam por situações que iriam testar
+  sua lealdade a Jeová</span>.</p>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p17">ler o §9 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p9">Agora vem a segunda parte: amigos ajudam quando enfrentamos tentações. Em Babilônia, Daniel e os outros jovens tiveram tentações que nunca tinham tido perto da família. Os babilônios logo quiseram mudar o jeito de pensar deles e fazer com que seguissem os costumes de lá. E o treinamento para servir ao rei ia testar a lealdade deles a Jeová. É parecido com o jovem que sai de casa para estudar ou trabalhar. Longe dos pais, ninguém olha, e as tentações aparecem. É aí que um bom amigo faz falta.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p9">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> O livro Profecia de Daniel diz: “Para poderem enfrentar as dificuldades que ainda viriam, eles precisavam de mais do que força física e boa saúde.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:17</li><li>“Provados, mas fiéis a Jeová!” (dp cap. 3 pars. 28-29)</li><li>wol.jw.org: parágrafo 28</li></ol><p class="citar"><b>Para citar:</b> Preste Atenção à Profecia de Daniel!, capítulo 3, parágrafo 28</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1101999022#h=37" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> No primeiro dia na faculdade, o calouro é convidado para a festa da turma. Todo mundo vai. Em casa, o pai sempre conversava com ele sobre isso. Agora a decisão é só dele.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem vai morar numa casa de repouso ou com um filho que não é da verdade também passa por uma Babilônia: outros costumes, outra programação na televisão, pressão para deixar as reuniões.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §10 ============================ -->
+  <div class="para" id="par-10">
+    <div class="pnum">§10</div>
+    <div class="ptxt">
+      <p class="qofficial">10. Qual foi o primeiro teste de lealdade que os jovens hebreus enfrentaram?</p>
+      <p class="resumo"><span data-n="a34">O primeiro teste que esses jovens enfrentaram talvez parecesse algo pequeno</span>. O rei mandou que
+  comessem a comida servida no palácio. <span data-n="a35">Só que algumas daquelas comidas eram impuras de acordo com a Lei
+  mosaica</span>. Eles poderiam ter pensado: <span data-n="a36">‘Ah, nada a ver! A gente é prisioneiro e tem que fazer o que o
+  rei diz.</span> Se a gente não fizer, o rei vai ficar com raiva.’ E agora, o que eles fariam?</p>
+      <div class="vtext" data-ref="27:1:5,8"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p18">ler o §10 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p10">O primeiro teste parecia pequeno: era só comida. O rei mandou que comessem o que era servido no palácio. Mas algumas daquelas comidas eram impuras pela Lei mosaica, que é a lei que Jeová deu a Israel por meio de Moisés. Seria fácil pensar: a gente é prisioneiro, tem que obedecer, e se não fizer o rei fica bravo. Muitos jovens hoje pensam igual: é só uma música, é só um vídeo, é só uma festa. O teste pequeno mostra o que está no coração.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p10">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>Por que impura?</b> A Sentinela de agosto de 2023 dá três motivos possíveis. Primeiro: “Pode ser que a carne tivesse vindo de animais proibidos pela Lei.” Segundo: “Talvez a carne não tivesse sido sangrada corretamente.” Terceiro: “Comer aqueles alimentos poderia estar relacionado à adoração de um deus falso.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:8</li><li>“Aprenda com o exemplo de Daniel” (w23.08 págs. 2-7)</li><li>wol.jw.org: nota c</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de agosto de 2023, nota c do parágrafo 6</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2023520#h=35" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de 15/7/2005 reconhece: “Para alguns hoje, o que esses quatro jovens fizeram pode parecer algo de pouca importância.” Mas foi uma questão de lealdade a Deus.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Lucas 16:10</li><li>“Você é fiel em tudo?” (w05 15/7 págs. 26-28 pars. 3-11)</li><li>wol.jw.org: parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de julho de 2005, página 27, parágrafo 7</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2005527#h=10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> O teste pequeno também chega para quem tem idade: a novela no horário da reunião, a fofoca na fila do posto de saúde. Parece pouco. Mas é ali que a lealdade aparece.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">A comida do palácio</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de agosto de 2023 dá motivos para a comida do rei ser impura: carne “de animais proibidos pela Lei”, carne que “não tivesse sido sangrada corretamente” e alimentos ligados “à adoração de um deus falso”. <span class="pvs"><span class="scr" data-ref="27:1:5,8">Daniel 1:5, 8</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Na escola, a turma vai fazer o amigo secreto de Natal. A professora diz: é só uma brincadeira, todo mundo participa.</p>
+          <p class="pigual"><b>O que é igual:</b> Parece pequeno e parece obrigatório. Mas é uma questão de lealdade a Jeová.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:8</li><li>“Aprenda com o exemplo de Daniel” (w23.08 págs. 2-7)</li><li>wol.jw.org: nota c</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de agosto de 2023, nota c do parágrafo 6</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2023520#h=35" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §11 ============================ -->
+  <div class="para" id="par-11">
+    <div class="pnum">§11</div>
+    <div class="ptxt">
+      <p class="qofficial">11. Por que podemos dizer que Daniel escolheu bem seus amigos? (Veja também a imagem.)</p>
+      <p class="resumo">Entre os jovens hebreus selecionados, <span data-n="a37">apenas quatro são mencionados na Bíblia como sendo leais a Jeová:
+  Daniel, Sadraque, Mesaque e Abednego</span>. <span data-n="a38">Esses quatro amigos ajudaram uns aos outros a resistir às
+  tentações e a continuar fiéis</span>. <span data-n="a39">Juntos, eles recusaram a comida do rei e deixaram claro sua lealdade
+  a Jeová</span>. <span data-n="a40">Essa decisão deixou Jeová muito feliz, e ele continuou ajudando esses jovens</span>.</p>
+      <div class="vtext" data-ref="27:1:6-12"></div>
+      <div class="vtext" data-ref="27:1:17"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p19">ler o §11 no jw.org</a></p>
+      <figure>
+        <img src="assets/img/fig1.jpg" loading="lazy" alt="Daniel, Sadraque, Mesaque e Abednego fortalecendo uns aos outros numa sala de jantar em Babilônia enquanto outros jovens aproveitam as comidas do palácio.">
+        <figcaption>Daniel e seus amigos ajudaram uns aos outros a resistir às tentações e a continuar fiéis (Veja o parágrafo 11.)</figcaption>
+      </figure>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p11">Havia vários jovens hebreus naquele treinamento, mas a Bíblia só menciona quatro que foram leais: Daniel, Sadraque, Mesaque e Abednego. Daniel andou com quem também queria servir a Jeová. Na imagem, os outros jovens aproveitam a comida do palácio, e os quatro animam uns aos outros. Juntos, recusaram a comida do rei. Juntos, ficou mais fácil. E Jeová ficou feliz e continuou ajudando: Daniel 1:17 diz que ele deu a eles conhecimento e sabedoria. Quem escolhe bem os amigos tem o apoio de Jeová.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p11">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>A imagem.</b> Numa sala de jantar em Babilônia, outros jovens aproveitam as comidas do palácio. Daniel, Sadraque, Mesaque e Abednego estão juntos, fortalecendo uns aos outros.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Com bons amigos ‘podemos resistir’”</li><li>imagem e legenda do § 11</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Com bons amigos ‘podemos resistir’”, imagem e legenda do § 11</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p87" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>O pedido.</b> A Sentinela de 15/7/2005 conta que eles “solicitaram uma alimentação à base de verduras e água, o que lhes foi concedido”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Lucas 16:10</li><li>“Você é fiel em tudo?” (w05 15/7 págs. 26-28 pars. 3-11)</li><li>wol.jw.org: parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de julho de 2005, página 27, parágrafo 7</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2005527#h=10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> O livro Profecia de Daniel diz que no versículo 17 se vê “a evidência de que Jeová estava com esses jovens”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 1:17</li><li>“Provados, mas fiéis a Jeová!” (dp cap. 3 pars. 28-29)</li><li>wol.jw.org: parágrafo 28</li></ol><p class="citar"><b>Para citar:</b> Preste Atenção à Profecia de Daniel!, capítulo 3, parágrafo 28</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1101999022#h=37" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Na hora de escolher com quem sentar na assembleia ou com quem sair no grupo de campo, a escolha também conta. Ande com quem fala bem de Jeová.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Verduras e água</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de 15/7/2005 conta que Daniel e os amigos “solicitaram uma alimentação à base de verduras e água, o que lhes foi concedido”. <span class="pvs"><span class="scr" data-ref="27:1:12">Daniel 1:12</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Na saída da escola, a turma combina uma festa sem os pais. O rapaz e o amigo da congregação combinam jogar bola. Sozinho, ele talvez fosse junto com a turma.</p>
+          <p class="pigual"><b>O que é igual:</b> Com um amigo do lado, dizer não fica mais fácil.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Lucas 16:10</li><li>“Você é fiel em tudo?” (w05 15/7 págs. 26-28 pars. 3-11)</li><li>wol.jw.org: parágrafo 7</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de julho de 2005, página 27, parágrafo 7</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2005527#h=10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §12 ============================ -->
+  <div class="para" id="par-12">
+    <div class="pnum">§12</div>
+    <div class="ptxt">
+      <p class="qofficial">12. O que pode ajudar os jovens hoje a lutar contra as tentações?</p>
+      <p class="resumo"><span data-n="a41">Você às vezes se sente pressionado por outros jovens para fazer o que é errado?</span> Daniel e seus
+  amigos ajudaram uns aos outros. Assim como eles, <span data-n="a42">escolha amigos que estão determinados a continuar leais a
+  Jeová e a resistir à influência do mundo</span>. Amigos de verdade ajudam você a continuar <span data-n="a43">“fiel no
+  mínimo”</span>, mesmo em coisas que pareçam pequenas. <span data-n="a44">Ser fiel em coisas pequenas vai ajudar você a ser
+  fiel em testes maiores</span>.</p>
+      <div class="vtext" data-ref="62:2:15-17"></div>
+      <div class="vtext" data-ref="42:16:10"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p20">ler o §12 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p12">Daniel e os amigos se ajudaram na decisão certa. O artigo pergunta ao jovem: você se sente pressionado pelos colegas? Então escolha amigos que querem ser leais a Jeová e resistir ao mundo. Primeira João 2 diz que o mundo está passando. E Lucas 16:10 diz que quem é fiel no mínimo é fiel no muito. A comida do rei foi o mínimo. Depois vieram a fornalha e a cova dos leões. Quem treina nas coisas pequenas, com amigos do lado, fica pronto para as grandes.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p12">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="2">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 2</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de 15/7/2005: “nossa conduta nas ‘coisas pequenas’ exerce influência sobre como reagiremos às ‘coisas grandes’”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Lucas 16:10</li><li>“Você é fiel em tudo?” (w05 15/7 págs. 26-28 pars. 3-11)</li><li>wol.jw.org: parágrafo 5</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de julho de 2005, página 27, parágrafo 5</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2005527#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>A provação maior.</b> A mesma revista diz que ser fiel no assunto da comida “preparou os três amigos de Daniel para uma provação muito maior”, a imagem de ouro de Daniel 3.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Lucas 16:10</li><li>“Você é fiel em tudo?” (w05 15/7 págs. 26-28 pars. 3-11)</li><li>wol.jw.org: parágrafo 8</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de julho de 2005, página 27, parágrafo 8</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2005527#h=11" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Não só as grandes.</b> A mesma revista lembra: “conseguirmos lidar com grandes provações não é o único fator que determina nossa fidelidade”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Lucas 16:10</li><li>“Você é fiel em tudo?” (w05 15/7 págs. 26-28 pars. 3-11)</li><li>wol.jw.org: parágrafo 3</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de julho de 2005, página 26, parágrafo 3</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2005527#h=6" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Ser fiel no mínimo também é chegar no horário da reunião, ler o texto do dia, devolver o troco que veio a mais. Os jovens observam isso em você.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <h2 class="subtit" id="sub-13">Verdadeiros amigos nos ajudam a lidar com desafios que parecem impossíveis <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p21">jw.org</a></h2>
+
+  <!-- ============================ §13 ============================ -->
+  <div class="para" id="par-13">
+    <div class="pnum">§13</div>
+    <div class="ptxt">
+      <p class="qofficial">13. Que situação muito difícil Daniel e seus amigos enfrentaram?</p>
+      <p class="resumo"><span data-n="a45">Amigos verdadeiros também ajudam uns aos outros a lidar com situações muito difíceis</span>.
+  Nabucodonosor teve um sonho que o deixou com muito medo. Ele queria que os sábios de Babilônia contassem primeiro o sonho e
+  depois o significado, <span data-n="a46">uma tarefa impossível para qualquer humano!</span> <span data-n="a47">Se não
+  conseguissem fazer isso, eles seriam mortos</span>. <span data-n="a48">Daniel e seus amigos estavam entre esses homens, por
+  isso corriam grande perigo</span>.</p>
+      <div class="vtext" data-ref="27:2:3,9-11"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p22">ler o §13 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p13">Agora a terceira parte: amigos ajudam com desafios que parecem impossíveis. O rei Nabucodonosor teve um sonho que o assustou. Ele exigiu que os sábios contassem o sonho e depois o significado. Nenhum humano consegue isso. Quem falhasse ia morrer, e Daniel e os amigos estavam entre esses homens. Eles não causaram o problema. O problema chegou até eles. Às vezes é assim com a gente também: um diagnóstico, uma demissão, uma perseguição. Como eles saíram dessa? O próximo parágrafo mostra.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p13">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="3">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 3</span></summary>
+        <ul>
+          <li><b>Daniel 2:11.</b> Os próprios caldeus disseram ao rei que ninguém podia revelar aquilo, “a não ser os deuses, que não moram entre os mortais”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Daniel 2:11</li></ol><p class="citar"><b>Para citar:</b> Daniel 2:11</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/27/2#v=27:2:11" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Dona Marlene recebe o resultado do exame numa sexta à tarde. O médico só atende na segunda. O fim de semana parece não acabar.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Problema que parece impossível é comum com a idade: a cirurgia, a aposentadoria que não dá, a perda do marido ou da esposa. Daniel não enfrentou o dele sozinho.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §14 ============================ -->
+  <div class="para" id="par-14">
+    <div class="pnum">§14</div>
+    <div class="ptxt">
+      <p class="qofficial">14. Como Daniel e seus amigos apoiaram uns aos outros? (Veja também as imagens.)</p>
+      <p class="resumo"><span data-n="a49">Com muito respeito, Daniel se aproximou do rei e pediu a ele mais tempo</span>. Então foi falar com
+  seus amigos e <span data-n="a50">“pediu que orassem para que o Deus do céu mostrasse misericórdia com respeito a esse
+  segredo”</span>. <span data-n="a51">Eles oraram de coração, e Jeová respondeu as orações deles revelando o sonho e a
+  interpretação a Daniel</span>. Como resultado, <span data-n="a52">Daniel e seus amigos foram salvos, e o rei deu a eles
+  posições de honra em Babilônia</span>.</p>
+      <div class="vtext" data-ref="27:2:18"></div>
+      <div class="vtext" data-ref="27:2:47-49"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p23">ler o §14 no jw.org</a></p>
+      <figure>
+        <img src="assets/img/fig2.jpg" loading="lazy" alt="Jeová revelando o sonho e a interpretação a Daniel. Em três imagens menores, Sadraque, Mesaque e Abednego, cada um em particular fazendo uma oração.">
+        <figcaption>Como os amigos de Daniel o ajudaram a lidar com um desafio que parecia impossível? (Veja o parágrafo 14.)</figcaption>
+      </figure>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p14">Diante do problema impossível, Daniel fez duas coisas. Primeiro, falou com respeito ao rei e pediu mais tempo. Depois, foi até os amigos e pediu que orassem. Na imagem, cada um dos três ora em particular, e Jeová revela o sonho a Daniel. Eles oraram de coração, e Jeová respondeu. Todos foram salvos, e o rei ainda deu a eles posições de honra. Daniel não tentou resolver sozinho. Ele contou o problema aos amigos, e os amigos levaram o problema a Jeová.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p14">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="3">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 3</span></summary>
+        <ul>
+          <li><b>As imagens.</b> Na maior, Jeová revela o sonho e a interpretação a Daniel. Nas três menores, Sadraque, Mesaque e Abednego, cada um em particular, fazem uma oração.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Com bons amigos ‘podemos resistir’”</li><li>imagem e legenda do § 14</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Com bons amigos ‘podemos resistir’”, imagem e legenda do § 14</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p89" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>Daniel 2:47.</b> O rei reconheceu: “Realmente, o Deus de vocês é Deus de deuses, Senhor de reis e Revelador de segredos.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Daniel 2:47</li></ol><p class="citar"><b>Para citar:</b> Daniel 2:47</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/27/2#v=27:2:47" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> Numa noite de chuva, o irmão manda no grupo da família: orem por mim, a entrevista é amanhã. Três respostas chegam em minutos.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> Quem não consegue mais sair de casa ainda pode fazer o que os amigos de Daniel fizeram: orar pelos irmãos pelo nome, em particular.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Orar uns pelos outros</p>
+          <p><span class="ptag ontem">Ontem</span> O Estudo Perspicaz, no verbete “Oração”, diz que Jeová “certamente observa a dimensão da preocupação existente entre seus servos como um todo”. E cita Paulo pedindo as súplicas dos coríntios. <span class="pvs"><span class="scr" data-ref="27:2:18">Daniel 2:18</span> &middot; <span class="scr" data-ref="47:1:11">2 Coríntios 1:11</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Seu Jorge vai operar o joelho na terça. No grupo de campo, ele pede oração. Na terça de manhã, cada irmão ora por ele em casa.</p>
+          <p class="pigual"><b>O que é igual:</b> Como os amigos de Daniel, cada um ora em particular, e Jeová ouve todos.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>2 Coríntios 1:11</li><li>“Oração” (it-2 “Oração” par. 19)</li><li>wol.jw.org: parágrafo 19 do verbete</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 2, verbete “Oração”, página 525</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200003543#h=21" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §15 ============================ -->
+  <div class="para" id="par-15">
+    <div class="pnum">§15</div>
+    <div class="ptxt">
+      <p class="qofficial">15. Que lições podemos aprender desse relato? (Gálatas 6:2)</p>
+      <p class="resumo">Primeiro, <span data-n="a53">você não precisa enfrentar seus problemas sozinho</span>. <span data-n="a54">Nunca deixe que
+  o orgulho ou a vergonha impeçam você de pedir ajuda</span>. Segundo, <span data-n="a55">sempre fique à vontade para pedir que
+  outros orem por você</span>. Jeová, o <span data-n="a56">“Ouvinte de oração”</span>, pode nos ajudar a superar obstáculos que
+  parecem impossíveis. Quando temos amigos que também servem a Jeová, <span data-n="a57">podemos contar com a força e a ajuda
+  deles</span>.</p>
+      <div class="vtext" data-ref="47:1:11"></div>
+      <div class="vtext" data-ref="19:65:2"></div>
+      <div class="vtext" data-ref="49:3:20"></div>
+      <div class="vtext leia" data-ref="48:6:2"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p24">ler o §15 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p15">O relato de Daniel ensina duas lições. A primeira: não preciso enfrentar meus problemas sozinho. O orgulho ou a vergonha não podem me impedir de pedir ajuda. A segunda: posso pedir que outros orem por mim, como Daniel pediu aos amigos. Jeová é o Ouvinte de oração, e Efésios 3:20 diz que ele pode fazer muito mais do que pedimos. E Gálatas 6:2 manda levar os fardos uns dos outros. Quando o peso é grande demais, os irmãos ajudam a carregar.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p15">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="3">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 3</span></summary>
+        <ul>
+          <li><b>Nota de estudo.</b> Em Gálatas 6:2, “fardos” quer dizer literalmente “coisas pesadas”. A nota diz que as consequências de um erro podem ser “pesadas demais para que a pessoa consiga carregar sem ajuda”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Gálatas 6:2</li><li>nota de estudo: “Continuem levando os fardos uns dos outros”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Gálatas 6:2</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/48/6#study=discover&v=48:6:2" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em 2 Coríntios 1:11, a nota diz: “Em vários versículos, a Bíblia destaca o valor de orar por outros cristãos.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>2 Coríntios 1:11</li><li>nota de estudo: “com as suas súplicas por nós”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de 2 Coríntios 1:11</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/47/1#study=discover&v=47:1:11" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em Efésios 3:20: “Mesmo quando um cristão não vê nenhuma maneira de resolver um problema”, Deus pode fazer “infinitamente além de tudo que peçamos ou possamos imaginar”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Efésios 3:20</li><li>nota de estudo: “àquele que . . . pode fazer mais e infinitamente além”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de Efésios 3:20</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/3#study=discover&v=49:3:20" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os jovens.</b> A Sentinela de 15/4/2010 comenta o Salmo 65:2 e diz que as pessoas que Jeová escuta “incluem vocês, jovens”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 65:2</li><li>“Jovens, fortaleçam seu desejo de servir a Jeová” (w10 15/4 pág. 5 par. 10)</li><li>wol.jw.org: parágrafo 10</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 15 de abril de 2010, página 5, parágrafo 10</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2010281#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Pedir ajuda pode ser difícil para quem sempre ajudou os outros. Mas dizer ao irmão ore por mim, estou com medo da cirurgia, não é fraqueza. É o que Daniel fez.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">O fardo pesado</p>
+          <p><span class="ptag ontem">Ontem</span> O Estudo Perspicaz explica que, em Gálatas 6:2, Paulo usou para “fardos” uma palavra grega “sempre usada para indicar algo penoso ou pesado”. <span class="pvs"><span class="scr" data-ref="48:6:2">Gálatas 6:2</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Dona Célia ficou viúva. Uma irmã vai com ela ao banco resolver a pensão. Outra leva o almoço na quarta. Um irmão conserta o chuveiro.</p>
+          <p class="pigual"><b>O que é igual:</b> O peso continua existindo. Mas, dividido entre amigos, dá para carregar.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Gálatas 6:2</li><li>“Fardo” (it-1 “Fardo” par. 10)</li><li>wol.jw.org: parágrafo “Levar os Fardos de Outros”</li></ol><p class="citar"><b>Para citar:</b> Estudo Perspicaz das Escrituras, volume 1, verbete “Fardo”, página 937</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1200000841#h=11" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <h2 class="subtit" id="sub-16">Um verdadeiro amigo que sempre vai estar ao seu lado <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p25">jw.org</a></h2>
+
+  <!-- ============================ §16 ============================ -->
+  <div class="para" id="par-16">
+    <div class="pnum">§16</div>
+    <div class="ptxt">
+      <p class="qofficial">16. Que desafio Daniel enfrentou quando era idoso?</p>
+      <p class="resumo"><span data-n="a58">Existe um amigo que sempre pode ajudar você, mesmo quando não houver ninguém por perto</span>. Esse
+  amigo é Jeová. Quando Daniel estava idoso, <span data-n="a59">talvez com uns 90 anos</span>, Babilônia foi conquistada pela
+  Medo-Pérsia, e Daniel passou a servir ao rei Dario. <span data-n="a60">Alguns homens que serviam ao rei ficaram com inveja da
+  posição de destaque que Daniel tinha</span>. Convenceram o rei a criar uma lei para que as pessoas só fizessem orações a ele.
+  <span data-n="a61">Mas Daniel não parou de fazer suas orações a Jeová</span> e foi jogado na cova dos leões.
+  <span data-n="a62">Será que ele estava mesmo sozinho?</span></p>
+      <div class="vtext" data-ref="27:6:4-16"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p26">ler o §16 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p16">Agora a quarta parte: existe um amigo que nunca sai do nosso lado, Jeová. Daniel já estava idoso, talvez com uns noventa anos. Babilônia tinha caído, e ele servia ao rei Dario. Alguns homens ficaram com inveja e armaram uma lei: só podiam orar ao rei. Daniel continuou orando a Jeová, como sempre. Por isso foi jogado na cova dos leões. Ali não havia pai, nem Jeremias, nem Sadraque, Mesaque e Abednego. Parecia que ele estava sozinho. Mas será que estava?</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p16">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="4">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 4</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de fevereiro de 2018 lembra que Daniel podia ter pensado: “Ah! São só 30 dias. Não é para sempre!” Mas “mesmo correndo risco de morrer, Daniel decidiu fazer como sempre”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 6:10</li><li>“Você conhece Jeová como Noé, Daniel e Jó conheciam?” (w18.02 págs. 10-11 pars. 13-14)</li><li>wol.jw.org: parágrafo 13</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2018, página 10, parágrafo 13</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018282#h=22" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Daniel 6:10.</b> Daniel orou com as janelas abertas na direção de Jerusalém, “assim como fazia regularmente antes disso, três vezes por dia”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo (Tradução do Novo Mundo)</li><li>Daniel 6:10</li></ol><p class="citar"><b>Para citar:</b> Daniel 6:10</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/27/6#v=27:6:10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Daniel tinha uns 90 anos e ainda era fiel no trabalho e na oração. A idade não tira o valor de quem continua orando a Jeová todo dia.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Com bons amigos ‘podemos resistir’”</li><li>§ 16</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Com bons amigos ‘podemos resistir’”, parágrafo 16</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p26" target="_blank" rel="noopener">abrir no jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §17 ============================ -->
+  <div class="para" id="par-17">
+    <div class="pnum">§17</div>
+    <div class="ptxt">
+      <p class="qofficial">17. De acordo com Daniel 6:19-23, como ter uma amizade forte com Jeová ajudou Daniel?</p>
+      <p class="resumo">Daniel 6:19-23 conta <span data-n="a63">a maneira milagrosa como Daniel foi salvo</span>. Na cova, <span data-n="a64">Daniel
+  foi ajudado pelo Amigo mais poderoso que qualquer pessoa poderia ter, Jeová Deus</span>. No dia seguinte, ele disse ao rei:
+  <span data-n="a65">“Meu Deus enviou seu anjo e fechou a boca dos leões”</span>. <span data-n="a66">Nada poderia abalar a fé
+  que Daniel tinha no seu melhor Amigo, Jeová</span>. <span data-n="a67">E foi essa fé que deu coragem a Daniel, mesmo quando
+  sua vida estava em jogo</span>.</p>
+      <div class="vtext leia" data-ref="27:6:19-23"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p27">ler o §17 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p17">Daniel 6 conta o fim da história. De manhã cedo, o rei foi depressa até a cova e chamou Daniel. E Daniel respondeu: meu Deus enviou seu anjo e fechou a boca dos leões. Os amigos humanos não podiam entrar naquela cova. Mas o Amigo mais poderoso estava lá. Daniel saiu sem nenhum dano, porque tinha confiado no seu Deus. Ele conhecia Jeová desde jovem, e nada abalou a fé dele. Foi essa fé que deu coragem quando a vida dele estava em jogo.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p17">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="4">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 4</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> O livro Profecia de Daniel nota que, ao cumprimentar o rei com respeito, “Daniel mostrou que não abrigava ressentimento contra o rei”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 6:22</li><li>“Salvo da boca dos leões!” (dp cap. 8 pars. 18-19)</li><li>wol.jw.org: parágrafo 18</li></ol><p class="citar"><b>Para citar:</b> Preste Atenção à Profecia de Daniel!, capítulo 8, parágrafo 18</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1101999027#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>O resultado.</b> A Sentinela de fevereiro de 2018: “Essa notícia se espalhou por todo o Império Medo-Persa e foi um excelente testemunho em favor de Jeová.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 6:10</li><li>“Você conhece Jeová como Noé, Daniel e Jó conheciam?” (w18.02 págs. 10-11 pars. 13-14)</li><li>wol.jw.org: parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2018, página 11, parágrafo 14</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2018282#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Ilustração.</b> No quarto do hospital, de madrugada, a visita já foi embora. A irmã fecha os olhos e conversa com Jeová. Ela não está sozinha.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+          <li><b>Para os de idade.</b> A fé de Daniel aos 90 anos foi construída desde a juventude. Cada oração de hoje prepara a coragem de amanhã.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Daniel diante do rei</p>
+          <p><span class="ptag ontem">Ontem</span> O livro Profecia de Daniel lembra que, ao sair da cova, Daniel cumprimentou o rei com respeito, e que “Daniel mostrou que não abrigava ressentimento contra o rei”. <span class="pvs"><span class="scr" data-ref="27:6:21-22">Daniel 6:21-22</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> O irmão foi demitido porque não quis mentir para o chefe. Na saída, ele agradece pelo tempo de trabalho e deseja bom dia. À noite, conta tudo a Jeová.</p>
+          <p class="pigual"><b>O que é igual:</b> Fiel a Jeová, respeitoso com quem o prejudicou e confiante de que Jeová cuida.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Daniel 6:22</li><li>“Salvo da boca dos leões!” (dp cap. 8 pars. 18-19)</li><li>wol.jw.org: parágrafo 18</li></ol><p class="citar"><b>Para citar:</b> Preste Atenção à Profecia de Daniel!, capítulo 8, parágrafo 18</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/1101999027#h=23" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §18 ============================ -->
+  <div class="para" id="par-18">
+    <div class="pnum">§18</div>
+    <div class="ptxt">
+      <p class="qofficial">18. (a) Por que é importante ter uma amizade forte com Jeová? (b) Como as sugestões do quadro “Jeová: Nosso Pai, nosso Deus e Amigo” nos ajudam a fazer isso? (Veja também as imagens.)</p>
+      <p class="resumo">Você talvez se sinta isolado, <span data-n="a68">por estar servindo num território isolado, ter se mudado para um lugar
+  novo, estar enfrentando uma doença ou até por estar numa prisão</span>. Mas <span data-n="a69">os amigos de Deus nunca estão
+  realmente sozinhos</span>. <span data-n="a70">Jeová sabe tudo que acontece com você e ele pode proteger e cuidar de você não
+  importa onde você esteja</span>. Então, <span data-n="a71">confie que Jeová te entende e vai estar do seu lado</span>.</p>
+      <div class="vtext" data-ref="19:139:7-10"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p28">ler o §18 no jw.org</a></p>
+      <figure>
+        <img src="assets/img/fig3.jpg" loading="lazy" alt="Conjunto de imagens: Servos de Jeová isolados por alguma situação. 1. O idoso Daniel sozinho numa cova cheia de ossos e leões famintos. Ele está de joelhos olhando impressionado para um anjo que o protege. 2. Nos dias atuais, um irmão sentado numa mesa com a Bíblia e a brochura “Seja Feliz para Sempre!” faz uma oração sozinho em sua casa.">
+        <figcaption>Será que os amigos de Deus ficam realmente sozinhos? (Veja o parágrafo 18.)</figcaption>
+      </figure>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p18">Daniel ficou sozinho na cova, e a gente também pode se sentir sozinho: num território isolado, numa cidade nova, numa doença ou até numa prisão. Mas os amigos de Deus nunca estão realmente sozinhos. O Salmo 139 diz que, aonde formos, a mão de Jeová nos guia. Na imagem, um irmão ora sozinho em casa, com a Bíblia aberta. O quadro dá três passos: conversar com Jeová em oração, escutar Jeová lendo a Bíblia e ter paciência, porque amizade leva tempo. Jeová quer muito ser nosso amigo.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p18">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="4">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 4</span></summary>
+        <ul>
+          <li><b>As imagens.</b> Na primeira, o idoso Daniel, de joelhos na cova cheia de ossos e leões famintos, olha impressionado para um anjo que o protege. Na segunda, nos dias atuais, um irmão sentado à mesa com a Bíblia e a brochura “Seja Feliz para Sempre!” faz uma oração sozinho em casa.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Com bons amigos ‘podemos resistir’”</li><li>imagem e legenda do § 18</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Com bons amigos ‘podemos resistir’”, imagem e legenda do § 18</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p91" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>Mais fundo.</b> A Sentinela de 1.º/8/2011 explica o Salmo 139: “Por meio de seu espírito santo, Deus pode ver tudo e usar seu poder em todos os lugares.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Salmo 139:7</li><li>“Deus mora em todos os lugares?” (w11 1/8 pág. 27)</li><li>wol.jw.org: parágrafo que explica “do teu espírito”</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de 1.º de agosto de 2011, página 27</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2011572#h=8" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>O quadro.</b> “Comunicação: Fale com Jeová em oração.” “Passem tempo juntos: Escute a Jeová por meio da sua leitura da Bíblia e seu estudo pessoal.” “Seja paciente: Lembre que ter uma amizade com uma pessoa e confiar nela leva tempo.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Com bons amigos ‘podemos resistir’”</li><li>quadro do § 18, “Comunicação”</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Com bons amigos ‘podemos resistir’”, quadro do § 18, “Comunicação”</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p82" target="_blank" rel="noopener">abrir no jw.org</a></p><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Com bons amigos ‘podemos resistir’”</li><li>quadro do § 18, “Passem tempo juntos”</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Com bons amigos ‘podemos resistir’”, quadro do § 18, “Passem tempo juntos”</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p83" target="_blank" rel="noopener">abrir no jw.org</a></p><ol><li>A Sentinela, edição de estudo de outubro de 2026</li><li>“Com bons amigos ‘podemos resistir’”</li><li>quadro do § 18, “Seja paciente”</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de outubro de 2026, “Com bons amigos ‘podemos resistir’”, quadro do § 18, “Seja paciente”</p><p><a href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p84" target="_blank" rel="noopener">abrir no jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Quem mora sozinho ou não sai mais de casa pode ter a mesma certeza do irmão da imagem: Jeová sabe onde você está e cuida de você.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <aside class="quadro" id="quadro">
+        <p class="qtit">Jeová: Nosso Pai, nosso Deus e Amigo</p>
+        <p>Você acha difícil ver Jeová como um Pai ou como uma Pessoa em quem você pode confiar? Tente dar pequenos passos
+        todos os dias para se sentir mais próximo dele.</p>
+        <ul>
+          <li><b>Comunicação:</b> Fale com Jeová em oração. Ele quer muito escutar o que você tem a dizer.</li>
+          <li><b>Passem tempo juntos:</b> Escute a Jeová por meio da sua leitura da Bíblia e seu estudo pessoal. Aprenda mais
+          sobre quem ele é: suas qualidades e seu modo de agir.</li>
+          <li><b>Seja paciente:</b> Lembre que ter uma amizade com uma pessoa e confiar nela leva tempo. Continue se esforçando
+          porque Jeová quer muito ser seu amigo.</li>
+        </ul>
+        <p class="qnota">Para mais informações, veja Os Jovens Perguntam: Respostas Práticas, Volume 2, pp. 289-296. No título
+        do quadro e no nome do livro, o travessão foi trocado por dois-pontos nesta cópia.
+        <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p80">ler o quadro no jw.org</a></p>
+      </aside>
+    </div>
+  </div>
+
+  <h2 class="subtit" id="sub-19">Amigos para toda a vida <a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p29">jw.org</a></h2>
+
+  <!-- ============================ §19 ============================ -->
+  <div class="para" id="par-19">
+    <div class="pnum">§19</div>
+    <div class="ptxt">
+      <p class="qofficial">19. Por que precisamos ter amigos de verdade hoje? (1 Tessalonicenses 5:2, 11)</p>
+      <p class="resumo"><span data-n="a72">Desenvolver fortes amizades é extremamente importante hoje</span>. A Bíblia mostra que
+  <span data-n="a73">precisamos de amigos verdadeiros já que estamos perto do “dia de Jeová”</span>. <span data-n="a74">Eles nos
+  ajudam a tomar boas decisões, nos encorajam e nos animam</span>. Pedro escreveu: <span data-n="a75">“Acima de tudo, tenham
+  intenso amor uns pelos outros.”</span></p>
+      <div class="vtext leia" data-ref="52:5:2,11"></div>
+      <div class="vtext" data-ref="60:4:7-8"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p30">ler o §19 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p19">Agora a última parte: amigos para toda a vida. Por que amizades fortes são tão importantes hoje? Porque estamos perto do dia de Jeová. Primeira Tessalonicenses 5:2 diz que ele vem como um ladrão à noite, de repente. E o versículo 11 manda continuar a encorajar e edificar uns aos outros. Bons amigos nos ajudam a tomar boas decisões e nos animam. Pedro disse a mesma coisa: perto do fim, acima de tudo, tenham intenso amor uns pelos outros. Quanto mais perto do fim, mais precisamos uns dos outros.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p19">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="5">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 5</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de junho de 2023: “O dia de Jeová também virá de repente, pegando a maioria das pessoas de surpresa.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Tessalonicenses 5:2</li><li>“Esteja pronto para o dia de Jeová” (w23.06 págs. 8-9)</li><li>wol.jw.org: parágrafo 3</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de junho de 2023, página 8, parágrafo 3</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2023441#h=9" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de estudo.</b> Em 1 Tessalonicenses 5:11, “continuem a encorajar” também pode ser “continuem a consolar”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>1 Tessalonicenses 5:11</li><li>nota de estudo: “continuem a encorajar”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, edição de estudo, nota de estudo de 1 Tessalonicenses 5:11</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/52/5#study=discover&v=52:5:11" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Intenso amor.</b> A Sentinela de novembro de 2023 explica que “intenso” quer dizer literalmente “esticado”: “é como se o amor fosse um tecido que esticamos cada vez mais e mais”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Pedro 4:8</li><li>“Como manter forte nosso amor pelos irmãos?” (w23.11 págs. 10-11 pars. 13-14)</li><li>wol.jw.org: parágrafo 14</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de novembro de 2023, página 11, parágrafo 14</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2023641#h=22" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Na grande tribulação.</b> A Sentinela de fevereiro de 2025: “durante a grande tribulação, vamos precisar desses amigos ainda mais”.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 17:17</li><li>“Como ser um verdadeiro amigo?” (w25.02 págs. 28-29)</li><li>wol.jw.org: último parágrafo</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2025, página 29</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2025295#h=16" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> Encorajar não exige força física. Um telefonema de cinco minutos para um jovem que foi batizado há pouco pode ser exatamente o que ele precisava.<span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Como um ladrão à noite</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de junho de 2023 explica: “Em geral, os ladrões agem rapidamente e durante a noite, quando as pessoas menos esperam.” <span class="pvs"><span class="scr" data-ref="52:5:2">1 Tessalonicenses 5:2</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Seu Paulo não sabe quando vai faltar luz na rua dele. Por isso deixa a lanterna e as pilhas sempre no mesmo lugar, e o vizinho sabe que pode bater na porta.</p>
+          <p class="pigual"><b>O que é igual:</b> Quem não sabe a hora se prepara antes. E bons amigos fazem parte da preparação.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Tessalonicenses 5:2</li><li>“Esteja pronto para o dia de Jeová” (w23.06 págs. 8-9)</li><li>wol.jw.org: parágrafo 3</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de junho de 2023, página 8, parágrafo 3</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2023441#h=9" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ============================ §20 ============================ -->
+  <div class="para" id="par-20">
+    <div class="pnum">§20</div>
+    <div class="ptxt">
+      <p class="qofficial">20. O que você deve procurar num amigo, e o que vai acontecer se você escolher bons amigos?</p>
+      <p class="resumo"><span data-n="a76">Amigos de verdade são um presente de Jeová, e nós precisamos deles mais do que nunca</span>. Assim como
+  Daniel, faça bons amigos. <span data-n="a77">Veja quais irmãos na sua congregação que, assim como Jeremias, podem servir de
+  exemplo e te dar bons conselhos</span>. <span data-n="a78">Fique perto de amigos que te ajudam a continuar determinado a ser
+  leal a Jeová</span>. Não tenha medo de pedir que outros orem por você. E o mais importante: <span data-n="a79">lembre que seu
+  melhor Amigo é Jeová. Ele nunca vai abandonar você</span>. Assim <span data-n="a80">podemos resistir juntos a qualquer
+  ameaça espiritual e ter amizades por toda a eternidade</span>.</p>
+      <div class="vtext" data-ref="58:13:5"></div>
+      <p class="parafoot"><a class="jwlink" target="_blank" rel="noopener" href="https://www.jw.org/pt/biblioteca/revistas/sentinela-estudo-outubro-2026/Com-bons-amigos-podemos-resistir/#p31">ler o §20 no jw.org</a></p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="p20">O último parágrafo junta tudo. Amigos de verdade são um presente de Jeová. Como Daniel, procure irmãos que, como Jeremias, deem bom exemplo e bons conselhos. Fique perto de quem ajuda você a ser leal. Não tenha vergonha de pedir que orem por você, como Daniel pediu. E, acima de tudo, lembre que o seu melhor Amigo é Jeová. Hebreus 13:5 diz: eu nunca deixarei você. Com Jeová e com bons amigos, podemos resistir juntos e ter amizades que vão durar para sempre.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="p20">voltar ao comentário base</button></p>
+      </div>
+      <details class="followup" data-step="5">
+        <summary>Adicional: ilustração, outro ângulo e Guia de Pesquisa <span class="stepchip">Etapa 5</span></summary>
+        <ul>
+          <li><b>Mais fundo.</b> A Sentinela de agosto de 2022 compara edificar os irmãos com construir: “Os prédios que os irmãos constroem não vão durar para sempre, mas edificar nossos irmãos é diferente, porque os resultados desse trabalho são eternos!”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>1 Tessalonicenses 5:11</li><li>“Continuem ‘edificando uns aos outros’” (w22.08 págs. 20-25)</li><li>wol.jw.org: parágrafo 18</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de agosto de 2022, página 25, parágrafo 18</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2022525#h=27" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Experiência.</b> Na Rússia, depois que o apartamento do irmão Sergey foi revistado, irmãos foram ajudar a limpar e organizar tudo. Ele disse: “Jeová providenciou amigos que não têm medo de ficar do meu lado.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 17:17</li><li>“Como ser um verdadeiro amigo?” (w25.02 págs. 28-29)</li><li>wol.jw.org: relato do irmão Sergey</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2025, página 29</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2025295#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Nota de rodapé.</b> Em Hebreus 13:5, “fiquem satisfeitos com as coisas que têm” tem a nota “coisas atuais”. Logo depois vem a promessa: “Eu nunca deixarei você e nunca o abandonarei.”<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Bíblia de estudo</li><li>Hebreus 13:5</li><li>nota de rodapé em “coisas que têm”</li></ol><p class="citar"><b>Para citar:</b> Tradução do Novo Mundo, nota de rodapé de Hebreus 13:5</p><p><a href="https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/58/13#study=discover&v=58:13:5" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details></li>
+          <li><b>Para os de idade.</b> A Sentinela de fevereiro de 2025 sugere a quem pode sair que vá até os irmãos que não saem de casa: “Talvez você possa separar um tempinho para escrever cartas com eles ou pregar pelo telefone.” Quem não sai de casa pode convidar um jovem para fazer isso junto.<details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 17:17</li><li>“Como ser um verdadeiro amigo?” (w25.02 págs. 28-29)</li><li>wol.jw.org: parágrafo sobre pregar com quem não sai de casa</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2025, página 29</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2025295#h=10" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span></li>
+        </ul>
+      </details>
+      <details class="ponte" open>
+        <summary>Ontem e hoje: ligação prática</summary>
+        <div class="pitem">
+          <p class="ptit">Amigos que não têm medo</p>
+          <p><span class="ptag ontem">Ontem</span> A Sentinela de fevereiro de 2025 conta do irmão Sergey, na Rússia. Depois de um interrogatório, irmãos foram ajudar a limpar e organizar o apartamento dele. Ele disse: “Jeová providenciou amigos que não têm medo de ficar do meu lado.” <span class="pvs"><span class="scr" data-ref="20:17:17">Provérbios 17:17</span></span></p>
+          <p><span class="ptag hoje">Hoje</span> Quando a casa de Dona Lúcia alagou, no dia seguinte havia seis irmãos com rodo e balde na porta. Dois eram rapazes de 17 anos.</p>
+          <p class="pigual"><b>O que é igual:</b> Amigos de verdade aparecem na hora da aflição, como diz Provérbios 17:17.</p>
+          <details class="rastro"><summary>📍 de onde veio</summary><ol><li>JW Library</li><li>Guia de Pesquisa</li><li>Provérbios 17:17</li><li>“Como ser um verdadeiro amigo?” (w25.02 págs. 28-29)</li><li>wol.jw.org: relato do irmão Sergey</li></ol><p class="citar"><b>Para citar:</b> A Sentinela de fevereiro de 2025, página 29</p><p><a href="https://wol.jw.org/pt/wol/d/r5/lp-t/2025295#h=15" target="_blank" rel="noopener">abrir no wol.jw.org</a></p></details><span class="pessoal">Preparação pessoal: não citar como publicação</span>
+        </div>
+      </details>
+    </div>
+  </div>
+
+
+  <section class="pontes" id="pontes">
+    <h2 class="sect">Ontem e hoje</h2>
+    <p class="rsub">O que o artigo e a Bíblia contam, ao lado de uma cena dos nossos dias. Toque no § para ir ao parágrafo, onde estão a ponte completa e a fonte de cada lado.</p>
+    <p class="rsub"><b>Lembrete:</b> o lado “ontem” vem das publicações e pode ser citado. O lado “hoje” é ilustração desta preparação: use como exemplo seu, não como publicação.</p>
+    <div class="prow"><a class="pnum2" href="#par-2">§2</a><div><p class="ptit">O cordão de três fios</p><p><span class="ptag ontem">Ontem</span> A pessoa alegre de coração vive num contínuo banquete.</p><p><span class="ptag hoje">Hoje</span> O arroz com feijão de domingo, com os netos e sem briga.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-4">§4</a><div><p class="ptit">Levados para longe de casa</p><p><span class="ptag ontem">Ontem</span> Ana passou um bom tempo orando; Paulo pediu orações de agradecimento.</p><p><span class="ptag hoje">Hoje</span> Seu Valdir agradecendo na sala de espera do posto.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-10">§10</a><div><p class="ptit">A comida do palácio</p><p><span class="ptag ontem">Ontem</span> Jeová não muda como as sombras.</p><p><span class="ptag hoje">Hoje</span> A cadeira arrastada atrás da sombra da mangueira.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-11">§11</a><div><p class="ptit">Verduras e água</p><p><span class="ptag ontem">Ontem</span> Tesouro levado em vaso de barro barato.</p><p><span class="ptag hoje">Hoje</span> As joias da avó guardadas na lata de biscoito.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-14">§14</a><div><p class="ptit">Orar uns pelos outros</p><p><span class="ptag ontem">Ontem</span> Davi maravilhado com o céu estrelado.</p><p><span class="ptag hoje">Hoje</span> Seu Geraldo contando as bênçãos na varanda à noite.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-15">§15</a><div><p class="ptit">O fardo pesado</p><p><span class="ptag ontem">Ontem</span> Os anciãos trabalhavam e ainda cuidavam da congregação.</p><p><span class="ptag hoje">Hoje</span> O ancião que sai do serviço e vai visitar a irmã viúva.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-17">§17</a><div><p class="ptit">Daniel diante do rei</p><p><span class="ptag ontem">Ontem</span> Há mais felicidade em dar do que em receber.</p><p><span class="ptag hoje">Hoje</span> A panela de sopa devolvida com um bolo de fubá.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-19">§19</a><div><p class="ptit">Como um ladrão à noite</p><p><span class="ptag ontem">Ontem</span> O sacrifício da Lei era de uma vez só.</p><p><span class="ptag hoje">Hoje</span> Dona Aparecida dando o melhor dela todos os dias.</p></div></div>
+    <div class="prow"><a class="pnum2" href="#par-20">§20</a><div><p class="ptit">Amigos que não têm medo</p><p><span class="ptag ontem">Ontem</span> As duas moedinhas da viúva, inestimáveis para Deus.</p><p><span class="ptag hoje">Hoje</span> A nota pequena dobrada na caixa de donativos.</p></div></div>
+  </section>
+
+  <h2 class="sect">Como responderia?</h2>
+
+  <div class="qblock">
+    <p class="qtext">Como verdadeiros amigos podem nos ajudar quando enfrentamos tentações?</p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="r1">Eles nos ajudam a tomar a decisão certa, como Daniel, Sadraque, Mesaque e Abednego, que juntos recusaram a comida do rei. Amigos determinados a ser leais a Jeová nos ajudam a ser fiéis no mínimo, nas coisas que parecem pequenas. E quem é fiel no pequeno fica preparado para os testes maiores.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="r1">voltar ao comentário base</button></p>
+      </div>
+  </div>
+
+  <div class="qblock">
+    <p class="qtext">Como verdadeiros amigos podem nos ajudar quando passamos por desafios que parecem impossíveis?</p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="r2">Eles oram por nós. Daniel não enfrentou sozinho o sonho do rei: pediu que os amigos orassem, e Jeová respondeu. Então não deixo o orgulho ou a vergonha me impedirem de pedir ajuda, e peço que orem por mim. Os amigos ajudam a levar o fardo, e Jeová faz mais do que pedimos.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="r2">voltar ao comentário base</button></p>
+      </div>
+  </div>
+
+  <div class="qblock">
+    <p class="qtext">Como verdadeiros amigos podem nos ajudar quando nos sentimos sozinhos?</p>
+      <div class="answerbox">
+        <p class="anslabel">Meu comentário <span class="ansflag">comentário base · cerca de 40 s</span></p>
+        <textarea class="answer" data-a="r3">Mesmo quando não há ninguém por perto, o nosso melhor Amigo, Jeová, está com a gente. Na cova dos leões, Daniel parecia sozinho, mas Jeová mandou seu anjo. Os amigos de Deus nunca estão realmente sozinhos. Para fortalecer essa amizade, converso com Jeová em oração, leio a Bíblia e tenho paciência.</textarea>
+        <p class="ansactions"><button class="linkbtn" type="button" data-restore="r3">voltar ao comentário base</button></p>
+      </div>
+  </div>
+
+
+  <section class="runsheet" id="roteiro">
+    <h2 class="sect">Roteiro de 60 minutos</h2>
+    <p class="rsub">Estudo de A Sentinela, 20 parágrafos e 18 perguntas, mais 3 de revisão. Os tempos são referência.</p>
+    <div class="rs">
+      <div class="rsrow"><div class="t">0:00<span>3 min</span></div><div>
+        <h4>Cântico 135 e oração</h4><p>“Seja sábio, meu filho”.</p></div></div>
+      <div class="rsrow"><div class="t">3:00<span>2 min</span></div><div>
+        <h4>Texto base e objetivo</h4>
+        <p>Leia <span class="scr" data-ref="21:4:12">Eclesiastes 4:12</span>. Destaque: sozinho a gente é vencido; juntos,
+        podemos resistir. O exemplo de Daniel vai mostrar como.</p></div></div>
+      <div class="rsrow"><div class="t">5:00<span>16 min</span></div><div>
+        <h4>§§1 a 8, escolher servir a Jeová</h4><p>As ideias do mundo sobre amizade (§1). Leia
+        <span class="scr" data-ref="21:4:9-12">Eclesiastes 4:9-12</span> e a nota a (§2). Daniel longe de casa (§4). Os pais e
+        Jeremias (§§5 e 6). As perguntas aos pais e o convite a todos para serem amigos dos jovens (§§7 e 8).</p></div></div>
+      <div class="rsrow"><div class="t">21:00<span>11 min</span></div><div>
+        <h4>§§9 a 12, nas tentações</h4>
+        <p>A comida do rei (§10). A primeira imagem e os quatro amigos (§11). Fiel no mínimo,
+        <span class="scr" data-ref="42:16:10">Lucas 16:10</span> (§12).</p></div></div>
+      <div class="rsrow"><div class="t">32:00<span>9 min</span></div><div>
+        <h4>§§13 a 15, nos desafios impossíveis</h4>
+        <p>O sonho do rei (§13). A segunda imagem e a oração dos amigos (§14). Leia
+        <span class="scr" data-ref="48:6:2">Gálatas 6:2</span> (§15).</p></div></div>
+      <div class="rsrow"><div class="t">41:00<span>9 min</span></div><div>
+        <h4>§§16 a 18, o Amigo que nunca falta</h4>
+        <p>A lei de Dario (§16). Leia <span class="scr" data-ref="27:6:19-23">Daniel 6:19-23</span> (§17). A terceira imagem e
+        o quadro (§18).</p></div></div>
+      <div class="rsrow"><div class="t">50:00<span>4 min</span></div><div>
+        <h4>§§19 e 20, amigos para toda a vida</h4>
+        <p>Leia <span class="scr" data-ref="52:5:2,11">1 Tessalonicenses 5:2, 11</span> (§19). O resumo final (§20).</p></div></div>
+      <div class="rsrow"><div class="t">54:00<span>3 min</span></div><div>
+        <h4>Como responderia?</h4><p>Uma resposta curta para cada pergunta de revisão.</p></div></div>
+      <div class="rsrow"><div class="t">57:00<span>3 min</span></div><div>
+        <h4>Encerramento e cântico 161</h4><p>“Fazer tua vontade é o meu prazer”.</p></div></div>
+    </div>
+    <div class="rstips">
+      <h4>Se o tempo apertar</h4>
+      <p><b>Pode encurtar:</b> §3, §9 e §13.</p>
+      <p><b>Não pode faltar:</b> Eclesiastes 4:9-12 (§2), o convite aos irmãos para serem amigos dos jovens (§8), a primeira
+      imagem (§11), as duas lições do §15 com Gálatas 6:2, Daniel 6:19-23 (§17) e o quadro (§18).</p>
+    </div>
+  </section>
+
+  <section class="wrapup" id="resumo">
+    <h2 class="sect">Resumo: os pontos altos deste estudo</h2>
+    <h3 class="sub">O caminho que percorremos</h3>
+    <ol class="recap">
+      <li data-step="1"><b>Escolher servir a Jeová.</b> Amigos que nos ajudam a ser leais; os pais e Jeremias ajudaram Daniel. <em>§1 a §8</em></li>
+      <li data-step="2"><b>Nas tentações.</b> Quatro amigos recusaram juntos a comida do rei. <em>§9 a §12</em></li>
+      <li data-step="3"><b>Nos desafios impossíveis.</b> Daniel pediu que os amigos orassem, e Jeová respondeu. <em>§13 a §15</em></li>
+      <li data-step="4"><b>O Amigo que nunca falta.</b> Na cova dos leões, Jeová salvou Daniel. <em>§16 a §18</em></li>
+      <li data-step="5"><b>Amigos para toda a vida.</b> Perto do dia de Jeová, precisamos uns dos outros. <em>§19 e §20</em></li>
+    </ol>
+    <h3 class="sub">Os sete pontos altos</h3>
+    <ol class="highs">
+      <li>Jeová quer que a gente escolha amigos que nos ajudem a continuar leais a ele.</li>
+      <li>O amigo de verdade fica do nosso lado nos tempos de aflição; juntos, podemos resistir.</li>
+      <li>Pais e irmãos mais velhos podem ser amigos dos jovens, como Jeremias foi um exemplo para Daniel.</li>
+      <li>Com bons amigos, ficamos fiéis no mínimo, e isso nos prepara para os testes maiores.</li>
+      <li>Não deixe o orgulho ou a vergonha impedirem você de pedir ajuda e de pedir que orem por você.</li>
+      <li>Os amigos de Deus nunca estão realmente sozinhos: Jeová cuida de nós onde quer que estejamos.</li>
+      <li>Seu melhor Amigo é Jeová, e ele nunca vai abandonar você.</li>
+    </ol>
+    <h3 class="sub">Três frases para o encerramento</h3>
+    <ul class="closing">
+      <li>“Um fio sozinho rompe fácil; trançado, aguenta.”</li>
+      <li>“Daniel não enfrentou o impossível sozinho.”</li>
+      <li>“Na cova, os amigos não podiam entrar. Jeová entrou.”</li>
+    </ul>
+  </section>
+
+<section class="backup" id="backup">
+    <h2 class="sect">Suas respostas</h2>
+    <p class="bkp-txt">Cada campo já vem com um comentário pronto. O que você ajustar fica salvo automaticamente
+    <b>neste navegador, neste aparelho</b>. Para levar para outro aparelho, baixe o arquivo aqui e carregue no outro
+    lado.</p>
+    <p class="bkp-status" id="backupStatus"></p>
+    <div class="bkp-acoes">
+      <button class="btn" type="button" id="backupSave">Baixar minhas respostas</button>
+      <button class="btn" type="button" id="backupLoad">Carregar de um arquivo</button>
+      <input type="file" id="backupFile" accept="application/json,.json" hidden>
+    </div>
+    <p class="bkp-nota">O arquivo é um .json com os seus comentários e as anotações marcadas como vistas.</p>
+  </section>
+
+  <div class="colophon">
+    <p>Preparação baseada no artigo de estudo “Com bons amigos ‘podemos resistir’”, A Sentinela, edição de estudo de
+    outubro de 2026, para a semana de 21 a 27 de dezembro de 2026. Complementos tirados do Guia de Pesquisa, das notas
+    de estudo e das notas de rodapé da Tradução do Novo Mundo; cada um mostra o caminho da fonte no botão “de onde veio”.
+    Bíblia: Tradução do Novo Mundo (edição de estudo), extraída do JW Library.</p>
+    <p>Os resumos, os comentários base, as ilustrações, as anotações e o roteiro são notas de preparação pessoal, não
+    material publicado pelas Testemunhas de Jeová. O artigo, as imagens e o texto da Bíblia são propriedade da Watch
+    Tower Bible and Tract Society.</p>
+  </div>
+
+</main>
+
+<dialog class="sheet" id="sheet" aria-label="Anotação">
+  <div class="sheet-box" id="sheetBox"></div>
+</dialog>
+
+<dialog class="drawer" id="drawer" aria-label="Roteiro de anotações">
+  <div class="drawer-box">
+    <div style="display:flex;align-items:flex-start;gap:.6rem">
+      <div>
+        <h3>Roteiro</h3>
+        <p class="hint">Todas as anotações, agrupadas por tipo. Clique para abrir e rolar até o trecho.</p>
+      </div>
+      <button class="sheet-close" type="button" id="drawerClose" aria-label="Fechar" style="margin-left:auto">&#10005;</button>
+    </div>
+    <div id="drawerList"></div>
+  </div>
+</dialog>
+
+<script src="assets/js/verses.js?v=5"></script>
+<script src="assets/js/notes.js?v=5"></script>
+<script src="assets/js/app.js?v=5"></script>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(function(){});}</script>
+</body>
+</html>
