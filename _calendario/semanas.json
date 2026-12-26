@@ -1,6 +1,20 @@
 {
   "semanas": [
     {
+      "inicio": "2026-12-21",
+      "fim": "2026-12-27",
+      "leitura": "Ezequiel 7-8",
+      "meio": [],
+      "fim_semana": [
+        {
+          "tipo": "sentinela",
+          "titulo": "Com bons amigos ‘podemos resistir’",
+          "detalhe": "A Sentinela de outubro de 2026",
+          "href": "semanas/2026-12-21/fim-de-semana/sentinela/"
+        }
+      ]
+    },
+    {
       "inicio": "2026-12-07",
       "fim": "2026-12-13",
       "leitura": "Ezequiel 3-4",
